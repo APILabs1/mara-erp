@@ -1,0 +1,1104 @@
+Transcripción automática (whisper large-v3-turbo, español) de la reunión con MARA del 29/10/2026. Un solo canal, sin separación de hablantes. Cortada al minuto 41, donde termina la reunión; lo que sigue en el audio es otra llamada.
+
+[00:00] Y nosotros vamos a decir, mira esto, yo quiero comerlo, me lo sistematicé.
+[00:05] Entonces, ¿qué opinas, Orlando? Que les muestre más algo de eso para, para, digamos, para ver el que opine y digamos cómo se lo puede, digamos, armar.
+[00:14] Claro, sí.
+[00:17] Mira, este, yo te voy a...
+[00:21] Ya me termino de...
+[00:30] Ah, voy a buscar una.
+[00:41] Eh...
+[00:42] Pregunta de operaciones.
+[00:49] Ah, bueno, bueno.
+[00:59] Mira, ahí voy a...
+[01:01] ¿Ago está buscando a mí, Orlando?
+[01:03] Sí, no, en realidad estaba buscando para compartirle a Pablo ahí, fíjate, en el chat, acabo de poner un form que es el, la inspección de, de camioneta.
+[01:17] Ah, bueno, es otra cosa, no sé, quería subir el de la inspección de los vehículos, de las camionetas, subí otro.
+[01:28] Sí, no entiendes, entonces...
+[01:33] Sí, pero no es el que quería subir.
+[01:37] De todas formas, no hay problema que lo tengas, porque es parte de las cosas que están hoy tratando de ponerse en sí y están en otro lado y no la, por ejemplo, esa no la gestionamos nosotros.
+[01:49] Nosotros cargamos y eso va a un formulario, una base de datos que maneja a la gente de seguridad.
+[01:56] Y entonces todos los registros que se generan ahí es simplemente también una tabla, no tiene más que eso.
+[02:05] O sea, no tiene un formato.
+[02:07] Sí, fíjate, ahí te subí otro, ese creo que es el de las camionetas.
+[02:18] ¿Qué querés mostrar, Robo?
+[02:20] Sí, ahí está.
+[02:23] Ahí está viendo mi pantalla, ¿verdad?
+[02:31] Observaciones de tareas planificadas.
+[02:34] Sí, bueno, esto es una actividad que nosotros, por cada vez que haya una tarea de riesgo, nosotros los supervisores tenemos que hacer una observación de tareas planificadas,
+[02:47] donde nosotros vamos, y verificamos que, cómo está, digamos, cómo la está desarrollando la tarea del operario.
+[02:53] Si está cumpliendo con todo lo que dijo que iba a hacer en el análisis de riesgo, si está cumpliendo, si no hay algo más que se deba mejorar.
+[03:01] Y, bueno, de esta manera se tiene que quedar asentado todo esto, porque, digamos, es una, como que, digamos, una manera, es una justificación de que vos has ido y lo has supervisado al trabajo, ¿me entendés?
+[03:10] De que es una manera de, es una evidencia, es decir, yo fui al lugar de trabajo, hice una observación planificada y verifiqué que el trabajo se haya desarrollado de manera correcta o no, ¿me entendés?
+[03:23] Es una, es una, es una, es una, es una, es una tarea de riesgo, se hace una, este tipo de observaciones, para evaluar el, este, cómo está, digamos, la, cómo el operario está realizando la tarea.
+[03:40] De, de acuerdo a lo, este, nosotros tenemos identificado varios peligros de protocolos mortales, como, por ejemplo, trabajo en altura, este, incendio y explosiones, respostan en margen.
+[03:53] Sí, sí, sí.
+[03:53] Exactamente, entonces, en función de eso, che, no, esto es una tarea que tiene riesgo, que a lo mejor tiene una combinación de varios riesgos, por ejemplo, hay incendio y explosión, trabajo en altura, una combinación de varios riesgos, ¿me entendés?
+[04:03] Entonces, sí, hay una tarea de alto riesgo que se requiere que se haga una observación planificada.
+[04:08] Sí, es decir, si el enlace riesgo, digamos, si de alguna manera queda, digamos, categorizado el riesgo, de acuerdo a la...
+[04:38] Sí, queda, sí, puede del mismo análisis o del mismo procedimiento, porque puede ser una tarea que no tenga, que tenga un procedimiento o que tenga un análisis riesgo.
+[04:49] Sí, muchas veces, en la tarea de la mañana, viste, en la inspección de la mañana, en la reunión, perdón, en el GICOM, este, puedo decir, bueno, cuáles son las tareas críticas del día de hoy, por ejemplo, y bueno, y ahí empiezan a surgir las, estas cosas, decimos, bueno, no, si está asociada tal PPM, la tenemos que considerar como de riesgo, y el supervisor debería, este, hacer una...
+[05:14] una observación de tarea planificada, digamos, la OPT esta, y se define ahí en la reunión del GICOM, digamos, ahí es como que básicamente...
+[05:26] a la mañana, bueno, ahí está la tarea, está asociada tal, lo cual PPM, consideramos que es una tarea de riesgo que necesita que se controle, entonces, bueno, el operador, él hará su...
+[05:40] su parte del trabajo, haciendo el análisis de riesgo, completando un permiso de trabajo si hace falta, la inspección de los equipos y demás...
+[05:52] y lo que va a hacer el supervisor...
+[05:54] claro, pero...
+[05:56] claro, pero eso lo hace el operador, el que va a hacer la tarea...
+[06:00] lo que nosotros estamos queriendo acá es lo que debería hacer el supervisor, que es ir a verificar que la planificación de la tarea se cumpla...
+[06:08] o sea, porque se entiende que esa planificación, con el análisis de riesgo, con el permiso, con las inspecciones de equipo, es la forma segura de hacerlo...
+[06:18] entonces, el supervisor tiene que ir y hacer esa verificación, que toda esa planificación se ha llevado a cabo...
+[06:24] y si no es así, digamos, cuál es la oportunidad de mejora o la acción correctiva...
+[06:28] y si está bien, digamos, bueno, eso termina en... simplemente un refuerzo positivo al personal que estaba haciendo la tarea...
+[06:46] esto es una...
+[06:50] mira ahí, lo estás viendo...
+[06:53] pasa que esto es el papel que vos estás viendo, es lo que tenemos hoy...
+[06:56] claro...
+[06:57] no hay...
+[06:58] esto es lo que nosotros queremos, de alguna manera...
+[07:01] o sea, no tenemos...
+[07:05] sí, pasa que me atacan a la tarea y lo...
+[07:08] estoy silenciando para...
+[07:10] sí...
+[07:11] bueno, este...
+[07:13] este documento, nosotros, cada vez que se hace nosotros, tenemos que...
+[07:16] que llenarlo, completarlo, con todo lo que implica, con todo lo...
+[07:19] con todos los detalles que...
+[07:21] que pide acá en esta...
+[07:23] en este...
+[07:24] en este documento...
+[07:26] escribir todo esto, lo que dice que todo esto es mano...
+[07:29] ¿me entendés?
+[07:30] ahí, digamos...
+[07:31] como que...
+[07:32] esto ya...
+[07:33] esto ya...
+[07:34] ya es obsoleto, ¿no?
+[07:37] eh...
+[07:41] sí...
+[07:44] sí...
+[07:45] bueno, ahí justamente vos ahí haces un resumen de la observación...
+[07:46] de las cosas que vos has ido...
+[07:48] eh...
+[07:49] como decía Hernando...
+[07:50] vos vas viendo che...
+[07:51] de acuerdo a la tarea...
+[07:52] cómo está planificada...
+[07:52] de acuerdo...
+[07:52] paso por paso...
+[07:53] vos...
+[07:54] vos vienes che...
+[07:54] si se va a cumplir...
+[07:55] entonces cumple...
+[07:56] además está faltando tal cosa...
+[07:57] entonces vos vas levantando la observación...
+[07:59] y vas poniendo en detalle...
+[08:00] cada observación es que tenés que hacer...
+[08:02] ahora...
+[08:05] cómo...
+[08:06] cómo de qué se compone...
+[08:13] sí...
+[08:14] cuáles son los controles críticos que voy a estar revisando...
+[08:15] por ejemplo acá...
+[08:16] pp1...
+[08:16] que es control de acceso y exclusión...
+[08:17] que...
+[08:18] ppm7...
+[08:19] que es plan de...
+[08:20] de actuación en caso de emergencia...
+[08:22] vos decís...
+[08:23] ya ve...
+[08:23] tenemos...
+[08:24] va y ve...
+[08:25] tenemos...
+[08:26] qué hacemos en caso de una emergencia...
+[08:27] qué saben...
+[08:28] qué vamos a hacer...
+[08:28] que ya lo tenemos...
+[08:28] el trazado...
+[08:29] el plan para hacer eso...
+[08:30] bueno...
+[08:30] esos surgen como observaciones...
+[08:32] y che...
+[08:32] son cosas que tenemos que hacer diferente...
+[08:34] para que...
+[08:35] para que...
+[08:35] para que digamos...
+[08:36] controlar esos riesgos...
+[08:42] claro...
+[08:42] con norma...
+[08:43] el riesgo...
+[08:43] o el procedimiento...
+[08:44] sí...
+[08:45] claro...
+[08:46] bueno...
+[08:46] ahí hace un detalle...
+[08:47] de cuáles son los...
+[08:48] es decir...
+[08:49] como una clasificación de las observaciones...
+[08:50] si fueran tareas...
+[08:51] con comportamiento seguro...
+[08:52] o sea...
+[08:53] perdón...
+[08:53] si hay observaciones...
+[08:54] con comportamiento seguro...
+[08:55] con comportamiento seguro...
+[08:56] condición seguro...
+[08:57] condición de seguridad...
+[08:58] que es lo que...
+[08:59] de acuerdo a lo que vos...
+[09:00] a las observaciones...
+[09:01] que vos...
+[09:02] has levantado en el...
+[09:03] en el campo...
+[09:04] y vas a escribir...
+[09:05] y vas detallando...
+[09:06] todas estas cosas...
+[09:07] ¿me entiendes?
+[09:10] sí...
+[09:11] sí...
+[09:12] sí...
+[09:13] y vos vas a ir detallando...
+[09:14] todas estas cosas...
+[09:17] la que está acá abajo...
+[09:21] un plan de acción...
+[09:23] la información de seguridad...
+[09:25] la información de seguridad...
+[09:26] sí...
+[09:31] y eso se carga en el...
+[09:33] se carga en el sistema...
+[09:37] ese sistema te llevas justo...
+[09:38] mira donde estaba yo recién...
+[09:40] la observación esa de seguridad...
+[09:42] claro...
+[09:43] vos todo esto...
+[09:44] que es lo que hemos hablado acá...
+[09:45] todo lo que hemos hablado...
+[09:47] lo tenés que empezar...
+[09:48] tomar tu trabajo...
+[09:49] imprimir papel...
+[09:50] hacerlo el papel...
+[09:51] completarlo el papel...
+[09:52] llenarlo...
+[09:53] y todo lo que vos...
+[09:54] todas esas observaciones...
+[09:55] que vos dijiste que...
+[09:56] que levantaste ahí...
+[09:57] las tenés que cargar en el...
+[09:58] en el sistema de observación...
+[09:59] una por una...
+[10:00] ¿me entiendes?
+[10:01] porque cada...
+[10:02] cada una de esas observaciones...
+[10:03] es un...
+[10:03] o sea...
+[10:04] cada de esos puntos que voy a levantar...
+[10:05] es una observación...
+[10:06] y tenés que cargar acá...
+[10:07] así como tal cual...
+[10:08] la estoy cargando yo ahora...
+[10:09] si...
+[10:11] si...
+[10:12] yo estoy cargando acá...
+[10:13] una observación acá...
+[10:15] o sea...
+[10:16] fíjate...
+[10:16] están separadas...
+[10:17] desvinculadas una de otra...
+[10:18] por un lado vos haces...
+[10:19] el papel ese físico...
+[10:20] y de ahí te tenés que ir al sistema...
+[10:22] y ponerte a cargar...
+[10:23] en forma manual...
+[10:24] lo que...
+[10:25] y de acá de una manera...
+[10:26] de acá de una manera...
+[10:27] vos la...
+[10:28] podríamos acá la categorizar...
+[10:30] y justamente...
+[10:30] como ha sido esto...
+[10:31] una observación de tarea planificada...
+[10:33] yo la estoy cargando...
+[10:34] y puede ser el pulse...
+[10:35] como una observación planificada...
+[10:35] sino puede ser una...
+[10:36] una interacción segura...
+[10:37] que también es algo similar...
+[10:38] a la observación planificada...
+[10:39] y...
+[10:40] sí...
+[10:42] sí...
+[10:43] sí...
+[10:44] claro...
+[10:45] éste...
+[10:46] esos tres están ahí...
+[10:49] esos tres están acá...
+[10:50] esos tres están acá...
+[10:51] La cuestión también con esto es que no todas
+[11:11] debería, pero no siempre tienen asociado una orden de trabajo
+[11:15] Bueno, después la otra
+[11:21] Sí, por ejemplo, ponemos ahí, por ejemplo, en el caso de cuando te acompañan a vos, ponemos asistencia, asistencia a medición de puesta a tier
+[11:29] Sí, sí, o le cargamos la orden, o bueno, ya me habías dicho la semana pasada que ibas a venir, bueno, entonces ya nosotras semanas ya éramos cargado porque, digamos, sí funcionando bien todo correctamente
+[11:42] Nosotros la semana antes de que no te habíamos planificado la tarea, porque como me has avisado con tiempo, che mira yo la próxima semana quiero ir
+[11:47] Y yo te digo, sí, mira Benito, si va a haber disponible que te podamos atender
+[11:50] Claro, por supuesto, tenemos un valor en trabajo, dice che mira, se llama asistencia y asignamos
+[11:58] En el caso nuestro, en el caso este, asignamos, por ejemplo, Alberto Figueroa que te va acompañado dos días por 11 horas cada día
+[12:05] ¿Entendés? Entonces, de esa manera ya destinamos los recursos para ese trabajo
+[12:10] Bueno, esto es un poco lo que te iba a decir, che, ya te dije, primero llenamos esto, hacemos todo este formulario y completamos a mano
+[12:20] Segundo, tenemos que cargar las observaciones del sistema
+[12:27] Una por una, por cada una de esas que fuimos levantando
+[12:32] En realidad es uno a uno con la tercera página, donde dice la asignación de sí, con esa nada más
+[12:47] No, bueno, es que pasa que el formulario, digamos, lo que hace es que hay mucha información adicional, digamos, para identificar la persona que carga el área
+[13:02] Se está asociada, se está asociada a qué, y finalmente hacer una descripción, digamos, de eso que está puesto ahí, decir, bueno, esto es lo que viste
+[13:09] ¿De este que estamos viendo acá?
+[13:26] Sí
+[13:26] Acá dice que vos, sí, dice que, no, no, no, no, no, esto es la observación de tareas planificadas, este es simplemente un documento para hacer una observación de tareas planificadas
+[13:37] Lo que yo digo, acá vos de esto, vos vas al campo, haces una evaluación de cómo lo están ejecutando el trabajo
+[13:44] Y levantas algunas observaciones que pueden ser positivas, negativas, esas observaciones
+[13:47] Y esas observaciones las tiene que registrar en el sistema
+[13:49] Sí, yo me voy a la categorizar cuando ahí estuvimos en el form
+[13:56] Yo te dije que acá nosotros hemos, indicamos de qué tipo de observaciones que estamos cargando
+[14:06] Que esta es una observación de trabajo
+[14:09] Exactamente, viene de la OPT
+[14:11] Claro, fíjate que
+[14:12] No
+[14:14] No, o sea, no es, o sea, claro, no tiene, la OPT no tiene un número
+[14:19] No
+[14:19] No hay como manera
+[14:20] Ni un título, ni un nombre, ni nada de esas cosas
+[14:22] Pero, claro, pero podría
+[14:25] Sí
+[14:25] Pero podría
+[14:26] Sí
+[14:29] Claro
+[14:30] Sí
+[14:30] Claro
+[14:33] Fíjate que acá ahora lo veo con detenimiento
+[14:37] ¿Podés volver a la otra pantalla? Disculpa, Raúl
+[14:39] Sí, acá de esta, al form de, volve entre la, si podés ver la 6 y 7
+[14:46] Te dice que vos tenés que marcar el tipo de observación y después el punto 7 sería el tipo de liderazgo visible
+[14:54] Y ahí está separando porque ante el form original este se tenía solamente el ítem 6
+[14:58] Que vos podías registrar observaciones de seguridad que eran espontáneas o planificadas
+[15:04] Sí
+[15:05] Y ahora le han puesto liderazgo visible
+[15:06] Y
+[15:07] Eran esos dos tipos nomás
+[15:09] Entonces ahora lo han sumado al liderazgo visible como un concepto nuevo que ha aparecido para
+[15:13] Para que los supervisores podamos registrar las actividades esas de liderazgo visible
+[15:19] Entonces puede decir, bueno, yo sí fui al campo, me hice una observación, digamos que está
+[15:23] Puede ser esta observación planificada o puede ser una interacción de seguridad
+[15:27] Que tiene su propio form, también digamos su propio formulario en papel, ¿no?
+[15:32] Y lo mismo que la verificación
+[15:33] Entonces cualquiera de esas tres variantes de liderazgo visible vos podés completarlo y te genera un registro
+[15:41] No, no, eso es una, no, no es solución que si fuimos caminando
+[15:47] Como por ejemplo el otro día cuando me meto allá
+[15:49] Me meto justo ahí, me dice ahora, che, mira esta no
+[15:52] La pinza esta no está conduciendo tierra, ¿me entiendes?
+[15:57] Bueno, esa es una observación espontánea
+[15:59] ¿Me entiendes?
+[16:01] No, tiene los mismos pasos, no cambia nada, tiene los mismos pasos que todo esto
+[16:07] No, simplemente es que es, digamos, de dónde, como vos bien dijiste esto, de dónde proviene
+[16:12] ¿Me entiendes?
+[16:13] Una, claro, o sea, una proviene del aire, digamos, que vos vas pasando y...
+[16:19] Pero es el campo, como decirlo, es lo mismo que en el caso de la...
+[16:24] No, no, no, la OPT tiene que ser ahí donde está haciendo el operador, está haciendo la tarea
+[16:38] Ahí te vas y le haces una auditoría de toda la planificación de la tarea
+[16:43] Entonces, bueno, en el análisis riesgo, si lo tengo, entonces vos le controla
+[16:48] Y en el análisis riesgo, por ejemplo, decía
+[16:49] El operador tiene que estar habilitado para operar, ponerle el hidrogrúa
+[16:54] A ver, mostrame la habilitación que tenés del...
+[16:57] Del operador que está operando, bueno, usted tiene que mostrar
+[17:01] Sí, así
+[17:07] Sí, o por ejemplo, decís, digamos, acá dices que vos te trabajas en altura
+[17:11] Vos tenés que usar una cola de marcha fija
+[17:13] Y vos decís, cuando vas a ver, tiene una cola de marcha en retract, extensible
+[17:17] Y decís, pero vos acá has puesto que tenés que ir a hacer con una cola
+[17:22] Y bueno, decís, es una observación, ¿me entendés?
+[17:24] O por ejemplo, decís, cuando un primer paso, bloquear el equipo
+[17:26] Y bueno, cuando vas a llegar, el equipo no te bloquea
+[17:28] Pero vos acá has puesto que tenés que bloquearlo
+[17:31] Y decís, y levanta como una observación, ¿me entendés?
+[17:34] Claro, pero volviendo a la pregunta de Pablo
+[17:36] Sí, es en el campo, la OPT es del campo
+[17:39] Todas las actividades de liderazgo visible son para que el supervisor se acerque
+[17:43] Al tipo que está trabajando
+[17:45] Y haga un control y muestre presencia
+[17:48] Claro, bueno, te acuerdas que una de las cosas que yo te decía
+[18:07] Que para nosotros era muy importante poder tener ese tipo de cosas en digital
+[18:11] O sea que no haga falta que andes con una credencial encima
+[18:15] Sino que vos entras al legajo, pones a la persona que está haciendo la tarea
+[18:19] Vos ya podés ver, digamos, cuáles son las habilitaciones que tiene
+[18:22] Las inducciones, los vencimientos
+[18:24] O sea, ese es el control que lo debería hacer
+[18:27] O el de seguridad o el...
+[18:28] Claro, bueno, termino de hacer como el proceso
+[18:45] Ya ve, ya hemos cargado el documento
+[18:48] Hicimos la OPT, hicimos este documento
+[18:50] Ahora ya hemos cargado todas las observaciones
+[18:52] A veces surgen 4 o 5 observaciones
+[18:53] Vamos a tener que cargar en el sistema de observaciones de seguridad
+[18:57] Bien, y ahora también tenés que vos
+[19:00] Registrar toda la evidencia que tengas metido
+[19:02] Porque vos has ido
+[19:02] Che, vos tengas que decir
+[19:04] Che, ve, está volante
+[19:05] Si, bueno, está firmado
+[19:06] Si, a ver, saca una foto
+[19:07] Che, vos has verificado como una tarea de crítica
+[19:10] Que era una tarea de izaje
+[19:11] Y donde decís
+[19:12] Che, una...
+[19:13] ¿Qué utilizan para la tarea de izaje?
+[19:15] No, yo sé, un grillete
+[19:16] Una faja
+[19:17] Una faja
+[19:17] Y el camino en el rumbo
+[19:19] Una vez, digamos, a ver, verifiquemos
+[19:20] Que están los elementos de izaje
+[19:23] Están habilitados, están inspeccionados
+[19:25] Si, y bueno, toda esa evidencia vos la tenés que irla levantando
+[19:28] Y ajuntándola a toda esta observación
+[19:31] ¿Me entendés?
+[19:32] Por ejemplo, esto no sé qué es lo que habrá aquí
+[19:33] Pero...
+[19:34] Mira acá
+[19:35] Este ve acá, digamos, el check-list de la estación de servicio
+[19:39] Que se hizo, ¿me entendés?
+[19:41] Es evidencia del...
+[19:43] Acá, mira acá está así
+[19:44] Mira acá firmó el análisis de riego
+[19:45] Está firmado por el supervisor también
+[19:47] Las fechas son correspondientes
+[19:49] Al día que se está ejecutando el trabajo
+[19:51] Claro, pero vos...
+[19:54] No, no, no
+[19:54] O sea, vos en el campo
+[19:56] Nosotros vamos en el campo
+[19:57] Y con el teléfono
+[19:58] Hacemos, usando, qué sé yo
+[20:00] CamScan o cualquiera de eso
+[20:01] O tomando una foto
+[20:03] De los documentos que tienen
+[20:05] Los operarios
+[20:07] Y eso te lo llevas
+[20:08] Y después lo tenés que bajar
+[20:10] Y guardarlo en una carpeta
+[20:11] Claro
+[20:12] Y por el caso también, digamos
+[20:13] Y pasarlo
+[20:14] Preparar todo eso
+[20:15] Es un poco nada fácil
+[20:16] Porque nosotros tenemos que mirar
+[20:17] Porque tenemos una idea
+[20:17] Nosotros sacamos una foto con el teléfono
+[20:19] Esa foto con el teléfono
+[20:20] No la podemos
+[20:21] Pasar así de una manera directa
+[20:22] Tenemos que mandarnos
+[20:24] Mandándonos por team
+[20:26] Levantar de team
+[20:27] Levantar de team
+[20:27] Levantar de team
+[20:27] Guardar acá
+[20:28] Después iré a hacer escanear todo
+[20:29] Vení y guardar todo en la carpeta esta
+[20:31] Claro, a ver
+[20:34] Todo esto
+[20:35] Aunque vos no pareces una tontera
+[20:37] Pero te va a llevar
+[20:38] Entre media hora y 45 minutos
+[20:39] Hacés todo este laburo
+[20:40] Sumado a que vos fuiste al campo
+[20:43] Estuviste en el campo
+[20:44] Y se te lleva un trabajito
+[20:46] Claro, voy a decir
+[20:51] Vos vas con la planillita
+[20:52] Vos vas con la planillita
+[20:52] Vos vas con la planillita
+[20:53] El campo
+[20:53] Vos decís
+[20:54] Che, mira
+[20:54] Está bien esto
+[20:55] Sí, está bien lo otro
+[20:55] Sí, vas haciendo una especie de chequeo
+[20:57] Vas anotando lo que vas observando
+[20:58] Vas poniendo todo eso
+[21:00] Vas ajuntando la evidencia
+[21:01] Vas sacando fotos
+[21:02] Listo
+[21:02] Y vas cargando
+[21:03] Y bueno
+[21:04] También digamos
+[21:05] El tema de la observación
+[21:06] No sé cómo se lo podré resolver
+[21:07] Pero bueno
+[21:08] Sería genial
+[21:09] Que mi trabajo
+[21:10] Que dice
+[21:11] Che, mira
+[21:11] Se observa tal, tal cosa
+[21:12] Y bueno
+[21:13] Lo vas registrando a la observación
+[21:14] Y que además
+[21:14] Te lo vayas cargando a la observación
+[21:15] Sería volazo
+[21:16] Claro
+[21:19] Entonces
+[21:19] Claro
+[21:21] Claro
+[21:22] Fíjate que
+[21:23] Esa es toda la evidencia
+[21:24] Que vos necesitas
+[21:25] Para este tipo de cosas
+[21:26] Por ejemplo
+[21:26] Vale un video
+[21:28] Vale un video
+[21:30] Vale una foto
+[21:30] Todo lo que tenga
+[21:32] Digamos documentos
+[21:33] Que tenga de la tarea
+[21:34] Que tenga
+[21:35] Todo eso es evidencia
+[21:36] Y todo eso
+[21:37] Lo tenemos que tener registrado
+[21:38] Y guardado en un lugar
+[21:39] Bueno
+[21:45] Sí
+[21:56] Sí
+[22:06] Sí
+[22:06] Correcto
+[22:07] Sí
+[22:15] Sí
+[22:15] O no
+[22:20] Digamos
+[22:21] Y muchas cosas
+[22:21] Viste
+[22:22] Lo vas que tenés que corregir
+[22:23] Dice
+[22:23] Che mira
+[22:23] Cuando desecho
+[22:25] Te puedes parar la tarea
+[22:26] Dice
+[22:26] Che no mira
+[22:27] Para la tarea
+[22:28] Hágalo como tiene que ser
+[22:29] Corrijan
+[22:30] Entregan
+[22:30] Haz falta algo más
+[22:31] Póngalo
+[22:31] Este
+[22:32] Presalón
+[22:32] Gananza y riego
+[22:33] Todo eso
+[22:34] Es parte
+[22:35] Pero obviamente
+[22:36] Eso se va registrando
+[22:37] En la OPT
+[22:38] Se va registrando
+[22:38] Como observaciones
+[22:39] No pero por ejemplo
+[22:56] Yo te voy a verlo en el campo
+[22:59] Y te digo
+[23:00] Pablo
+[23:01] ¿Qué estás haciendo?
+[23:02] No
+[23:02] No hace la medición
+[23:02] Después de estar tier
+[23:03] Ah bueno
+[23:03] Que vos tenés
+[23:04] Algún procedimiento tuyo
+[23:05] Un análisis de riesgo
+[23:07] Que cómo lo estás
+[23:08] Voy a decir
+[23:09] Sí mira
+[23:10] Tengo mi plan de seguridad
+[23:11] Que seguramente eso es lo que vos presentas
+[23:13] Bueno mira
+[23:14] Que tengo un plan de seguridad
+[23:14] Che
+[23:14] ¿Qué riesgo tienes identificado acá?
+[23:17] No mira
+[23:17] Tengo identificado riesgo eléctrico
+[23:18] Porque yo acá
+[23:19] Mediendo
+[23:19] Una toma corriente
+[23:21] Y decía
+[23:21] Bueno
+[23:22] ¿Qué medio de control
+[23:22] De la toma?
+[23:23] No mira
+[23:23] Digamos primero
+[23:24] Bueno verificación de tensión
+[23:26] Tengo también los elementos
+[23:27] Que están aislados
+[23:28] Uso
+[23:29] El IPP adecuado
+[23:30] Bueno
+[23:31] Sí
+[23:38] Sí
+[23:38] Sí
+[24:04] Sí
+[24:06] Eso debe ser un análisis de riesgo
+[24:19] Debe ser
+[24:19] Pero
+[24:20] A lo que voy con todo esto
+[24:21] Decir
+[24:21] Bueno
+[24:21] Todo esto
+[24:22] Lo que te puede surgir
+[24:23] Hoy
+[24:23] Te pueden
+[24:23] O sea
+[24:24] Hoy
+[24:25] Voy a enseñar algo normal
+[24:26] Que te agarra
+[24:27] Y te digan
+[24:27] Che mira
+[24:27] Vengo a hacer una interacción de seguridad
+[24:29] O no se lo va a hacer
+[24:29] Planificada
+[24:30] Y decir
+[24:31] Che mira
+[24:32] Voy a decir
+[24:32] Por ejemplo
+[24:34] Decir
+[24:34] Che tenés
+[24:35] Todas las medidas de control
+[24:37] Para el riesgo
+[24:39] Que vos estás
+[24:39] Digamos
+[24:39] Te estás exponiendo
+[24:41] No mira
+[24:43] Vos sé que
+[24:44] Digamos
+[24:44] Yo
+[24:44] Acá tendría que usar
+[24:45] Por decir
+[24:46] Tienes dieléctrico
+[24:47] Y no
+[24:48] No tengo
+[24:48] Tienes dieléctrico
+[24:49] Bueno mira
+[24:50] Entonces no
+[24:50] Mira
+[24:51] Para la tarea
+[24:51] Y vamos
+[24:53] Anda ponete
+[24:54] Los botines dieléctrico
+[24:55] Y sigue la tarea
+[24:56] Sí
+[24:57] Ahora
+[24:58] Digamos
+[24:59] Yo creo que
+[24:59] Lo que estás contando
+[25:00] Raúl
+[25:00] Sería
+[25:01] No pero sería
+[25:02] El caso extremo
+[25:03] Porque en realidad
+[25:03] Ningún contratista
+[25:05] Debería salir
+[25:06] Si el supervisor
+[25:07] No ha verificado
+[25:08] Todas estas cosas
+[25:08] Primero
+[25:09] O sea
+[25:10] A vos te deberían pedir
+[25:11] Los procedimientos
+[25:12] Te deberían
+[25:12] O sea
+[25:13] El supervisor tuyo
+[25:14] O el responsable tuyo
+[25:15] En la planta
+[25:15] Tendría que
+[25:16] Asegurarse
+[25:17] Que vos tengas
+[25:17] Todas estas herramientas
+[25:18] Antes de salir
+[25:19] O sea
+[25:19] No te debería mandar
+[25:20] Al campo
+[25:20] Con esto
+[25:21] Puede pasar
+[25:24] Y pasa
+[25:24] Pero de hecho
+[25:26] Por ejemplo
+[25:27] A nosotros
+[25:27] Es como
+[25:28] Que acá está
+[25:29] Prohibitivo
+[25:29] Si nosotros
+[25:30] No nos aseguramos
+[25:31] De que la gente
+[25:32] Está con todas
+[25:32] Esas herramientas
+[25:33] Primero
+[25:33] No pueden trabajar
+[25:34] Entendemos
+[25:36] Que por ahí
+[25:36] El concentrador
+[25:37] Que está con mucho trabajo
+[25:38] Con mucha gente
+[25:39] Con falta de gente
+[25:41] Digamos
+[25:41] Para hacer los controles
+[25:42] Como que a veces
+[25:43] Se les escapa
+[25:44] Algunas cosas
+[25:44] Pero nosotros
+[25:45] Nos tienen
+[25:46] Por eso
+[25:48] La preocupación nuestra
+[25:48] De tener estas herramientas
+[25:50] Digamos
+[25:50] Que sea más ágil
+[25:51] Este
+[25:53] Entonces
+[25:54] Acá no
+[25:55] Nadie mueve un dedo
+[25:57] Hasta que no verificamos
+[25:58] Y después de eso
+[25:59] Si viene de nuevo
+[26:00] La verificación de campo
+[26:01] O sea
+[26:01] Voy a decir
+[26:01] Bueno
+[26:02] Está trabajando Pablo
+[26:03] Bueno
+[26:03] Voy y le hago un control
+[26:04] Para ver de que
+[26:05] El procedimiento
+[26:06] Que me ha dicho que tiene
+[26:07] Lo esté cumpliendo
+[26:07] Por ejemplo
+[26:08] Y que no esté
+[26:09] Así
+[26:10] Sí
+[26:11] Claro
+[26:14] ¿Ves todo así?
+[26:28] Mirá
+[26:29] Hoy en día
+[26:31] Por cada tarea
+[26:32] Digamos
+[26:33] Cada tarea
+[26:33] Tiene un
+[26:34] Ya hoy
+[26:34] Digamos
+[26:35] Este
+[26:35] Por ejemplo
+[26:35] Uno de los PPM
+[26:36] Más común
+[26:36] Es respuesta de emergencia
+[26:37] Este
+[26:39] Y vos
+[26:40] Dese
+[26:40] Che
+[26:40] Digamos
+[26:41] ¿Qué vas en caso
+[26:42] De una emergencia?
+[26:42] ¿Cuál es el plan
+[26:43] Que tenés?
+[26:44] No, mira
+[26:45] Yo voy a
+[26:45] En caso de emergencia
+[26:46] Bueno
+[26:46] Voy a activar
+[26:47] El protocolo de emergencia
+[26:48] Ajá
+[26:48] ¿Y cómo te vas a comunicar?
+[26:49] Tenés todos los medios
+[26:50] Para comunicarte
+[26:50] Bueno
+[26:50] Haces todo
+[26:51] O sea
+[26:52] Cada una de esas tareas
+[26:53] Se debería evaluar
+[26:54] ¿Sí me entendés?
+[26:55] Y bueno
+[26:56] Hoy es una tarea
+[26:57] De un supervisor
+[26:57] Debería ser
+[26:58] Prácticamente todos los días
+[26:59] Levantar uno de estos
+[27:00] ¿No?
+[27:00] Así más o menos
+[27:00] Debería ser
+[27:01] La
+[27:01] Este
+[27:02] Debería ser
+[27:03] Con mínimo
+[27:05] No
+[27:10] Controles críticos
+[27:13] Se dan
+[27:13] Yo creo que tengo aquí
+[27:20] A ver
+[27:20] ¿Cómo has hecho
+[27:21] Para compartir
+[27:21] A ver
+[27:21] Tiene que ir
+[27:23] A Shady
+[27:24] Ahí donde está
+[27:28] La computadorita
+[27:29] Y una flechita
+[27:30] Para arriba
+[27:30] Ah sí
+[27:31] A ver
+[27:35] Te lo quiero compartir
+[27:35] No sé si se ve ahí
+[27:50] No
+[27:50] Todavía no
+[27:51] No sé si se ve ahí
+[28:02] Si está más
+[28:03] Si está más o menos
+[28:05] Este
+[28:05] Entonces fíjate acá
+[28:09] En la columna
+[28:09] Que está en rojo
+[28:10] A la izquierda
+[28:11] Como tenés
+[28:12] El PPM
+[28:12] Esto sería
+[28:16] De utilidad
+[28:17] Para el
+[28:17] Para el tipo
+[28:19] Que va a hacer
+[28:19] El trabajo
+[28:19] Que tiene que hacer
+[28:21] Su evaluación
+[28:21] De riesgo
+[28:22] Y decir
+[28:22] Bueno
+[28:22] Por ejemplo
+[28:23] Bueno
+[28:25] Que
+[28:25] Claro
+[28:27] O que energía
+[28:28] Por ejemplo
+[28:28] Estoy involucrado
+[28:29] O si estoy
+[28:30] Por hacer un trabajo
+[28:30] En altura
+[28:31] Y ahí ya mismo
+[28:32] Te dice cuál es
+[28:33] El peligro fatal
+[28:34] El evento no deseado
+[28:36] El riesgo crítico
+[28:40] Y finalmente
+[28:41] Una columna
+[28:41] Con los
+[28:42] Controles críticos
+[28:43] O sea
+[28:44] Un control crítico
+[28:45] Yo no sé si se ve bien
+[28:46] El tamaño
+[28:47] De la
+[28:48] Ves ahí por ejemplo
+[28:51] Para el trabajo
+[28:52] En altura
+[28:52] Hay controles críticos
+[28:53] Que son seis
+[28:54] Pero no todos
+[28:55] Los PPM
+[28:56] Tienen la misma cantidad
+[28:57] De controles críticos
+[28:58] Eso es lo que te quería
+[28:58] Claro
+[29:01] Entonces por ejemplo
+[29:02] Hay cosas que voy a decir
+[29:02] Si alguno de estas
+[29:03] No existe
+[29:04] En esta barrera
+[29:05] Podéis llegar al evento
+[29:07] Ese no deseado
+[29:07] Que podría ser la fatalidad
+[29:09] Seguridad eléctrica
+[29:35] Ese es el riesgo crítico
+[29:57] Pero fíjate que
+[29:57] El peligro fatal
+[29:59] Está acá
+[29:59] La presencia
+[30:00] De energía eléctrica
+[30:02] Capaz de producir
+[30:03] Electroclusión
+[30:05] Arco eléctrico
+[30:06] Quemadura severa
+[30:07] Que es lo que después
+[30:07] Estabas diciendo
+[30:08] O un incendio
+[30:10] O una explosión
+[30:11] Todas esas son
+[30:11] Ese es el peligro
+[30:12] El evento no deseado
+[30:14] Bueno es el contacto
+[30:14] O exposición
+[30:15] No controlada
+[30:16] De las personas
+[30:17] Con la energía peligrosa
+[30:18] Las posibles
+[30:20] Las posibles consecuencias
+[30:21] Máximas
+[30:22] Mira la fatalidad
+[30:23] Quemaduras severas
+[30:25] Amputaciones
+[30:26] Lesiones permanentes
+[30:29] No digamos
+[30:36] No digamos
+[30:36] La EPP
+[30:37] Para el caso nuestro
+[30:38] Es la última barrera
+[30:39] O sea
+[30:40] El EPP
+[30:40] No es lo más crítico
+[30:42] Podría ser
+[30:43] Digamos
+[30:43] Es una tarea
+[30:44] Digamos
+[30:45] Que se yo
+[30:46] Está haciendo una tarea
+[30:48] Con una fuente reactiva
+[30:50] Y necesita
+[30:51] Utilizar una protección especial
+[30:52] Capaz que ahí
+[30:53] En ese caso
+[30:53] EPP
+[30:55] Si sea fundamental
+[30:56] Pero
+[30:57] Digamos
+[30:58] O podría ser
+[31:02] Poner
+[31:03] Claro
+[31:03] O podría ser
+[31:04] Decir
+[31:06] Bueno es una tarea
+[31:06] Por ejemplo
+[31:07] Con alta tensión
+[31:08] En la que si yo
+[31:09] Si tengo que
+[31:09] Que hacerla
+[31:11] Y bueno
+[31:12] Es fundamental
+[31:13] El EPP
+[31:13] Que se yo
+[31:14] El guante dieléctrico
+[31:15] Para tanta
+[31:16] Se entran en los controles
+[31:20] Pero los controles críticos
+[31:21] Son estos
+[31:22] Digamos
+[31:22] Está asociado
+[31:24] Que la ausencia
+[31:24] De algunos de estos
+[31:25] Puede desencadenar
+[31:27] El evento ese
+[31:29] Con la consecuencia mayor
+[31:30] Sí
+[31:59] Sí
+[32:03] Sí
+[32:04] Exacto
+[32:07] Es una ayuda
+[32:10] Claro
+[32:10] De verificar
+[32:11] Entonces voy a decir
+[32:12] Por ejemplo
+[32:12] Para los que nosotros
+[32:13] Vamos a hacer
+[32:14] La
+[32:14] La OPT
+[32:16] Entonces
+[32:16] El operador de campo
+[32:18] Me ha dicho a mí
+[32:19] Que él ha identificado
+[32:20] Que tenía el PPM6
+[32:21] Y que los controles críticos
+[32:23] Que iba a aplicar
+[32:24] Porque por ejemplo
+[32:24] Como puedo decir
+[32:25] No puedo desenergizar
+[32:26] Este
+[32:27] No hay un aislamiento
+[32:28] Positivo
+[32:29] De toda la fuente de energía
+[32:30] Bueno
+[32:30] Eso no aplica
+[32:31] Para el
+[32:31] Pero sí
+[32:32] Por ejemplo
+[32:33] Él había dicho
+[32:35] Que iba a hacer
+[32:35] Una segregación
+[32:36] Y control
+[32:38] De acceso a áreas energizadas
+[32:39] O sea
+[32:39] Ni va a haber una delimitación
+[32:41] Nada puede ingresar
+[32:42] Bueno
+[32:43] Vos controlas
+[32:44] Que eso sí esté
+[32:44] Y estas cosas también son
+[33:08] Son cosas que
+[33:11] O sea
+[33:13] Pueden ir cambiando
+[33:14] O sea
+[33:14] La gente
+[33:15] Se ve
+[33:16] A veces
+[33:16] Le da una vuelta
+[33:17] Y dice
+[33:17] Tengo que
+[33:18] Sumar algo más
+[33:20] Y lo pone
+[33:21] Y lo cambia de nuevo
+[33:23] A otra planilla
+[33:24] Con la versión nueva
+[33:26] Y lo cambia de nuevo
+[34:22] Sí
+[34:22] No, no
+[34:23] Bueno
+[34:23] Aparte
+[34:23] Los protocolos
+[34:24] Son relativamente nuevos
+[34:25] Los van a ser
+[34:26] Los son protocolos
+[34:27] Generales
+[34:28] De Glencore
+[34:28] Y se los van adaptando
+[34:29] A cada operación
+[34:30] Entonces vos tenés
+[34:31] A ellos
+[34:31] A la gente de seguridad
+[34:32] Le tiene que ir dando
+[34:33] El enfoque
+[34:34] Necesario para esta operación
+[34:35] Estoy viendo ahí
+[34:37] Que nos quedan 10 minutos
+[34:38] De la llamada
+[34:39] Sí
+[34:41] Y
+[34:42] No sé
+[34:44] Bueno
+[34:45] Esto es lo que te queremos mostrar
+[34:46] Por ahora
+[34:46] Esto es mucho más grande
+[34:47] La parte de
+[34:48] Tenemos que ir viendo
+[34:49] Seguramente van a ir apareciendo
+[34:51] Otras cositas
+[34:52] Que van
+[34:52] Que van a estar relacionadas
+[34:53] Más asociadas
+[34:55] Claro
+[34:55] A esto
+[34:56] Y bueno
+[34:56] Se pueden ir incluyendo
+[34:57] Pero
+[34:58] Bueno
+[34:58] El otro tema
+[35:00] Yo hablé con Gustavo
+[35:01] Si bien él nos contestó
+[35:02] El correo
+[35:03] A veces que yo le envié
+[35:04] Pidiéndole
+[35:06] Que revise
+[35:07] Me dice que
+[35:08] Están ahora con todo
+[35:10] El tema de la migración
+[35:11] Del DSS
+[35:12] En la mina
+[35:13] Y un poco
+[35:14] Están ocupados
+[35:15] Mucho con eso
+[35:15] Entonces
+[35:16] En la medida
+[35:17] Que se vaya
+[35:17] Desocupando
+[35:18] Me han prometido
+[35:19] Que nos va a dar bolilla
+[35:19] Pero nosotros
+[35:20] Podemos tranquilamente
+[35:21] En avanzar
+[35:22] Con todo este diseño
+[35:23] Organizarnos
+[35:24] En el diseño
+[35:25] Por ejemplo
+[35:25] De la aplicación
+[35:27] Lo que queremos
+[35:27] Y después
+[35:29] Yo creo que
+[35:30] Cuando ya podamos
+[35:31] Empezar a trabajar
+[35:32] Con ellos
+[35:32] Para ver
+[35:32] Cómo va a funcionar
+[35:33] Y cómo se va a acoplar
+[35:34] Con los sistemas
+[35:35] Ya podemos
+[35:39] Tener que hacer
+[35:39] El esqueleto
+[35:40] De la aplicación
+[35:41] Sí
+[35:43] Sí
+[36:00] Yo creo que
+[36:02] Él tampoco
+[36:02] No le habló
+[36:03] Del todo
+[36:03] Tenía alguna idea
+[36:04] De lo que
+[36:05] Las cosas
+[36:06] Necesitaba
+[36:07] Pedimos
+[36:07] Pero
+[36:07] Para
+[36:09] Para
+[36:11] Para
+[36:13] Avanzar
+[36:14] Todavía en eso
+[36:14] No
+[36:17] Pero como
+[36:19] Nosotros
+[36:20] Podemos seguir
+[36:21] Quizá tener
+[36:22] De nuevo
+[36:22] Una charla
+[36:22] Con esto
+[36:23] Viendo ya
+[36:23] Otra cosa
+[36:24] Y así
+[36:26] Sí
+[36:28] No le habló
+[36:30] No le habló
+[36:32] No le habló
+[39:35] Lunes a jueves.
+[39:36] Eso es lo que nos ha pedido.
+[39:37] Lunes a jueves de 7:19.
+[39:49] Bien.
+[39:59] Para el martes en todo caso.
+[40:00] Nos da un poquito más de tiempo.
+[40:01] Porque si bien mañana no trabajamos.
+[40:03] Tenemos una auditoría así.
+[40:05] Online.
+[40:06] Así que nos tenemos que conectar.
+[40:16] Y si no, la otra estaba pensando en una reunión semanal.
+[40:19] Los jueves, por ejemplo.
+[40:20] O algo así.
+[40:22] Hasta que avancemos.
+[40:23] La espaciamas un poquito.
+[40:25] O vamos viendo.
+[40:29] ¿Sí?
+[40:30] ¿Sí?
+[40:57] Bueno.
+[40:58] A partir del lunes te empezamos a mandar cosas.
+[40:59] Entonces.
+[41:00] Y vemos de que juntamos.
+[41:01] Y arreglamos algún horario.
+[41:02] Jueves que viene.
+[41:03] Dale.
+[41:04] Dale.
+[41:05] Dale.
+[41:06] No.
+[41:07] Gracias a vos.
+[41:08] Disculpa.
+[41:09] Gracias a vos.
+[41:10] Bueno.
+[41:11] Dale.
+[41:13] Que está bien.
+[41:14] Chao, chao.
+[41:15] Chao.
+[41:16] Chao.
