@@ -1,0 +1,151 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><title>Flujo de seguridad de una tarea</title>
+<style>
+@page { size: A3 landscape; margin: 12mm; }
+body { font-family: -apple-system, "Helvetica Neue", Arial, sans-serif; color:#1d2733; margin:0; }
+header { border-bottom:2px solid #1f4e8c; padding-bottom:6px; margin-bottom:8px; display:flex; justify-content:space-between; align-items:flex-end; }
+h1 { font-size:18pt; margin:0; color:#13253d; }
+.k { color:#1f4e8c; font-size:8.5pt; letter-spacing:.06em; text-transform:uppercase; }
+.m { font-size:9pt; color:#5a6675; }
+.legend { display:flex; gap:18px; font-size:8.5pt; margin:4px 0 6px; flex-wrap:wrap; }
+.legend span { display:inline-flex; align-items:center; gap:6px; }
+.sw { width:22px; height:12px; border-radius:2px; display:inline-block; }
+#d { display:flex; justify-content:center; }
+#d svg { max-width:100%; max-height:240mm; height:auto; }
+</style></head><body>
+<header><div><div class="k">MARA · Módulo Seguridad · borrador para validar</div>
+<h1>Flujo de seguridad de una tarea, según lo relevado al 17/11/2026</h1></div>
+<div class="m">Fuentes: reuniones del 29/10 y 17/11, formularios 5 a 8, planillas de octubre</div></header>
+<div class="legend">
+<span><i class="sw" style="background:#e6eef8;border:1.5px solid #1f4e8c"></i>Paso confirmado</span>
+<span><i class="sw" style="background:#e5f4ea;border:1.5px solid #2e7d4f"></i>Documento que tenemos</span>
+<span><i class="sw" style="background:#f2f2f2;border:1.5px dashed #888"></i>Documento que falta recibir</span>
+<span><i class="sw" style="background:#fff3e0;border:1.5px dashed #d9822b"></i>Duda abierta</span>
+<span><i class="sw" style="background:#fbe9e9;border:1.5px solid #b23b3b"></i>Paso manual que hoy cuesta tiempo</span>
+</div>
+<div id="d"><pre class="mermaid">
+flowchart LR
+  subgraph P["1 · Programación"]
+    direction TB
+    SAP["Programa semanal en SAP<br/>órdenes de trabajo con horas-hombre"]
+    IMP["Tarea imprevista<br/>ej.: llega camión de combustible"]
+    OTN["Orden de trabajo nueva en SAP<br/>se reprograman las postergadas"]
+    Q1{{"¿Cómo llegan las tareas de SAP<br/>a la GCOM y a nuestro sistema?"}}
+    IMP --> OTN --> SAP
+    SAP -.-> Q1
+  end
+
+  subgraph G["2 · Reunión GCOM (cada mañana)"]
+    direction TB
+    GC["Define las tareas críticas del día<br/>y las aprueba<br/>(por eso no se usa PER 01)"]
+    PPM{"¿Tarea asociada<br/>a un PPM?"}
+    TV["Asigna tipo de verificación<br/>SI, OPT o VTAR<br/>según AR y PPM"]
+    Q2{{"¿Queda registro escrito<br/>de lo que define la GCOM?"}}
+    GC --> PPM
+    PPM -- sí --> TV
+    GC -.-> Q2
+  end
+
+  subgraph O["3 · Planificación del operador"]
+    direction TB
+    AR["Análisis de riesgo (AR)<br/>matriz 5×5, 13 peligros mortales"]
+    MPPM["Matriz de PPM con<br/>controles críticos"]
+    PETS["PETS<br/>en rediseño por ISO 45001"]
+    PER["Permisos que aplican<br/>(de la lista Glencore 0/1 a 14)"]
+    CHK["Checklist preuso de equipo (4)<br/>Checklist de herramienta de pañol (16)"]
+    CAM["Camionetas · fatiga y somnolencia<br/>matafuegos (a evaluar)"]
+    LF{"Lista final del AR<br/>¿todo SÍ?"}
+    STOP1["No empieza la tarea<br/>avisa al supervisor"]
+    Q3{{"¿El permiso se emite<br/>antes o después del AR?"}}
+    MPPM --> AR
+    PETS --> AR
+    AR --> PER
+    AR --> LF
+    CHK --> LF
+    CAM -.-> LF
+    LF -- no --> STOP1
+    PER -.-> Q3
+  end
+
+  subgraph S["4 · Liberación"]
+    direction TB
+    HAB["Supervisor verifica habilitaciones<br/>e inducciones del personal"]
+    CRED["Hoy: credenciales plastificadas<br/>Pedido: legajo digital en el teléfono"]
+    Q4{{"¿De qué sistema salen<br/>habilitaciones y vencimientos?"}}
+    FIR["Supervisor MARA firma el AR"]
+    LIB["Liberación formal en SAP<br/>(sin acceso nuestro)"]
+    HAB --> FIR --> LIB
+    CRED --- HAB
+    CRED -.-> Q4
+  end
+
+  EJ(["5 · Ejecución de la tarea"])
+
+  subgraph V["6 · Verificación en campo (liderazgo visible)"]
+    direction TB
+    VTAR["VTAR · form. 5 · G-S-FRM-0025<br/>solo superintendentes<br/>verifica controles críticos"]
+    OPT["OPT · form. 6 · G-S-FRM-0004<br/>tareas críticas, ej. altura"]
+    SI["SI · form. 7 · G-S-FRM-0003<br/>espontánea"]
+    INS["Inspección de área y equipos<br/>form. 8 · 55 ítems"]
+    F14["Formularios 1 a 4"]
+    DES{"¿Desvío?"}
+    PARA["Se para la tarea<br/>hasta corregir"]
+    REF["Refuerzo positivo"]
+    FOTO["Fotos y videos con el teléfono<br/>se mandan por Teams"]
+    OPT --> DES
+    VTAR --> DES
+    DES -- sí --> PARA
+    DES -- no --> REF
+    OPT --- FOTO
+  end
+
+  subgraph R["7 · Registro y seguimiento"]
+    direction TB
+    PAP["Formulario en papel<br/>con QR al pie"]
+    MSF["Microsoft Forms de Glencore<br/>carga a mano: 30 a 45 min por OPT"]
+    ACC["Acciones: EPP especial,<br/>cartelería, entrenamiento"]
+    PLA["Planilla de respuestas<br/>se descarga y filtra a mano"]
+    Q5{{"¿Quién aprueba y cierra<br/>cada acción?"}}
+    PAP --> MSF --> PLA
+    ACC --> PLA
+    PLA -.-> Q5
+  end
+
+  SAP --> GC
+  OTN --> GC
+  TV --> OPT
+  TV --> VTAR
+  TV --> SI
+  GC --> AR
+  LF -- sí --> HAB
+  LIB --> EJ
+  EJ --> OPT
+  EJ --> VTAR
+  EJ --> SI
+  EJ --> INS
+  PARA --> AR
+  VTAR --> PAP
+  OPT --> PAP
+  SI --> PAP
+  INS --> PAP
+  PLA -- puede generar --> OTN
+
+  classDef ok fill:#e6eef8,stroke:#1f4e8c,stroke-width:1.5px,color:#13253d;
+  classDef doc fill:#e5f4ea,stroke:#2e7d4f,stroke-width:1.5px,color:#163d27;
+  classDef falta fill:#f2f2f2,stroke:#888,stroke-width:1.5px,stroke-dasharray:5 4,color:#444;
+  classDef duda fill:#fff3e0,stroke:#d9822b,stroke-width:1.5px,stroke-dasharray:5 4,color:#6b3a07;
+  classDef dolor fill:#fbe9e9,stroke:#b23b3b,stroke-width:1.5px,color:#5c1a1a;
+  class SAP,IMP,OTN,GC,PPM,TV,LF,STOP1,HAB,FIR,LIB,EJ,DES,PARA,REF,ACC ok;
+  class AR,CHK,VTAR,OPT,SI,INS doc;
+  class MPPM,PETS,PER,CAM,F14 falta;
+  class Q1,Q2,Q3,Q4,Q5 duda;
+  class CRED,FOTO,PAP,MSF,PLA dolor;
+  style P fill:#fafbfd,stroke:#c9d3df
+  style G fill:#fafbfd,stroke:#c9d3df
+  style O fill:#fafbfd,stroke:#c9d3df
+  style S fill:#fafbfd,stroke:#c9d3df
+  style V fill:#fafbfd,stroke:#c9d3df
+  style R fill:#fafbfd,stroke:#c9d3df
+</pre></div>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@10.9.1/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({startOnLoad:true, theme:'base', flowchart:{curve:'basis', htmlLabels:true, nodeSpacing:28, rankSpacing:40}, themeVariables:{fontFamily:'-apple-system, Helvetica Neue, Arial', fontSize:'13px'}});</script>
+</body></html>
