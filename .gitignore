@@ -1,1 +1,4 @@
 .DS_Store
+
+# copias temporales de draw.io
+*.dtmp
