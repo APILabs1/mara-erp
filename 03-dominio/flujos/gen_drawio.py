@@ -58,13 +58,15 @@ def circ(k, x, y, txt, oscuro=True):
     celda(k, txt, 'ellipse;html=1;fontStyle=1;' + est, x - 16, y - 16, 32, 32)
 
 
-def edge(a, b, label='', dash=False, arrow=True):
+def edge(a, b, label='', dash=False, arrow=True, extra='', pts=()):
     st = ('edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#4a5868;fontColor=#1f4e8c;'
           'fontStyle=1;labelBackgroundColor=#ffffff;')
     st += 'dashed=1;' if dash else ''
     st += 'endArrow=classic;' if arrow else 'endArrow=none;'
+    st += extra
+    geo = ('<Array as="points">' + ''.join(f'<mxPoint x="{x}" y="{y}"/>' for x, y in pts) + '</Array>') if pts else ''
     celdas.append(f'<mxCell id="{nid()}" value="{escape(label)}" style="{st}" edge="1" parent="1" '
-                  f'source="{a}" target="{b}"><mxGeometry relative="1" as="geometry"/></mxCell>')
+                  f'source="{a}" target="{b}"><mxGeometry relative="1" as="geometry">{geo}</mxGeometry></mxCell>')
 
 
 def nota(x, y, w, txt, oscuro=False):
@@ -116,7 +118,7 @@ fx = 490
 circ('a2', 148, 790, 'A')
 box('ej', 255, 790, ['Ejecución', 'de la tarea'], w=150)
 box('f14', 255, 898, ['Formularios 1 a 4', '(sin recibir)'], 'falta', w=150)
-nota(fx - 160, 680, 320, 'el tipo lo asigna la GCOM; la SI surge en el momento')
+nota(fx - 160, 672, 320, 'el tipo lo asigna la GCOM; la SI surge en el momento')
 box('vtar', fx, 712, ['VTAR · form. 5 · superintendentes'], 'doc', w=250)
 box('opt', fx, 764, ['OPT · form. 6 · tareas críticas'], 'doc', w=250)
 box('si', fx, 816, ['SI · form. 7 · espontánea'], 'doc', w=250)
@@ -138,19 +140,19 @@ circ('sap2', W - 28, ry, 'SAP', oscuro=False)
 
 # flechas
 for a, b, *rest in [
-    ('sap', 'gcom'), ('imp', 'otn'), ('otn', 'gcom'), ('otn', 'q1', '', True, False),
+    ('sap', 'gcom', '', False, True, 'exitX=0.5;exitY=1;entryX=0.25;entryY=0;', ((c(0), 150), (c(1) - 47, 150))), ('imp', 'otn'), ('otn', 'gcom', '', False, True, 'exitX=0.5;exitY=1;entryX=0.75;entryY=0;', ((c(2), 118), (c(1) + 47, 118))), ('otn', 'q1', '', True, False),
     ('gcom', 'q2', '', True, False), ('gcom', 'ppm'), ('ppm', 'tv', 'sí'),
     ('ppm', 'per', 'sí: permisos y acreditaciones'), ('gcom', 'ar'),
     ('mppm', 'ar'), ('pets', 'ar'), ('ar', 'per'), ('per', 'q3', '', True, False),
     ('ar', 'lf'), ('chk', 'lf'), ('cam', 'lf', '', True, False), ('lf', 'stop', 'no'),
     ('lf', 'hab', 'sí'), ('cred', 'hab', '', False, False), ('cred', 'q4', '', True, False),
-    ('hab', 'fir'), ('fir', 'lib'), ('lib', 'a1'),
-    ('a2', 'ej'), ('ej', 'vtar'), ('ej', 'opt'), ('ej', 'si'), ('ej', 'ins'),
+    ('hab', 'fir'), ('fir', 'lib', '', False, True, 'exitX=1;exitY=0.5;entryX=0.5;entryY=1;', ((c(6), 550),)), ('lib', 'a1'),
+    ('a2', 'ej'), ('ej', 'vtar', '', False, True, 'entryX=0;entryY=0.5;'), ('ej', 'opt', '', False, True, 'entryX=0;entryY=0.5;'), ('ej', 'si', '', False, True, 'entryX=0;entryY=0.5;'), ('ej', 'ins', '', False, True, 'entryX=0;entryY=0.5;'),
     ('vtar', 'des'), ('opt', 'des'), ('si', 'des'), ('ins', 'des'),
     ('des', 'para', 'sí'), ('des', 'ref', 'no'), ('para', 'q6', '', True, False),
-    ('ins', 'pap'), ('pap', 'msf'), ('msf', 'pla'), ('pla', 'q5', '', True, False),
+    ('ins', 'pap', '', False, True, 'exitX=0.5;exitY=1;entryX=0.5;entryY=0;'), ('pap', 'msf'), ('msf', 'pla'), ('pla', 'q5', '', True, False),
     ('pla', 'otn2', 'puede generar'), ('otn2', 'sap2', 'vuelve a la programación'),
-    ('fot', 'pap', 'evidencia', True),
+    ('fot', 'pap', 'evidencia', True, True, 'exitX=0.5;exitY=1;entryX=0.8;entryY=0;', ((1290, 930), (fx + 60, 930))),
 ]:
     edge(a, b, *rest)
 
