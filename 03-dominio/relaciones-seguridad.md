@@ -129,7 +129,7 @@ Cada relación tiene una firmeza. **Confirmada** significa que la dijo el client
 5. ¿La VTAR también se asigna en la GCOM, aunque el formulario no la nombre?
 6. ¿Quién aprueba y cierra las acciones: las de la OPT y la SI, y las mejoras de la parte D de la GCOM?
 
-## Cambios propuestos al diagrama
+## Cambios al diagrama (aplicados el 30/11)
 
 1. Mostrar AR y PETS como alternativas: una flecha desde un rombo "¿Hay PETS?" en lugar de dos insumos que se suman.
 2. Agregar una flecha punteada de la guía de PPM a la OPT y la VTAR, con la etiqueta "controles a verificar".

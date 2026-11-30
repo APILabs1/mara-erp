@@ -28,7 +28,7 @@
         <mxCell id="c18" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#1f4e8c;strokeColor=none;fontColor=#ffffff;fontStyle=1;movable=0;" value="Supervisor&lt;br&gt;habilita" vertex="1">
           <mxGeometry height="175" width="120" y="600" as="geometry" />
         </mxCell>
-        <mxCell id="c19" parent="1" style="text;html=1;fillColor=#13253d;fontColor=#ffffff;fontStyle=1;fontSize=14;align=left;spacingLeft=20;verticalAlign=middle;" value="Después de firmar el AR: ejecución, verificación de los mandos medios y registro" vertex="1">
+        <mxCell id="c19" parent="1" style="text;html=1;fillColor=#13253d;fontColor=#ffffff;fontStyle=1;fontSize=14;align=center;spacingLeft=20;verticalAlign=middle;" value="Después de firmar el AR: ejecución, verificación de los mandos medios y registro" vertex="1">
           <mxGeometry height="62" width="2096" y="775" as="geometry" />
         </mxCell>
         <mxCell id="c20" parent="1" style="rounded=0;fillColor=#fafbfd;strokeColor=#c9d3df;movable=0;resizable=0;" value="" vertex="1">
@@ -71,19 +71,19 @@
           <mxGeometry height="64" width="200" x="1008" y="212" as="geometry" />
         </mxCell>
         <mxCell id="mppm" parent="1" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fontSize=12;fillColor=#e5f4ea;strokeColor=#2e7d4f;fontColor=#163d27;" value="&lt;b&gt;Guía de riesgos y&lt;/b&gt;&lt;br&gt;controles críticos&lt;br&gt;11 PPM + 3 estándares" vertex="1">
-          <mxGeometry height="64" width="180" x="180" y="362" as="geometry" />
+          <mxGeometry height="64" width="180" x="181" y="468" as="geometry" />
         </mxCell>
-        <mxCell id="pets" parent="1" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fontSize=12;fillColor=#e5f4ea;strokeColor=#2e7d4f;fontColor=#163d27;" value="&lt;b&gt;PETS (modelo recibido)&lt;/b&gt;&lt;br&gt;AR adicional si cambian&lt;br&gt;las condiciones · ISO 45001" vertex="1">
-          <mxGeometry height="64" width="190" x="174" y="499" as="geometry" />
+        <mxCell id="pets" parent="1" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fontSize=12;fillColor=#e5f4ea;strokeColor=#2e7d4f;fontColor=#163d27;" value="&lt;b&gt;PETS (modelo recibido)&lt;/b&gt;&lt;br&gt;procedimiento estable&lt;br&gt;ISO 45001 en rediseño" vertex="1">
+          <mxGeometry height="64" width="190" x="176" y="348" as="geometry" />
         </mxCell>
         <mxCell id="ar" parent="1" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fontSize=12;fillColor=#e5f4ea;strokeColor=#2e7d4f;fontColor=#163d27;" value="&lt;b&gt;Análisis de riesgo (AR)&lt;/b&gt;&lt;br&gt;matriz 5×5&lt;br&gt;13 peligros mortales" vertex="1">
-          <mxGeometry height="64" width="190" x="441" y="430" as="geometry" />
+          <mxGeometry height="64" width="190" x="441" y="448" as="geometry" />
         </mxCell>
-        <mxCell id="per" parent="1" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fontSize=12;fillColor=#e5f4ea;strokeColor=#2e7d4f;fontColor=#163d27;" value="&lt;b&gt;PER 01 autorización&lt;/b&gt;&lt;br&gt;+ permisos específicos&lt;br&gt;(10 en uso: 01-06, 11-14)" vertex="1">
-          <mxGeometry height="64" width="190" x="708" y="362" as="geometry" />
+        <mxCell id="per" parent="1" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fontSize=12;fillColor=#e5f4ea;strokeColor=#2e7d4f;fontColor=#163d27;" value="&lt;b&gt;PER 01 autorización&lt;/b&gt;&lt;br&gt;contiene los específicos:&lt;br&gt;02-06 y 11-14" vertex="1">
+          <mxGeometry height="64" width="200" x="703" y="362" as="geometry" />
         </mxCell>
-        <mxCell id="q3" parent="1" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fontSize=12;fillColor=#fff3e0;strokeColor=#d9822b;fontColor=#6b3a07;dashed=1;" value="&lt;b&gt;¿PER 01 va siempre, o solo&lt;/b&gt;&lt;br&gt;con contratistas y otros&lt;br&gt;permisos? ¿Antes o después del AR?" vertex="1">
-          <mxGeometry height="72" width="215" x="694" y="499" as="geometry" />
+        <mxCell id="q3" parent="1" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fontSize=12;fillColor=#fff3e0;strokeColor=#d9822b;fontColor=#6b3a07;dashed=1;" value="&lt;b&gt;¿PER 01 solo con contratistas&lt;/b&gt;&lt;br&gt;o con permiso específico?&lt;br&gt;¿Antes o después del AR?" vertex="1">
+          <mxGeometry height="72" width="220" x="693" y="524" as="geometry" />
         </mxCell>
         <mxCell id="chk" parent="1" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fontSize=12;fillColor=#e5f4ea;strokeColor=#2e7d4f;fontColor=#163d27;" value="&lt;b&gt;Checklist preuso: 4 equipos&lt;/b&gt;&lt;br&gt;Checklist de pañol:&lt;br&gt;16 herramientas" vertex="1">
           <mxGeometry height="64" width="200" x="1008" y="362" as="geometry" />
@@ -115,8 +115,8 @@
         <mxCell id="ej" parent="1" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fontSize=12;fillColor=#e6eef8;strokeColor=#1f4e8c;fontColor=#13253d;" value="&lt;b&gt;Ejecución&lt;/b&gt;&lt;br&gt;de la tarea" vertex="1">
           <mxGeometry height="48" width="150" x="220" y="964" as="geometry" />
         </mxCell>
-        <mxCell id="c24" parent="1" style="text;html=1;fillColor=none;strokeColor=none;fontColor=#5a6675;fontStyle=2;fontSize=11;" value="el tipo lo asigna la GCOM; la SI surge en el momento" vertex="1">
-          <mxGeometry height="20" width="320" x="441" y="842" as="geometry" />
+        <mxCell id="c24" parent="1" style="text;html=1;fillColor=none;strokeColor=none;fontColor=#5a6675;fontStyle=2;fontSize=11;whiteSpace=wrap;" value="el tipo lo asigna la GCOM;&lt;br&gt;la SI surge en el momento" vertex="1">
+          <mxGeometry height="36" width="300" x="160" y="1110" as="geometry" />
         </mxCell>
         <mxCell id="vtar" parent="1" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fontSize=12;fillColor=#e5f4ea;strokeColor=#2e7d4f;fontColor=#163d27;" value="&lt;b&gt;VTAR · form. 5 · superintendentes&lt;/b&gt;" vertex="1">
           <mxGeometry height="32" width="250" x="476" y="874" as="geometry" />
@@ -197,22 +197,13 @@
         <mxCell id="c32" edge="1" parent="1" source="ppm" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#4a5868;fontColor=#1f4e8c;fontStyle=1;labelBackgroundColor=#ffffff;endArrow=classic;" target="per" value="sí: permisos y acreditaciones">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="c33" edge="1" parent="1" source="gcom" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#4a5868;fontColor=#1f4e8c;fontStyle=1;labelBackgroundColor=#ffffff;endArrow=classic;" target="ar" value="">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="c34" edge="1" parent="1" source="mppm" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#4a5868;fontColor=#1f4e8c;fontStyle=1;labelBackgroundColor=#ffffff;endArrow=classic;" target="ar" value="">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="c35" edge="1" parent="1" source="pets" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#4a5868;fontColor=#1f4e8c;fontStyle=1;labelBackgroundColor=#ffffff;endArrow=classic;" target="ar" value="">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="c36" edge="1" parent="1" source="ar" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#4a5868;fontColor=#1f4e8c;fontStyle=1;labelBackgroundColor=#ffffff;endArrow=classic;exitX=1;exitY=0.25;entryX=0;entryY=0.5;" target="per" value="">
+        <mxCell id="c36" edge="1" parent="1" source="ar" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#4a5868;fontColor=#1f4e8c;fontStyle=1;labelBackgroundColor=#ffffff;endArrow=classic;exitX=1;exitY=0.25;entryX=0;entryY=0.5;" target="per" value="marca cuáles aplican">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="c37" edge="1" parent="1" source="per" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#4a5868;fontColor=#1f4e8c;fontStyle=1;labelBackgroundColor=#ffffff;dashed=1;endArrow=none;" target="q3" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="c38" edge="1" parent="1" source="ar" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#4a5868;fontColor=#1f4e8c;fontStyle=1;labelBackgroundColor=#ffffff;endArrow=classic;" target="lf" value="">
+        <mxCell id="c38" edge="1" parent="1" source="ar" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#4a5868;fontColor=#1f4e8c;fontStyle=1;labelBackgroundColor=#ffffff;endArrow=classic;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="lf" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="c39" edge="1" parent="1" source="chk" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#4a5868;fontColor=#1f4e8c;fontStyle=1;labelBackgroundColor=#ffffff;endArrow=classic;" target="lf" value="">
@@ -301,7 +292,7 @@
             </Array>
           </mxGeometry>
         </mxCell>
-      <mxCell id="q7" parent="1" vertex="1" value="&lt;b&gt;¿El AR ya existe cuando&lt;/b&gt;&lt;br&gt;se reúne la GCOM,&lt;br&gt;o se arma después?" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fontSize=12;fillColor=#fff3e0;strokeColor=#d9822b;fontColor=#6b3a07;dashed=1;"><mxGeometry as="geometry" x="1290" y="212" width="200" height="64" /></mxCell><mxCell id="e_ar_tv" parent="1" edge="1" source="ar" target="tv" value="insumo" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#4a5868;fontColor=#1f4e8c;fontStyle=1;labelBackgroundColor=#ffffff;dashed=1;endArrow=classic;exitX=0.75;exitY=0;entryX=0.5;entryY=1;"><mxGeometry as="geometry" relative="1" x="0.45"><Array as="points"><mxPoint x="583" y="300" /><mxPoint x="1108" y="300" /></Array></mxGeometry></mxCell><mxCell id="e_tv_q7" parent="1" edge="1" source="tv" target="q7" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#4a5868;fontColor=#1f4e8c;fontStyle=1;labelBackgroundColor=#ffffff;dashed=1;endArrow=none;"><mxGeometry as="geometry" relative="1" /></mxCell></root>
+      <mxCell id="q7" parent="1" vertex="1" value="&lt;b&gt;¿El AR ya existe cuando&lt;/b&gt;&lt;br&gt;se reúne la GCOM,&lt;br&gt;o se arma después?" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fontSize=12;fillColor=#fff3e0;strokeColor=#d9822b;fontColor=#6b3a07;dashed=1;"><mxGeometry as="geometry" x="1290" y="212" width="200" height="64" /></mxCell><mxCell id="e_ar_tv" parent="1" edge="1" source="ar" target="tv" value="insumo" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#4a5868;fontColor=#1f4e8c;fontStyle=1;labelBackgroundColor=#ffffff;dashed=1;endArrow=classic;exitX=0.75;exitY=0;entryX=0.5;entryY=1;"><mxGeometry as="geometry" relative="1" x="0.45"><Array as="points"><mxPoint x="583" y="300" /><mxPoint x="1108" y="300" /></Array></mxGeometry></mxCell><mxCell id="e_tv_q7" parent="1" edge="1" source="tv" target="q7" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#4a5868;fontColor=#1f4e8c;fontStyle=1;labelBackgroundColor=#ffffff;dashed=1;endArrow=none;"><mxGeometry as="geometry" relative="1" /></mxCell><mxCell id="pt" parent="1" vertex="1" value="&lt;b&gt;¿La tarea&lt;/b&gt;&lt;br&gt;tiene PETS?" style="rhombus;html=1;whiteSpace=wrap;fontSize=12;fillColor=#e6eef8;strokeColor=#1f4e8c;fontColor=#13253d;"><mxGeometry x="440" y="348" width="120" height="64" as="geometry" /></mxCell><mxCell id="e_gcom_pt" parent="1" edge="1" source="gcom" target="pt" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#4a5868;fontColor=#1f4e8c;fontStyle=1;labelBackgroundColor=#ffffff;endArrow=classic;exitX=0.5;exitY=1;entryX=0.5;entryY=0;"><mxGeometry relative="1" as="geometry" /></mxCell><mxCell id="e_pt_pets" parent="1" edge="1" source="pt" target="pets" value="sí" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#4a5868;fontColor=#1f4e8c;fontStyle=1;labelBackgroundColor=#ffffff;endArrow=classic;exitX=0;exitY=0.5;entryX=1;entryY=0.5;"><mxGeometry relative="1" as="geometry" /></mxCell><mxCell id="e_pt_ar" parent="1" edge="1" source="pt" target="ar" value="no" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#4a5868;fontColor=#1f4e8c;fontStyle=1;labelBackgroundColor=#ffffff;endArrow=classic;exitX=0.5;exitY=1;entryX=0.3;entryY=0;"><mxGeometry relative="1" as="geometry" /></mxCell><mxCell id="e_pets_ar" parent="1" edge="1" source="pets" target="ar" value="si cambian las condiciones" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#4a5868;fontColor=#1f4e8c;fontStyle=1;labelBackgroundColor=#ffffff;dashed=1;endArrow=classic;exitX=0.5;exitY=1;entryX=0;entryY=0.2;"><mxGeometry relative="1" as="geometry" x="-0.3"><Array as="points"><mxPoint x="271" y="440" /><mxPoint x="410" y="440" /><mxPoint x="410" y="461" /></Array></mxGeometry></mxCell><mxCell id="e_guia_ar" parent="1" edge="1" source="mppm" target="ar" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#4a5868;fontColor=#1f4e8c;fontStyle=1;labelBackgroundColor=#ffffff;endArrow=classic;exitX=1;exitY=0.5;entryX=0;entryY=0.8;"><mxGeometry relative="1" as="geometry" /></mxCell><mxCell id="e_ar_opt" parent="1" edge="1" source="ar" target="opt" value="lo que se verifica" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#4a5868;fontColor=#1f4e8c;fontStyle=1;labelBackgroundColor=#ffffff;endArrow=classic;exitX=0.5;exitY=1;entryX=0.9;entryY=0;"><mxGeometry relative="1" as="geometry" x="0.55"><Array as="points"><mxPoint x="536" y="846" /><mxPoint x="760" y="846" /><mxPoint x="760" y="923" /><mxPoint x="702" y="923" /></Array></mxGeometry></mxCell><mxCell id="e_guia_vtar" parent="1" edge="1" source="mppm" target="vtar" value="controles críticos a verificar" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#4a5868;fontColor=#1f4e8c;fontStyle=1;labelBackgroundColor=#ffffff;dashed=1;endArrow=classic;exitX=0.5;exitY=1;entryX=0.7;entryY=0;"><mxGeometry relative="1" as="geometry" x="0.6"><Array as="points"><mxPoint x="271" y="862" /><mxPoint x="652" y="862" /></Array></mxGeometry></mxCell><mxCell id="e_per_ar" parent="1" edge="1" source="per" target="ar" value="exige AR o PETS" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#4a5868;fontColor=#1f4e8c;fontStyle=1;labelBackgroundColor=#ffffff;dashed=1;endArrow=classic;exitX=0.25;exitY=1;entryX=1;entryY=0.85;"><mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="753" y="498" /></Array></mxGeometry></mxCell></root>
     </mxGraphModel>
   </diagram>
 </mxfile>
