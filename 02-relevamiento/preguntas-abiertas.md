@@ -25,3 +25,32 @@ Borrador interno. Antes de mandarlo, reescribir en tono de mail y elegir las má
 ## Técnicas (pendientes del relevamiento de junio 2026)
 
 Las ocho preguntas del PDF `01-fuentes/blackbrand/relevamiento-tecnico-alumbrera-2026-06.pdf`: motor de base de datos, administración de la base, servicios de identidad en Azure, sincronización Entra ID con Active Directory, conectividad a la red interna, VPN Gateway o ExpressRoute, reglas de firewall, y un referente de infraestructura.
+
+## Estado al 1/12/2026
+
+Respondidas, con la fuente:
+
+- 1 (SafeWork): es el programa de seguridad de Glencore. Ver `formularios-liderazgo-visible.md`.
+- 3 (firmas del supervisor): son una por día de tarea. Reunión del 1/12.
+- 4 (formularios de permisos): recibimos diez de catorce el 26/11. Ver `permisos-de-trabajo.md`.
+- 2, en parte: las tareas repetitivas no repiten el AR; tienen un PETS y el AR lo cita. Falta cuántos AR por semana y quién los arma.
+- 11, en parte: la meta son tablets, por ahora escritorio, y el celular solo para leer un QR. Falta saber si hay señal en los puntos de trabajo.
+- 7, en parte, para observaciones: lo simple se corrige en el momento; lo que requiere recursos genera una orden de trabajo. Falta para los checklists de equipos y herramientas.
+
+Nuevas:
+
+15. ¿El PER 01 se llena en el Mineraloducto, o lo reemplaza el registro de firmas del AR?
+16. ¿El coordinador de tareas de los permisos es el supervisor responsable del AR?
+17. ¿Los demás permisos van a adoptar las tres firmas del PER 005 (solicitante, dueño del área, emisor)?
+18. Cuando se combinan permisos con validez distinta (7 días, 12 horas, un turno), ¿cuál manda?
+19. ¿Se usan los PER 07 a PER 10? ¿Nos pueden mandar los formularios?
+20. ¿Hay versiones más nuevas de PER 003, 006 y 012? Los pies dicen 2024 y 2014.
+21. ¿Cuáles son las casillas sombreadas del PER 01 que obligan a llamar al coordinador?
+22. ¿Nos pueden exportar el Forms de observaciones y una fila de ejemplo de la planilla de 17 columnas?
+23. ¿Quién otorga cada habilitación y quién puede modificarla?
+
+Para sistemas (Gustavo Ramos), además de las ocho de junio:
+
+24. ¿Se acepta un QR de habilitaciones que se lea sin aplicación y muestre datos públicos? ¿Qué datos pueden ser públicos?
+25. ¿Podemos leer la planificación de tareas (solo lectura)? ¿De qué sistema sale?
+26. ¿Dónde pueden vivir los datos? En la reunión del 1/12 quedó dicho que no podemos guardar nada en sus servidores durante el prototipo.
