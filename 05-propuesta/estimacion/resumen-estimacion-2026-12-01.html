@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Estimación del módulo Seguridad de MARA</title>
+<style>
+  @page { size: A4; margin: 18mm 17mm 18mm 17mm; }
+  @page ancha { size: A4 landscape; margin: 12mm; }
+  :root { --azul: #1f4e8c; --tinta: #13253d; --gris: #5a6675; --linea: #c9d3df; --fondo: #f4f7fb; --naranja: #d9822b; }
+  * { box-sizing: border-box; }
+  body { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 10.2pt; line-height: 1.5; color: var(--tinta); margin: 0; }
+  h1 { font-size: 25pt; line-height: 1.12; margin: 0 0 6mm; letter-spacing: -0.01em; }
+  h2 { font-size: 14.5pt; margin: 9mm 0 3mm; color: var(--azul); break-after: avoid; break-inside: avoid; }
+  h2 + p, h3 + p { break-before: avoid; }
+  h2::after { content: ""; display: block; width: 22mm; height: 1.6mm; background: var(--azul); margin-top: 2mm; }
+  h3 { font-size: 11pt; margin: 5mm 0 1.5mm; break-after: avoid; }
+  p { margin: 0 0 2.6mm; }
+  ol, ul { margin: 0 0 2.6mm; padding-left: 5.5mm; }
+  li { margin-bottom: 1.4mm; }
+  code { font-family: Menlo, Consolas, monospace; font-size: 8.8pt; background: var(--fondo); padding: 0 1mm; border-radius: 1mm; }
+  table { width: 100%; border-collapse: collapse; margin: 2mm 0 4mm; font-size: 9.3pt; break-inside: avoid; }
+  th { text-align: left; background: var(--azul); color: #fff; font-weight: 600; padding: 1.6mm 2.2mm; }
+  td { padding: 1.5mm 2.2mm; border-bottom: 0.3mm solid var(--linea); vertical-align: top; }
+  tr.total td { font-weight: 700; border-top: 0.5mm solid var(--tinta); border-bottom: none; }
+  .n { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .portada { height: 255mm; display: flex; flex-direction: column; justify-content: space-between; break-after: page; }
+  .rotulo { font-size: 9pt; letter-spacing: 0.14em; text-transform: uppercase; color: var(--azul); font-weight: 700; margin-bottom: 8mm; }
+  .bajada { font-size: 12.5pt; line-height: 1.45; color: var(--gris); max-width: 150mm; }
+  .cifras { display: grid; grid-template-columns: repeat(4, 1fr); gap: 5mm; margin: 0 0 10mm; }
+  .cifra { border-left: 1.2mm solid var(--azul); padding: 1mm 0 1mm 4mm; }
+  .cifra.vieja { border-left-color: var(--linea); }
+  .cifra .num { font-size: 23pt; font-weight: 800; line-height: 1; letter-spacing: -0.02em; }
+  .cifra.vieja .num { color: var(--gris); }
+  .cifra .txt { font-size: 8.3pt; color: var(--gris); margin-top: 2mm; line-height: 1.3; }
+  .pie { font-size: 8.8pt; color: var(--gris); border-top: 0.3mm solid var(--linea); padding-top: 3mm; display: flex; justify-content: space-between; }
+  .aviso { background: #fff3e0; border-left: 1.2mm solid var(--naranja); padding: 2.5mm 4mm; margin: 3mm 0 4mm; font-size: 9.6pt; break-inside: avoid; }
+  .formula { background: var(--fondo); padding: 2.2mm 4mm; margin: 2mm 0 3.5mm; font-size: 9.8pt; break-inside: avoid; }
+  .salto { break-before: page; }
+  .lamina { page: ancha; break-before: page; }
+  .lamina h2 { margin-top: 0; }
+  .lamina img { max-width: 100%; max-height: 160mm; display: block; margin: 0 auto; }
+  .lamina p { font-size: 9.3pt; color: var(--gris); }
+</style>
+</head>
+<body>
+
+<section class="portada">
+  <div>
+    <div class="rotulo">MARA ERP · Informe interno · Borrador</div>
+    <h1>Estimación de horas del módulo Seguridad</h1>
+    <p class="bajada">El módulo Seguridad completo lleva unas 1.200 horas de construcción y puesta en marcha. La primera estimación daba 2.300. Este informe explica los métodos que se aplicaron, por qué el número bajó a la mitad y qué falta para convertirlo en un presupuesto.</p>
+  </div>
+  <div>
+    <div class="cifras">
+      <div class="cifra"><div class="num">1.200</div><div class="txt">horas, valor central para trabajar el presupuesto</div></div>
+      <div class="cifra"><div class="num">900–1.300</div><div class="txt">horas, rango que sale de la cuenta por analogía</div></div>
+      <div class="cifra"><div class="num">1.500</div><div class="txt">horas, techo con margen para lo que no tiene referencia</div></div>
+      <div class="cifra vieja"><div class="num">2.329</div><div class="txt">horas, estimación del 30/11 antes de calibrar</div></div>
+    </div>
+    <div class="pie"><span>Blackbrand · 1 de diciembre de 2026</span><span>Uso interno. No enviar a MARA.</span></div>
+  </div>
+</section>
+
+<h2>1. Conclusión</h2>
+<p>El número para trabajar es 1.200 horas, con un rango de 900 a 1.300 y un techo de 1.500. Son horas de construcción y puesta en marcha, una sola vez. No incluyen mensualidad ni garantía.</p>
+<p>La estimación del 30/11 daba 2.329 horas. Estaba bien sumada, pero sus tarifas por unidad no venían de ningún proyecto medido. Al aplicar esas mismas tarifas a dos sistemas que el equipo ya construyó, Alba y el CRM de ELECOR, predicen entre 1,2 y 2,2 veces las horas que esos sistemas llevaron.</p>
+<p>El número nuevo se apoya en tres cosas: las horas medidas en esos dos proyectos, un modelo de datos dibujado con 43 tablas, y dos piezas de la tabla original que siguen sin referencia y se sumaron sin tocar.</p>
+<div class="aviso">El paso que más mueve el número no es de estimación. Los seis supuestos de alcance los fijó Pablo el 30/11 y MARA no confirmó ninguno. Cualquiera de ellos pesa más que todo el ajuste que se describe acá.</div>
+
+<h2>2. Punto de partida</h2>
+<p>El proyecto empezó en junio de 2026 con una demo de ingreso con la identidad corporativa. En octubre MARA mandó tres planillas. La reunión del 29/10 mostró que el proceso que más tiempo les cuesta es la OPT (observación de tarea planificada): entre 30 y 45 minutos de carga manual por cada una. El 3/11 llegaron los formularios de liderazgo visible, el 17/11 se validó el flujo de seguridad y el 26/11 llegaron 14 documentos más, entre ellos diez permisos de trabajo.</p>
+<p>La estimación se hizo sobre estos supuestos:</p>
+<ol>
+  <li>El sistema es para toda la mina, con piloto en PS2 y PS3.</li>
+  <li>Se digitalizan todos los documentos recibidos, salvo los checklists de equipos y de herramientas.</li>
+  <li>El sistema reemplaza al Microsoft Forms de observaciones.</li>
+  <li>La aplicación funciona sin conexión.</li>
+  <li>El legajo de habilitaciones no existe y hay que construirlo.</li>
+  <li>El sistema entrega los datos al mismo destino de Glencore al que hoy llega el Forms, que todavía no se conoce.</li>
+</ol>
+<p>Quedan afuera los checklists de equipos y herramientas, la inspección de vehículos, la declaración de fatiga, la integración automática con SAP y el módulo de Órdenes de trabajo.</p>
+
+<h2>3. Método 1: pieza por pieza con PERT</h2>
+<p>El módulo se dividió en 33 piezas, cada una con lo que incluye y el documento de MARA del que sale. Cada pieza lleva tres estimaciones: optimista, probable y pesimista. PERT (técnica de evaluación y revisión de programas) las combina en un valor medio.</p>
+<div class="formula">Media = (optimista + 4 × probable + pesimista) / 6 &nbsp;·&nbsp; Desvío = (pesimista − optimista) / 6</div>
+<table>
+  <tr><th>Bloque</th><th class="n">Horas</th></tr>
+  <tr><td>Planificación: GCOM, tarea crítica, AR, PETS, permisos, legajo</td><td class="n">579</td></tr>
+  <tr><td>Formularios y catálogos</td><td class="n">251</td></tr>
+  <tr><td>Plataforma: ingreso, contratistas, organización, firma, Azure, revisión de TI</td><td class="n">247</td></tr>
+  <tr><td>Reportes y envío de datos a Glencore</td><td class="n">200</td></tr>
+  <tr><td>Trabajo sin conexión</td><td class="n">180</td></tr>
+  <tr><td>Verificación: OPT, VTAR, SI, inspección, parada de tarea</td><td class="n">157</td></tr>
+  <tr><td>Seguimiento de acciones</td><td class="n">83</td></tr>
+  <tr><td>Subtotal de desarrollo</td><td class="n">1.697</td></tr>
+  <tr><td>Pruebas, 15 % del desarrollo</td><td class="n">255</td></tr>
+  <tr><td>Gestión, 10 % del desarrollo</td><td class="n">170</td></tr>
+  <tr><td>Proyecto: diseño, relevamiento, piloto, documentación</td><td class="n">207</td></tr>
+  <tr class="total"><td>Total</td><td class="n">2.329</td></tr>
+</table>
+<p>El desvío del total se calculó como si todas las piezas se desviaran juntas, porque las hace el mismo equipo. Da 398 horas, y con eso el P80 (el valor que se cumple ocho de cada diez veces) es 2.663 horas.</p>
+<p>La tabla completa está en <code>tabla.md</code> y se regenera con <code>inventario.py</code>.</p>
+
+<h2>4. Método 2: conteo de unidades</h2>
+<p>El segundo método cuenta en los documentos las unidades que generan trabajo y les aplica una tarifa en horas por unidad.</p>
+<table>
+  <tr><th>Unidad</th><th class="n">Cantidad</th><th class="n">Horas por unidad</th><th class="n">Horas</th></tr>
+  <tr><td>Campos y rótulos de los 16 formularios</td><td class="n">1.285</td><td class="n">0,15</td><td class="n">193</td></tr>
+  <tr><td>Reglas propias</td><td class="n">68</td><td class="n">4</td><td class="n">272</td></tr>
+  <tr><td>Transiciones de estado</td><td class="n">28</td><td class="n">4</td><td class="n">112</td></tr>
+  <tr><td>Entidades</td><td class="n">30</td><td class="n">6</td><td class="n">180</td></tr>
+  <tr><td>Pantallas específicas</td><td class="n">20</td><td class="n">12</td><td class="n">240</td></tr>
+  <tr><td>Parte contada</td><td class="n"></td><td class="n"></td><td class="n">997</td></tr>
+  <tr><td>Piezas no contables, tomadas del método 1</td><td class="n"></td><td class="n"></td><td class="n">680</td></tr>
+  <tr class="total"><td>Desarrollo</td><td class="n"></td><td class="n"></td><td class="n">1.677</td></tr>
+</table>
+<p>Con el mismo 25 % de pruebas y gestión y las mismas 207 horas de proyecto, da 2.303 horas. La diferencia con el método 1 es del 1 %.</p>
+<p>Esa coincidencia prueba poco. Los dos métodos comparten el 41 % del desarrollo, y las cinco tarifas se fijaron el mismo día y con el resultado del primero a la vista. El conteo quedó como inventario de unidades para calibrar, que es para lo que se usó después.</p>
+
+<h2>5. Observaciones a la estimación del 30/11</h2>
+<ol>
+  <li>El alcance estimado es más grande que el que pidió quien está en la conversación. El hilo de correo se llama "APP de gestión digital del Mineraloducto", y Orlando Campos y Raúl Carrizo son de la operación del ducto. Toda la mina, el reemplazo del Forms y la entrega de datos a Glencore los deciden Seguridad, Sistemas y Glencore, que no participaron.</li>
+  <li>Los rangos de tres puntos son talles. 21 de las 33 piezas usan una de seis ternas repetidas, como 24/40/64 o 32/56/90. El P80 hereda una precisión que la entrada no tiene.</li>
+  <li>El 15 % de pruebas no sale de ningún proyecto. En el CRM hay 595 commits de corrección contra 362 de función nueva.</li>
+  <li>No hay etapas. El cliente describió un problema concreto, la OPT, y la estimación cotiza el módulo entero.</li>
+</ol>
+
+<h2>6. Calibración contra Alba y el CRM</h2>
+<p>Se midieron dos sistemas que el equipo ya construyó, en las mismas unidades que usa el conteo.</p>
+<h3>Cómo se midieron las horas</h3>
+<p>Los commits no registran horas, solo el momento en que se hizo cada uno. Se agruparon en sesiones: si entre dos commits pasa menos de cierto tiempo, ese intervalo cuenta como trabajo, y a cada sesión se le suma un tiempo de arranque. En Alba, según el silencio que se tolere, da entre 155 y 319 horas. Se tomó 250 como valor central. La propuesta v7 declara el sistema al 78 %, lo que lleva el sistema completo a 320 horas.</p>
+<p>En el CRM los commits están más espaciados y se usaron dos medidas: 817 horas por sesiones, y 1.408 horas tomando los 247 días-persona con commits al ritmo medido en Alba, que es de 5,7 horas por día.</p>
+<table>
+  <tr><th></th><th class="n">Alba</th><th class="n">CRM</th></tr>
+  <tr><td>Período</td><td class="n">8/9 al 12/11</td><td class="n">marzo a noviembre</td></tr>
+  <tr><td>Personas</td><td class="n">1</td><td class="n">4</td></tr>
+  <tr><td>Tablas creadas por el equipo</td><td class="n">26</td><td class="n">66</td></tr>
+  <tr><td>Columnas</td><td class="n">317</td><td class="n">1.048</td></tr>
+  <tr><td>Funciones SQL</td><td class="n">66</td><td class="n">92</td></tr>
+  <tr><td>Pantallas</td><td class="n">15</td><td class="n">72</td></tr>
+  <tr><td>Horas medidas</td><td class="n">320</td><td class="n">820 a 1.400</td></tr>
+  <tr><td>Horas que predicen las tarifas del conteo</td><td class="n">544 a 648</td><td class="n">1.660 a 1.790</td></tr>
+  <tr class="total"><td>Relación entre lo predicho y lo medido</td><td class="n">1,7 a 2</td><td class="n">1,2 a 2,2</td></tr>
+</table>
+<p>En el CRM la relación es un piso. Sus horas medidas incluyen la factura electrónica con ARCA, la ingesta de correo y ocho meses de correcciones, y la predicción no incluye nada de eso.</p>
+<h3>Primer ajuste: solo la parte contada</h3>
+<p>Con una relación entre 1,5 y 2, las 997 horas contadas bajan a entre 500 y 665. Dejando igual las 680 no contables, el 25 % y las 207 de proyecto, el total queda entre 1.700 y 1.900 horas.</p>
+<p>Este ajuste se quedó corto. Las tres líneas que no tocó son más de la mitad del total y ninguna está medida. Decir que el módulo lleva 1.700 horas es decir que cuesta más que todo el CRM, que tiene más tablas y más pantallas.</p>
+<h3>Análogos de piezas no contables</h3>
+<p>Las horas del CRM se repartieron por tema según el texto de los commits. Es una aproximación gruesa.</p>
+<table>
+  <tr><th>Tema en el CRM</th><th class="n">Horas</th><th>Pieza de MARA</th><th class="n">PERT</th></tr>
+  <tr><td>Factura electrónica con ARCA</td><td class="n">49 a 84</td><td>G4, envío a Glencore</td><td class="n">67</td></tr>
+  <tr><td>Roles, permisos, organizaciones</td><td class="n">41 a 71</td><td>A1 + A2 + A3</td><td class="n">115</td></tr>
+  <tr><td>PDF y exportación</td><td class="n">65 a 110</td><td>G2, informes y PDF</td><td class="n">41</td></tr>
+  <tr><td>Infraestructura y despliegue</td><td class="n">17 a 30</td><td>A5, Azure del cliente</td><td class="n">59</td></tr>
+</table>
+<p>La pieza G4 queda respaldada. La G2 está baja. La A5 no es comparable, porque el CRM corre en Vercel y MARA exige la suscripción de Azure del cliente.</p>
+
+<h2>7. Método 3: analogía por tabla</h2>
+<p>El tercer método usa la tabla de la base de datos como unidad de tamaño del sistema entero. Las horas por tabla incluyen todo lo que se hizo alrededor: pantallas, reglas, permisos de acceso, pruebas, correcciones y despliegue.</p>
+<table>
+  <tr><th>Proyecto</th><th class="n">Horas</th><th class="n">Tablas</th><th class="n">Horas por tabla</th></tr>
+  <tr><td>Alba</td><td class="n">320</td><td class="n">26</td><td class="n">12,3</td></tr>
+  <tr><td>CRM, horas por sesiones</td><td class="n">817</td><td class="n">66</td><td class="n">12,4</td></tr>
+  <tr><td>CRM, horas por días-persona</td><td class="n">1.408</td><td class="n">66</td><td class="n">21,3</td></tr>
+</table>
+<p>El modelo de MARA tiene 43 tablas, contadas en el diagrama de clases de la sección 8.</p>
+<table>
+  <tr><th>Componente</th><th class="n">Mínimo</th><th class="n">Máximo</th><th>De dónde sale</th></tr>
+  <tr><td>43 tablas a 12 y a 21 horas</td><td class="n">516</td><td class="n">903</td><td>Alba, CRM y el diagrama de clases</td></tr>
+  <tr><td>Trabajo sin conexión</td><td class="n">180</td><td class="n">180</td><td>Piezas C1 y C2 del método 1, sin calibrar</td></tr>
+  <tr><td>Proyecto</td><td class="n">207</td><td class="n">207</td><td>Piezas H1 a H4 del método 1, sin calibrar</td></tr>
+  <tr class="total"><td>Total</td><td class="n">903</td><td class="n">1.290</td><td></td></tr>
+</table>
+<p>El trabajo sin conexión se suma aparte porque ninguno de los dos proyectos lo tiene. El bloque Proyecto se suma porque el relevamiento, el diseño y el piloto no dejan commits.</p>
+<p>El punto medio es 1.100 horas. El valor de trabajo se subió a 1.200 por dos faltantes: las horas por commits no ven el tiempo sin commits, y la gestión del proyecto no está en ningún renglón (en el método 1 era un 10 %, que acá serían unas 100 horas). El techo de 1.500 es el máximo más un margen de 200 horas para el circuito de permisos y el trabajo sin conexión. Esos dos ajustes son criterio y no salen de una cuenta.</p>
+
+<h2>8. Modelo UML</h2>
+<p>UML (lenguaje unificado de modelado) es un estándar de diagramas para describir un sistema antes de programarlo. Se hicieron dos: el de clases, que muestra las entidades y sus relaciones, y el de estados, que muestra por qué estados pasa cada entidad y qué la mueve de uno a otro.</p>
+<p>Los diagramas no estiman horas. Convierten en cantidades contadas dos números que antes eran supuestos.</p>
+<table>
+  <tr><th>Cantidad</th><th>Antes</th><th class="n">Contado en el diagrama</th></tr>
+  <tr><td>Tablas</td><td>30 entidades en una lista; se suponían 45 a 60 al implementar</td><td class="n">43</td></tr>
+  <tr><td>Transiciones de estado</td><td>28 en el conteo</td><td class="n">39</td></tr>
+</table>
+<p>Las 13 tablas que no estaban en la lista aparecen al dibujar las relaciones. Un ejemplo es la asignación de verificación que hace la GCOM, y otro son los controles que el AR declara y la OPT después verifica.</p>
+<table>
+  <tr><th>Paquete</th><th class="n">De la lista</th><th class="n">Nuevas</th><th>Cuáles son las nuevas</th></tr>
+  <tr><td>Organización</td><td class="n">5</td><td class="n">3</td><td>Superintendencia, membresía, turno</td></tr>
+  <tr><td>Habilitaciones</td><td class="n">3</td><td class="n">0</td><td></td></tr>
+  <tr><td>Catálogo</td><td class="n">3</td><td class="n">1</td><td>Celda de la matriz de riesgo</td></tr>
+  <tr><td>Planificación</td><td class="n">8</td><td class="n">6</td><td>Asignación de verificación, PPM de la tarea, peligro marcado en el AR, control declarado en el AR, tipo de permiso, permiso que aplica al AR</td></tr>
+  <tr><td>Formularios</td><td class="n">8</td><td class="n">2</td><td>Observación, control verificado</td></tr>
+  <tr><td>Seguimiento</td><td class="n">3</td><td class="n">1</td><td>Envío a Glencore</td></tr>
+  <tr class="total"><td>Total</td><td class="n">30</td><td class="n">13</td><td></td></tr>
+</table>
+<table>
+  <tr><th>Entidad con estados</th><th class="n">En el conteo</th><th class="n">En el diagrama</th></tr>
+  <tr><td>Permiso de trabajo</td><td class="n">10</td><td class="n">11</td></tr>
+  <tr><td>Análisis de riesgo</td><td class="n">5</td><td class="n">7</td></tr>
+  <tr><td>Tarea crítica</td><td class="n">4</td><td class="n">8</td></tr>
+  <tr><td>Acción</td><td class="n">6</td><td class="n">8</td></tr>
+  <tr><td>Habilitación</td><td class="n">3</td><td class="n">5</td></tr>
+  <tr class="total"><td>Total</td><td class="n">28</td><td class="n">39</td></tr>
+</table>
+<p>Las tablas nuevas, los estados y las condiciones de cada transición son propuesta nuestra a partir de los documentos. MARA no los validó y Nicolás todavía no los revisó. Los dos diagramas están al final de este informe y el archivo editable es <code>03-dominio/uml/modelo-seguridad.drawio</code>.</p>
+
+<h2>9. Los resultados lado a lado</h2>
+<table>
+  <tr><th>Método</th><th class="n">Horas</th><th>En qué se apoya</th></tr>
+  <tr><td>1. PERT por piezas</td><td class="n">2.329</td><td>Criterio, pieza por pieza</td></tr>
+  <tr><td>2. Conteo de unidades</td><td class="n">2.303</td><td>Cantidades de los documentos y tarifas a criterio</td></tr>
+  <tr><td>Conteo con la parte contada calibrada</td><td class="n">1.700 a 1.900</td><td>Tarifas corregidas con Alba y el CRM; el resto sin tocar</td></tr>
+  <tr><td>3. Analogía por tabla</td><td class="n">900 a 1.300</td><td>Horas medidas en Alba y el CRM, y 43 tablas del diagrama</td></tr>
+  <tr class="total"><td>Valor de trabajo</td><td class="n">1.200</td><td>Techo de 1.500</td></tr>
+</table>
+<p>La diferencia entre la tercera y la cuarta fila es la zona que ningún proyecto de referencia mide: las piezas no contables y los porcentajes de pruebas y gestión.</p>
+
+<h2>10. Qué está medido y qué es criterio</h2>
+<p>Están medidos los campos de los formularios, las tablas y columnas de Alba y del CRM, la cantidad de commits y los días con actividad de cada persona.</p>
+<p>Son criterio las horas de Alba y del CRM, que se dedujeron de los horarios de commits y tienen un rango ancho. También el 78 % de avance de Alba, que es el que figura en la propuesta v7 y no se verificó. También las 13 tablas nuevas y las 39 transiciones, que salen de un modelo hecho por una sola persona.</p>
+<p>La cuenta por tabla supone que una tabla de MARA cuesta lo mismo que una de Alba o del CRM. Hay razones en los dos sentidos. Los 16 formularios se cargan en un motor de plantillas y no agregan tablas, lo que abarata. El circuito de permisos y el AR tienen más lógica por tabla que un CRM, lo que encarece.</p>
+<p>Dos condiciones de MARA no existieron en los proyectos de referencia: la revisión de TI de Glencore y la validación formulario por formulario con el área de Seguridad.</p>
+
+<h2>11. Qué no incluyen las 1.200 horas</h2>
+<p>Las 1.200 horas terminan cuando el sistema está en uso en la mina. No incluyen la mensualidad, que según el modelo de licencia cubre el mantenimiento correctivo, preventivo y adaptativo, ni el soporte a usuarios. Esas horas no están estimadas en ningún archivo.</p>
+<p>Tampoco incluyen una garantía. Las correcciones del piloto y de los primeros meses de uso son muchas, y hay que decidir si se cargan a la implementación o a la licencia. La propuesta v7 de Alba daba 90 días de arreglos sin costo.</p>
+
+<h2>12. Etapa de liderazgo visible</h2>
+<p>El módulo se puede vender por etapas. La primera sería liderazgo visible: plataforma, motor de plantillas, OPT, VTAR, SI, inspección de área, acciones, tablero y PDF. Con las tarifas originales daba 1.300 horas. Con la calibración queda entre 700 y 950.</p>
+<p>Esa etapa responde al problema que el cliente describió el 29/10 y es la que menos depende de terceros, salvo por la respuesta sobre el Forms.</p>
+
+<h2>13. Camino recomendado</h2>
+<ol>
+  <li>Cerrar el alcance con MARA. Mandar los seis supuestos y las preguntas de profundidad, que están redactadas en <code>02-relevamiento/preguntas-profundidad-seguridad.md</code>. Hay que saber si el sistema es para el Mineraloducto o para toda la mina, si reemplaza al Forms y quién lo aprueba del lado de Seguridad y de Glencore.</li>
+  <li>Validar el modelo con Nicolás. Si corrige y acepta los diagramas, las 43 tablas y las 39 transiciones pasan a ser del equipo.</li>
+  <li>Estimar por tres vías independientes. La analogía ya está. Falta que Sol o Nicolás estimen las piezas sin ver estos números, y reemplazar las horas deducidas de commits por las horas que Sol y Gonzalo trabajaron. Las piezas donde las vías difieran más de un 50 % se discuten una por una.</li>
+  <li>Vender un descubrimiento pago, de dos a tres semanas, para las dos piezas sin referencia: una prueba de trabajo sin conexión en PS2 o PS3, y la identificación del destino de los datos en Glencore.</li>
+  <li>Armar el precio entre dos límites. El piso es el costo: las horas por lo que cuesta la hora del equipo, más margen. El techo es lo que vale para MARA: el ahorro de 11 a 16 horas por supervisor por mes y lo que cobran los productos de seguridad que compiten. El precio se reparte en implementación y licencia.</li>
+</ol>
+<p>Los pasos 1 y 2 no dependen de nadie fuera de Blackbrand. El 3 depende de Sol. El 4 y el 5 dependen de la respuesta de MARA.</p>
+
+<h2>14. Archivos</h2>
+<table>
+  <tr><th>Archivo</th><th>Qué tiene</th></tr>
+  <tr><td><code>05-propuesta/estimacion/inventario.py</code> y <code>tabla.md</code></td><td>Método 1: las 33 piezas con PERT</td></tr>
+  <tr><td><code>05-propuesta/estimacion/conteo.py</code></td><td>Método 2: conteo de unidades</td></tr>
+  <tr><td><code>05-propuesta/estimacion/justificacion.md</code></td><td>Justificación del 30/11, anterior a la calibración</td></tr>
+  <tr><td><code>03-dominio/uml/modelo-seguridad.drawio</code></td><td>Diagrama de clases y diagramas de estados</td></tr>
+  <tr><td><code>03-dominio/relaciones-seguridad.md</code></td><td>Análisis de relaciones entre documentos, base del modelo</td></tr>
+</table>
+<p>La medición de Alba y del CRM se hizo sobre clones temporales de <code>APILabs1/Alba-CRM</code> y <code>APILabs1/CRM</code> (rama <code>dev</code> al 30/11). Todavía no está guardada como script en el repo.</p>
+
+<section class="lamina">
+  <h2>Anexo A. Diagrama de clases</h2>
+  <p>En azul, las 30 entidades de la lista original. En naranja punteado, las 13 tablas que aparecieron al dibujar las relaciones.</p>
+  <img src="../../03-dominio/uml/clases.png" alt="Diagrama de clases del módulo Seguridad">
+</section>
+
+<section class="lamina alta">
+  <h2>Anexo B. Diagramas de estados</h2>
+  <img src="../../03-dominio/uml/estados.png" alt="Diagramas de estados del módulo Seguridad">
+</section>
+
+</body>
+</html>

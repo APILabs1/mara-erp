@@ -1,0 +1,298 @@
+<mxfile host="Electron">
+  <diagram id="seguridad" name="Flujo de seguridad">
+    <mxGraphModel dx="1386" dy="755" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2096" pageHeight="1406" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="c11" parent="1" style="rounded=0;fillColor=#fafbfd;strokeColor=#c9d3df;movable=0;resizable=0;" value="" vertex="1">
+          <mxGeometry height="162" width="2096" as="geometry" />
+        </mxCell>
+        <mxCell id="c12" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#1f4e8c;strokeColor=none;fontColor=#ffffff;fontStyle=1;movable=0;" value="Programación&lt;br&gt;(SAP)" vertex="1">
+          <mxGeometry height="162" width="120" as="geometry" />
+        </mxCell>
+        <mxCell id="c13" parent="1" style="rounded=0;fillColor=#ffffff;strokeColor=#c9d3df;movable=0;resizable=0;" value="" vertex="1">
+          <mxGeometry height="162" width="2096" y="162" as="geometry" />
+        </mxCell>
+        <mxCell id="c14" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#1f4e8c;strokeColor=none;fontColor=#ffffff;fontStyle=1;movable=0;" value="Reunión GCOM&lt;br&gt;por turno&lt;br&gt;y por sector" vertex="1">
+          <mxGeometry height="162" width="120" y="162" as="geometry" />
+        </mxCell>
+        <mxCell id="c15" parent="1" style="rounded=0;fillColor=#fafbfd;strokeColor=#c9d3df;movable=0;resizable=0;" value="" vertex="1">
+          <mxGeometry height="275" width="2096" y="325" as="geometry" />
+        </mxCell>
+        <mxCell id="c16" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#1f4e8c;strokeColor=none;fontColor=#ffffff;fontStyle=1;movable=0;" value="Operador&lt;br&gt;planifica" vertex="1">
+          <mxGeometry height="275" width="120" y="325" as="geometry" />
+        </mxCell>
+        <mxCell id="c17" parent="1" style="rounded=0;fillColor=#ffffff;strokeColor=#c9d3df;movable=0;resizable=0;" value="" vertex="1">
+          <mxGeometry height="175" width="2096" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="c18" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#1f4e8c;strokeColor=none;fontColor=#ffffff;fontStyle=1;movable=0;" value="Supervisor y&lt;br&gt;coordinador&lt;br&gt;habilitan" vertex="1">
+          <mxGeometry height="175" width="120" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="c19" parent="1" style="text;html=1;fillColor=#13253d;fontColor=#ffffff;fontStyle=1;fontSize=14;align=center;spacingLeft=20;verticalAlign=middle;" value="Después de la firma y la autorización: ejecución, verificación de los mandos medios, cierre y registro" vertex="1">
+          <mxGeometry height="62" width="2096" y="775" as="geometry" />
+        </mxCell>
+        <mxCell id="c20" parent="1" style="rounded=0;fillColor=#fafbfd;strokeColor=#c9d3df;movable=0;resizable=0;" value="" vertex="1">
+          <mxGeometry height="338" width="2096" y="838" as="geometry" />
+        </mxCell>
+        <mxCell id="c21" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#1f4e8c;strokeColor=none;fontColor=#ffffff;fontStyle=1;movable=0;" value="Mandos medios&lt;br&gt;verifican&lt;br&gt;en campo" vertex="1">
+          <mxGeometry height="338" width="120" y="838" as="geometry" />
+        </mxCell>
+        <mxCell id="c22" parent="1" style="rounded=0;fillColor=#ffffff;strokeColor=#c9d3df;movable=0;resizable=0;" value="" vertex="1">
+          <mxGeometry height="231" width="2096" y="1175" as="geometry" />
+        </mxCell>
+        <mxCell id="c23" parent="1" style="rounded=0;html=1;whiteSpace=wrap;fillColor=#1f4e8c;strokeColor=none;fontColor=#ffffff;fontStyle=1;movable=0;" value="Registro y&lt;br&gt;seguimiento" vertex="1">
+          <mxGeometry height="231" width="120" y="1175" as="geometry" />
+        </mxCell>
+        <mxCell id="sap" parent="1" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fontSize=12;fillColor=#e6eef8;strokeColor=#1f4e8c;fontColor=#13253d;" value="&lt;b&gt;Programa semanal en SAP&lt;/b&gt;&lt;br&gt;órdenes de trabajo&lt;br&gt;con horas-hombre" vertex="1">
+          <mxGeometry height="64" width="180" x="180" y="49" as="geometry" />
+        </mxCell>
+        <mxCell id="imp" parent="1" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fontSize=12;fillColor=#e6eef8;strokeColor=#1f4e8c;fontColor=#13253d;" value="&lt;b&gt;Tarea imprevista&lt;/b&gt;&lt;br&gt;ej.: llega un camión&lt;br&gt;de combustible" vertex="1">
+          <mxGeometry height="64" width="180" x="446" y="49" as="geometry" />
+        </mxCell>
+        <mxCell id="otn" parent="1" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fontSize=12;fillColor=#e6eef8;strokeColor=#1f4e8c;fontColor=#13253d;" value="&lt;b&gt;Orden de trabajo nueva&lt;/b&gt;&lt;br&gt;las postergadas&lt;br&gt;se reprograman" vertex="1">
+          <mxGeometry height="64" width="180" x="712" y="49" as="geometry" />
+        </mxCell>
+        <mxCell id="q1" parent="1" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fontSize=12;fillColor=#fff3e0;strokeColor=#d9822b;fontColor=#6b3a07;dashed=1;" value="&lt;b&gt;¿Cómo pasan las tareas&lt;/b&gt;&lt;br&gt;de SAP a nuestro sistema?" vertex="1">
+          <mxGeometry height="48" width="200" x="1008" y="57" as="geometry" />
+        </mxCell>
+        <mxCell id="a1" parent="1" style="ellipse;html=1;fontStyle=1;fillColor=#13253d;fontColor=#ffffff;" value="A" vertex="1">
+          <mxGeometry height="32" width="32" x="2038" y="672" as="geometry" />
+        </mxCell>
+        <mxCell id="q2" parent="1" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fontSize=12;fillColor=#e5f4ea;strokeColor=#2e7d4f;fontColor=#163d27;" value="&lt;b&gt;Formulario GCOM (por turno)&lt;/b&gt;&lt;br&gt;A: desempeño del turno anterior&lt;br&gt;B: tareas, PPM y controles&lt;br&gt;C: qué OPT y SI, y quién&lt;br&gt;D: mejoras, quién y cuándo" vertex="1">
+          <mxGeometry height="104" width="200" x="170" y="192" as="geometry" />
+        </mxCell>
+        <mxCell id="gcom" parent="1" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fontSize=12;fillColor=#e6eef8;strokeColor=#1f4e8c;fontColor=#13253d;" value="&lt;b&gt;Define y aprueba&lt;/b&gt;&lt;br&gt;las tareas críticas" vertex="1">
+          <mxGeometry height="64" width="190" x="441" y="212" as="geometry" />
+        </mxCell>
+        <mxCell id="ppm" parent="1" style="rhombus;html=1;whiteSpace=wrap;fontSize=12;fillColor=#e6eef8;strokeColor=#1f4e8c;fontColor=#13253d;" value="&lt;b&gt;¿Asociada&lt;/b&gt;&lt;br&gt;a un PPM?" vertex="1">
+          <mxGeometry height="80" width="144" x="730" y="204" as="geometry" />
+        </mxCell>
+        <mxCell id="tv" parent="1" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fontSize=12;fillColor=#e6eef8;strokeColor=#6b3fa0;fontColor=#13253d;strokeWidth=2;" value="&lt;b&gt;Asigna la verificación&lt;/b&gt;&lt;br&gt;OPT o SI (parte C del formulario)&lt;br&gt;la VTAR no figura en el formulario" vertex="1">
+          <mxGeometry height="64" width="200" x="1008" y="212" as="geometry" />
+        </mxCell>
+        <mxCell id="mppm" parent="1" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fontSize=12;fillColor=#e5f4ea;strokeColor=#2e7d4f;fontColor=#163d27;" value="&lt;b&gt;Guía de riesgos y&lt;/b&gt;&lt;br&gt;controles críticos&lt;br&gt;11 PPM + 3 estándares" vertex="1">
+          <mxGeometry height="64" width="180" x="181" y="468" as="geometry" />
+        </mxCell>
+        <mxCell id="pets" parent="1" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fontSize=12;fillColor=#e5f4ea;strokeColor=#2e7d4f;fontColor=#163d27;" value="&lt;b&gt;PETS (modelo recibido)&lt;/b&gt;&lt;br&gt;procedimiento estable&lt;br&gt;ISO 45001 en rediseño" vertex="1">
+          <mxGeometry height="64" width="190" x="176" y="348" as="geometry" />
+        </mxCell>
+        <mxCell id="ar" parent="1" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fontSize=12;fillColor=#e5f4ea;strokeColor=#2e7d4f;fontColor=#163d27;" value="&lt;b&gt;Análisis de riesgo (AR)&lt;/b&gt;&lt;br&gt;matriz 5×5&lt;br&gt;13 peligros mortales" vertex="1">
+          <mxGeometry height="64" width="190" x="441" y="448" as="geometry" />
+        </mxCell>
+        <mxCell id="per" parent="1" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fontSize=12;fillColor=#e5f4ea;strokeColor=#6b3fa0;fontColor=#163d27;strokeWidth=2;" value="&lt;b&gt;PER 01 autorización&lt;/b&gt;&lt;br&gt;contiene los específicos: 02-06 y 11-14&lt;br&gt;sin PETS: procedimiento propio (secc. 6-7)" vertex="1">
+          <mxGeometry height="72" width="230" x="690" y="354" as="geometry" />
+        </mxCell>
+        <mxCell id="q3" parent="1" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fontSize=12;fillColor=#fff3e0;strokeColor=#6b3fa0;fontColor=#6b3a07;dashed=1;strokeWidth=2;" value="&lt;b&gt;PER 01: contratistas externos o trabajo&lt;/b&gt;&lt;br&gt;con permiso específico (secc. 1); va después&lt;br&gt;del AR o PETS. ¿La operación lo cumple?&lt;br&gt;El 17/11 dijeron que no lo usan" vertex="1">
+          <mxGeometry height="76" width="250" x="680" y="524" as="geometry" />
+        </mxCell>
+        <mxCell id="chk" parent="1" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fontSize=12;fillColor=#e5f4ea;strokeColor=#2e7d4f;fontColor=#163d27;" value="&lt;b&gt;Checklist preuso: 4 equipos&lt;/b&gt;&lt;br&gt;Checklist de pañol:&lt;br&gt;16 herramientas" vertex="1">
+          <mxGeometry height="64" width="200" x="1008" y="362" as="geometry" />
+        </mxCell>
+        <mxCell id="cam" parent="1" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fontSize=12;fillColor=#f2f2f2;strokeColor=#888888;fontColor=#444444;dashed=1;" value="&lt;b&gt;Vehículos: ya en Forms&lt;/b&gt;&lt;br&gt;Fatiga y matafuegos:&lt;br&gt;sin recibir" vertex="1">
+          <mxGeometry height="64" width="200" x="1008" y="503" as="geometry" />
+        </mxCell>
+        <mxCell id="lf" parent="1" style="rhombus;html=1;whiteSpace=wrap;fontSize=12;fillColor=#e6eef8;strokeColor=#1f4e8c;fontColor=#13253d;" value="&lt;b&gt;Lista final&lt;/b&gt;&lt;br&gt;del AR&lt;br&gt;¿todo SÍ?" vertex="1">
+          <mxGeometry height="92" width="144" x="1316" y="416" as="geometry" />
+        </mxCell>
+        <mxCell id="stop" parent="1" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fontSize=12;fillColor=#e6eef8;strokeColor=#1f4e8c;fontColor=#13253d;" value="&lt;b&gt;No empieza la tarea&lt;/b&gt;&lt;br&gt;avisa al supervisor" vertex="1">
+          <mxGeometry height="48" width="180" x="1551" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="q4" parent="1" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fontSize=12;fillColor=#fff3e0;strokeColor=#d9822b;fontColor=#6b3a07;dashed=1;" value="&lt;b&gt;¿De qué sistema salen&lt;/b&gt;&lt;br&gt;habilitaciones&lt;br&gt;y vencimientos?" vertex="1">
+          <mxGeometry height="64" width="185" x="709" y="656" as="geometry" />
+        </mxCell>
+        <mxCell id="cred" parent="1" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fontSize=12;fillColor=#fbe9e9;strokeColor=#b23b3b;fontColor=#5c1a1a;" value="&lt;b&gt;Hoy: credencial plastificada&lt;/b&gt;&lt;br&gt;Pedido: legajo digital&lt;br&gt;en el teléfono" vertex="1">
+          <mxGeometry height="64" width="200" x="1008" y="656" as="geometry" />
+        </mxCell>
+        <mxCell id="hab" parent="1" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fontSize=12;fillColor=#e6eef8;strokeColor=#1f4e8c;fontColor=#13253d;" value="&lt;b&gt;Verifica habilitaciones&lt;/b&gt;&lt;br&gt;e inducciones&lt;br&gt;del personal" vertex="1">
+          <mxGeometry height="64" width="180" x="1298" y="656" as="geometry" />
+        </mxCell>
+        <mxCell id="fir" parent="1" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fontSize=12;fillColor=#e6eef8;strokeColor=#6b3fa0;fontColor=#13253d;strokeWidth=2;" value="&lt;b&gt;Firma el AR o el&lt;/b&gt;&lt;br&gt;registro del PETS" vertex="1">
+          <mxGeometry height="48" width="180" x="1551" y="664" as="geometry" />
+        </mxCell>
+        <mxCell id="a2" parent="1" style="ellipse;html=1;fontStyle=1;fillColor=#13253d;fontColor=#ffffff;" value="A" vertex="1">
+          <mxGeometry height="32" width="32" x="140" y="972" as="geometry" />
+        </mxCell>
+        <mxCell id="ej" parent="1" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fontSize=12;fillColor=#e6eef8;strokeColor=#1f4e8c;fontColor=#13253d;" value="&lt;b&gt;Ejecución&lt;/b&gt;&lt;br&gt;de la tarea" vertex="1">
+          <mxGeometry height="48" width="150" x="220" y="964" as="geometry" />
+        </mxCell>
+        <mxCell id="c24" parent="1" style="text;html=1;fillColor=none;strokeColor=none;fontColor=#5a6675;fontStyle=2;fontSize=11;whiteSpace=wrap;" value="el tipo lo asigna la GCOM;&lt;br&gt;la SI surge en el momento" vertex="1">
+          <mxGeometry height="36" width="300" x="160" y="1128" as="geometry" />
+        </mxCell>
+        <mxCell id="vtar" parent="1" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fontSize=12;fillColor=#e5f4ea;strokeColor=#2e7d4f;fontColor=#163d27;" value="&lt;b&gt;VTAR · form. 5 · superintendentes&lt;/b&gt;" vertex="1">
+          <mxGeometry height="32" width="250" x="476" y="874" as="geometry" />
+        </mxCell>
+        <mxCell id="opt" parent="1" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fontSize=12;fillColor=#e5f4ea;strokeColor=#2e7d4f;fontColor=#163d27;" value="&lt;b&gt;OPT · form. 6 · tareas críticas&lt;/b&gt;" vertex="1">
+          <mxGeometry height="32" width="250" x="476" y="939" as="geometry" />
+        </mxCell>
+        <mxCell id="si" parent="1" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fontSize=12;fillColor=#e5f4ea;strokeColor=#2e7d4f;fontColor=#163d27;" value="&lt;b&gt;SI · form. 7 · espontánea&lt;/b&gt;" vertex="1">
+          <mxGeometry height="32" width="250" x="476" y="1004" as="geometry" />
+        </mxCell>
+        <mxCell id="ins" parent="1" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fontSize=12;fillColor=#e5f4ea;strokeColor=#2e7d4f;fontColor=#163d27;" value="&lt;b&gt;Inspección de área · form. 8&lt;/b&gt;" vertex="1">
+          <mxGeometry height="32" width="250" x="476" y="1069" as="geometry" />
+        </mxCell>
+        <mxCell id="des" parent="1" style="rhombus;html=1;whiteSpace=wrap;fontSize=12;fillColor=#e6eef8;strokeColor=#1f4e8c;fontColor=#13253d;" value="&lt;b&gt;¿Desvío?&lt;/b&gt;" vertex="1">
+          <mxGeometry height="72" width="140" x="934" y="952" as="geometry" />
+        </mxCell>
+        <mxCell id="para" parent="1" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fontSize=12;fillColor=#e6eef8;strokeColor=#1f4e8c;fontColor=#13253d;" value="&lt;b&gt;Se para la tarea&lt;/b&gt;&lt;br&gt;hasta corregir" vertex="1">
+          <mxGeometry height="48" width="180" x="1226" y="895" as="geometry" />
+        </mxCell>
+        <mxCell id="ref" parent="1" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fontSize=12;fillColor=#e6eef8;strokeColor=#1f4e8c;fontColor=#13253d;" value="&lt;b&gt;Refuerzo positivo&lt;/b&gt;&lt;br&gt;al personal" vertex="1">
+          <mxGeometry height="48" width="180" x="1226" y="1051" as="geometry" />
+        </mxCell>
+        <mxCell id="q6" parent="1" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fontSize=12;fillColor=#fff3e0;strokeColor=#6b3fa0;fontColor=#6b3a07;dashed=1;strokeWidth=2;" value="&lt;b&gt;¿Cuál es el proceso de&lt;/b&gt;&lt;br&gt;gestión del cambio?&lt;br&gt;PER 01: se revisa la misma&lt;br&gt;autorización · VTAR, ítem 15" vertex="1">
+          <mxGeometry height="72" width="200" x="1541" y="887" as="geometry" />
+        </mxCell>
+        <mxCell id="fot" parent="1" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fontSize=12;fillColor=#fbe9e9;strokeColor=#b23b3b;fontColor=#5c1a1a;" value="&lt;b&gt;Fotos y videos&lt;/b&gt;&lt;br&gt;con el teléfono,&lt;br&gt;enviados por Teams" vertex="1">
+          <mxGeometry height="64" width="200" x="1541" y="1056" as="geometry" />
+        </mxCell>
+        <mxCell id="pap" parent="1" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fontSize=12;fillColor=#fbe9e9;strokeColor=#b23b3b;fontColor=#5c1a1a;" value="&lt;b&gt;Formulario en papel&lt;/b&gt;&lt;br&gt;con QR al pie" vertex="1">
+          <mxGeometry height="48" width="200" x="501" y="1226" as="geometry" />
+        </mxCell>
+        <mxCell id="msf" parent="1" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fontSize=12;fillColor=#fbe9e9;strokeColor=#b23b3b;fontColor=#5c1a1a;" value="&lt;b&gt;Microsoft Forms de Glencore&lt;/b&gt;&lt;br&gt;carga a mano:&lt;br&gt;30 a 45 min por OPT" vertex="1">
+          <mxGeometry height="64" width="210" x="821" y="1218" as="geometry" />
+        </mxCell>
+        <mxCell id="pla" parent="1" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fontSize=12;fillColor=#fbe9e9;strokeColor=#b23b3b;fontColor=#5c1a1a;" value="&lt;b&gt;Planilla de respuestas&lt;/b&gt;&lt;br&gt;con las acciones:&lt;br&gt;se descarga y filtra a mano" vertex="1">
+          <mxGeometry height="64" width="210" x="1146" y="1218" as="geometry" />
+        </mxCell>
+        <mxCell id="q5" parent="1" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fontSize=12;fillColor=#fff3e0;strokeColor=#6b3fa0;fontColor=#6b3a07;dashed=1;strokeWidth=2;" value="&lt;b&gt;Las tablas tienen &quot;persona que aprueba&quot;. ¿Qué rol aprueba y cierra?&lt;/b&gt;" vertex="1">
+          <mxGeometry height="32" width="400" x="1050" y="1340" as="geometry" />
+        </mxCell>
+        <mxCell id="otn2" parent="1" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fontSize=12;fillColor=#e6eef8;strokeColor=#1f4e8c;fontColor=#13253d;" value="&lt;b&gt;Orden de trabajo nueva&lt;/b&gt;&lt;br&gt;para la acción" vertex="1">
+          <mxGeometry height="48" width="180" x="1499" y="1226" as="geometry" />
+        </mxCell>
+        <mxCell id="sap2" parent="1" style="ellipse;html=1;fontStyle=1;fillColor=#ffffff;strokeColor=#13253d;fontColor=#13253d;" value="SAP" vertex="1">
+          <mxGeometry height="32" width="32" x="2044" y="1234" as="geometry" />
+        </mxCell>
+        <mxCell id="c25" edge="1" parent="1" source="sap" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#4a5868;fontColor=#1f4e8c;fontStyle=1;labelBackgroundColor=#ffffff;endArrow=classic;exitX=0.5;exitY=1;entryX=0.25;entryY=0;" target="gcom" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="270" y="172" />
+              <mxPoint x="475" y="172" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c26" edge="1" parent="1" source="imp" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#4a5868;fontColor=#1f4e8c;fontStyle=1;labelBackgroundColor=#ffffff;endArrow=classic;" target="otn" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c27" edge="1" parent="1" source="otn" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#4a5868;fontColor=#1f4e8c;fontStyle=1;labelBackgroundColor=#ffffff;endArrow=classic;exitX=0.5;exitY=1;entryX=0.75;entryY=0;" target="gcom" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="802" y="148" />
+              <mxPoint x="597" y="148" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c28" edge="1" parent="1" source="otn" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#4a5868;fontColor=#1f4e8c;fontStyle=1;labelBackgroundColor=#ffffff;dashed=1;endArrow=none;" target="q1" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c29" edge="1" parent="1" source="gcom" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#4a5868;fontColor=#1f4e8c;fontStyle=1;labelBackgroundColor=#ffffff;endArrow=none;" target="q2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c30" edge="1" parent="1" source="gcom" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#4a5868;fontColor=#1f4e8c;fontStyle=1;labelBackgroundColor=#ffffff;endArrow=classic;" target="ppm" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c31" edge="1" parent="1" source="ppm" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#4a5868;fontColor=#1f4e8c;fontStyle=1;labelBackgroundColor=#ffffff;endArrow=classic;" target="tv" value="sí">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c32" edge="1" parent="1" source="ppm" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#6b3fa0;fontColor=#6b3fa0;fontStyle=1;labelBackgroundColor=#ffffff;endArrow=classic;strokeWidth=2;" target="per" value="según el criterio de cada permiso">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c36" edge="1" parent="1" source="ar" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#4a5868;fontColor=#1f4e8c;fontStyle=1;labelBackgroundColor=#ffffff;endArrow=classic;exitX=1;exitY=0.25;entryX=0;entryY=0.5;" target="per" value="marca cuáles aplican">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c37" edge="1" parent="1" source="per" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#4a5868;fontColor=#1f4e8c;fontStyle=1;labelBackgroundColor=#ffffff;dashed=1;endArrow=none;" target="q3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c38" edge="1" parent="1" source="ar" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#4a5868;fontColor=#1f4e8c;fontStyle=1;labelBackgroundColor=#ffffff;endArrow=classic;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="lf" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c39" edge="1" parent="1" source="chk" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#4a5868;fontColor=#1f4e8c;fontStyle=1;labelBackgroundColor=#ffffff;endArrow=classic;" target="lf" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c40" edge="1" parent="1" source="cam" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#4a5868;fontColor=#1f4e8c;fontStyle=1;labelBackgroundColor=#ffffff;dashed=1;endArrow=none;" target="lf" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c41" edge="1" parent="1" source="lf" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#4a5868;fontColor=#1f4e8c;fontStyle=1;labelBackgroundColor=#ffffff;endArrow=classic;" target="stop" value="no">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c42" edge="1" parent="1" source="lf" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#4a5868;fontColor=#1f4e8c;fontStyle=1;labelBackgroundColor=#ffffff;endArrow=classic;" target="hab" value="sí">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c43" edge="1" parent="1" source="cred" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#4a5868;fontColor=#1f4e8c;fontStyle=1;labelBackgroundColor=#ffffff;endArrow=none;" target="hab" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c44" edge="1" parent="1" source="cred" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#4a5868;fontColor=#1f4e8c;fontStyle=1;labelBackgroundColor=#ffffff;dashed=1;endArrow=none;" target="q4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c45" edge="1" parent="1" source="hab" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#4a5868;fontColor=#1f4e8c;fontStyle=1;labelBackgroundColor=#ffffff;endArrow=classic;" target="fir" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c46" edge="1" parent="1" source="fir" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#4a5868;fontColor=#1f4e8c;fontStyle=1;labelBackgroundColor=#ffffff;endArrow=classic;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="coord" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c48" edge="1" parent="1" source="a2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#4a5868;fontColor=#1f4e8c;fontStyle=1;labelBackgroundColor=#ffffff;endArrow=classic;" target="ej" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c49" edge="1" parent="1" source="ej" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#4a5868;fontColor=#1f4e8c;fontStyle=1;labelBackgroundColor=#ffffff;endArrow=classic;entryX=0;entryY=0.5;" target="vtar" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c50" edge="1" parent="1" source="ej" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#4a5868;fontColor=#1f4e8c;fontStyle=1;labelBackgroundColor=#ffffff;endArrow=classic;entryX=0;entryY=0.5;" target="opt" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c51" edge="1" parent="1" source="ej" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#4a5868;fontColor=#1f4e8c;fontStyle=1;labelBackgroundColor=#ffffff;endArrow=classic;entryX=0;entryY=0.5;" target="si" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c52" edge="1" parent="1" source="ej" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#4a5868;fontColor=#1f4e8c;fontStyle=1;labelBackgroundColor=#ffffff;endArrow=classic;entryX=0;entryY=0.5;" target="ins" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c53" edge="1" parent="1" source="vtar" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#4a5868;fontColor=#1f4e8c;fontStyle=1;labelBackgroundColor=#ffffff;endArrow=classic;entryX=0;entryY=0.5;" target="des" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c54" edge="1" parent="1" source="opt" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#4a5868;fontColor=#1f4e8c;fontStyle=1;labelBackgroundColor=#ffffff;endArrow=classic;entryX=0;entryY=0.5;" target="des" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c55" edge="1" parent="1" source="si" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#4a5868;fontColor=#1f4e8c;fontStyle=1;labelBackgroundColor=#ffffff;endArrow=classic;entryX=0;entryY=0.5;" target="des" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c56" edge="1" parent="1" source="ins" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#4a5868;fontColor=#1f4e8c;fontStyle=1;labelBackgroundColor=#ffffff;endArrow=classic;entryX=0;entryY=0.5;" target="des" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c57" edge="1" parent="1" source="des" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#4a5868;fontColor=#1f4e8c;fontStyle=1;labelBackgroundColor=#ffffff;endArrow=classic;exitX=0.5;exitY=0;entryX=0;entryY=0.5;" target="para" value="sí">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c58" edge="1" parent="1" source="des" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#4a5868;fontColor=#1f4e8c;fontStyle=1;labelBackgroundColor=#ffffff;endArrow=classic;exitX=0.5;exitY=1;entryX=0;entryY=0.5;" target="ref" value="no">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c59" edge="1" parent="1" source="para" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#4a5868;fontColor=#1f4e8c;fontStyle=1;labelBackgroundColor=#ffffff;dashed=1;endArrow=none;" target="q6" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c60" edge="1" parent="1" source="ins" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#6b3fa0;fontColor=#6b3fa0;fontStyle=1;labelBackgroundColor=#ffffff;endArrow=classic;exitX=0.5;exitY=1;entryX=0.5;entryY=0;strokeWidth=2;" target="pap" value="los cuatro formularios">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c61" edge="1" parent="1" source="pap" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#4a5868;fontColor=#1f4e8c;fontStyle=1;labelBackgroundColor=#ffffff;endArrow=classic;" target="msf" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c62" edge="1" parent="1" source="msf" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#4a5868;fontColor=#1f4e8c;fontStyle=1;labelBackgroundColor=#ffffff;endArrow=classic;" target="pla" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c63" edge="1" parent="1" source="pla" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#4a5868;fontColor=#1f4e8c;fontStyle=1;labelBackgroundColor=#ffffff;dashed=1;endArrow=none;" target="q5" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c64" edge="1" parent="1" source="pla" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#4a5868;fontColor=#1f4e8c;fontStyle=1;labelBackgroundColor=#ffffff;endArrow=classic;" target="otn2" value="puede generar">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c65" edge="1" parent="1" source="otn2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#4a5868;fontColor=#1f4e8c;fontStyle=1;labelBackgroundColor=#ffffff;endArrow=classic;" target="sap2" value="vuelve a la programación">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c66" edge="1" parent="1" source="fot" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#4a5868;fontColor=#1f4e8c;fontStyle=1;labelBackgroundColor=#ffffff;dashed=1;endArrow=classic;exitX=0.5;exitY=1;entryX=0.8;entryY=0;" target="pap" value="evidencia">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1641" y="1162" />
+              <mxPoint x="679" y="1162" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      <mxCell id="q7" parent="1" vertex="1" value="&lt;b&gt;¿El AR ya existe cuando&lt;/b&gt;&lt;br&gt;se reúne la GCOM,&lt;br&gt;o se arma después?" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fontSize=12;fillColor=#fff3e0;strokeColor=#d9822b;fontColor=#6b3a07;dashed=1;"><mxGeometry as="geometry" x="1290" y="212" width="200" height="64" /></mxCell><mxCell id="e_ar_tv" parent="1" edge="1" source="ar" target="tv" value="insumo" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#4a5868;fontColor=#1f4e8c;fontStyle=1;labelBackgroundColor=#ffffff;dashed=1;endArrow=classic;exitX=0.75;exitY=0;entryX=0.5;entryY=1;"><mxGeometry as="geometry" relative="1" x="0.45"><Array as="points"><mxPoint x="583" y="300" /><mxPoint x="1108" y="300" /></Array></mxGeometry></mxCell><mxCell id="e_tv_q7" parent="1" edge="1" source="tv" target="q7" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#4a5868;fontColor=#1f4e8c;fontStyle=1;labelBackgroundColor=#ffffff;dashed=1;endArrow=none;"><mxGeometry as="geometry" relative="1" /></mxCell><mxCell id="pt" parent="1" vertex="1" value="&lt;b&gt;¿La tarea&lt;/b&gt;&lt;br&gt;tiene PETS?" style="rhombus;html=1;whiteSpace=wrap;fontSize=12;fillColor=#e6eef8;strokeColor=#1f4e8c;fontColor=#13253d;"><mxGeometry x="440" y="348" width="120" height="64" as="geometry" /></mxCell><mxCell id="e_gcom_pt" parent="1" edge="1" source="gcom" target="pt" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#4a5868;fontColor=#1f4e8c;fontStyle=1;labelBackgroundColor=#ffffff;endArrow=classic;exitX=0.5;exitY=1;entryX=0.5;entryY=0;"><mxGeometry relative="1" as="geometry" /></mxCell><mxCell id="e_pt_pets" parent="1" edge="1" source="pt" target="pets" value="sí" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#4a5868;fontColor=#1f4e8c;fontStyle=1;labelBackgroundColor=#ffffff;endArrow=classic;exitX=0;exitY=0.5;entryX=1;entryY=0.5;"><mxGeometry relative="1" as="geometry" /></mxCell><mxCell id="e_pt_ar" parent="1" edge="1" source="pt" target="ar" value="no" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#4a5868;fontColor=#1f4e8c;fontStyle=1;labelBackgroundColor=#ffffff;endArrow=classic;exitX=0.5;exitY=1;entryX=0.3;entryY=0;"><mxGeometry relative="1" as="geometry" /></mxCell><mxCell id="e_pets_ar" parent="1" edge="1" source="pets" target="ar" value="si cambian las condiciones" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#4a5868;fontColor=#1f4e8c;fontStyle=1;labelBackgroundColor=#ffffff;dashed=1;endArrow=classic;exitX=0.5;exitY=1;entryX=0;entryY=0.2;"><mxGeometry relative="1" as="geometry" x="-0.3"><Array as="points"><mxPoint x="271" y="440" /><mxPoint x="410" y="440" /><mxPoint x="410" y="461" /></Array></mxGeometry></mxCell><mxCell id="e_guia_ar" parent="1" edge="1" source="mppm" target="ar" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#4a5868;fontColor=#1f4e8c;fontStyle=1;labelBackgroundColor=#ffffff;endArrow=classic;exitX=1;exitY=0.5;entryX=0;entryY=0.8;"><mxGeometry relative="1" as="geometry" /></mxCell><mxCell id="e_ar_opt" parent="1" edge="1" source="ar" target="opt" value="lo que se verifica" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#4a5868;fontColor=#1f4e8c;fontStyle=1;labelBackgroundColor=#ffffff;endArrow=classic;exitX=0.5;exitY=1;entryX=0.9;entryY=0;"><mxGeometry relative="1" as="geometry" x="0.55"><Array as="points"><mxPoint x="536" y="846" /><mxPoint x="760" y="846" /><mxPoint x="760" y="923" /><mxPoint x="702" y="923" /></Array></mxGeometry></mxCell><mxCell id="e_guia_vtar" parent="1" edge="1" source="mppm" target="vtar" value="controles críticos a verificar" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#4a5868;fontColor=#1f4e8c;fontStyle=1;labelBackgroundColor=#ffffff;dashed=1;endArrow=classic;exitX=0.5;exitY=1;entryX=0.7;entryY=0;"><mxGeometry relative="1" as="geometry" x="0.6"><Array as="points"><mxPoint x="271" y="862" /><mxPoint x="652" y="862" /></Array></mxGeometry></mxCell><mxCell id="e_per_ar" parent="1" edge="1" source="per" target="ar" value="exige AR o PETS" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#4a5868;fontColor=#1f4e8c;fontStyle=1;labelBackgroundColor=#ffffff;dashed=1;endArrow=classic;exitX=0.25;exitY=1;entryX=1;entryY=0.85;"><mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="753" y="498" /></Array></mxGeometry></mxCell><mxCell id="coord" value="&lt;b&gt;Coordinador de tareas autoriza&lt;/b&gt;&lt;br&gt;PER 01 secc. 9; firman otros según el permiso&lt;br&gt;7 días (PER 01) · 12 h (005) · un turno (012)" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fontSize=12;fillColor=#f1eaf8;strokeColor=#6b3fa0;fontColor=#2d1a47;strokeWidth=2;" vertex="1" parent="1"><mxGeometry x="1765" y="648" width="255" height="80" as="geometry" /></mxCell><mxCell id="p1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#6b3fa0;fontColor=#6b3fa0;strokeWidth=2;fontStyle=1;labelBackgroundColor=#ffffff;endArrow=classic;" edge="1" parent="1" source="coord" target="a1"><mxGeometry relative="1" as="geometry" /></mxCell><mxCell id="p2" value="permisos concedidos" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#6b3fa0;fontColor=#6b3fa0;strokeWidth=2;fontStyle=1;labelBackgroundColor=#ffffff;endArrow=classic;exitX=0.8;exitY=0;entryX=0.5;entryY=0;" edge="1" parent="1" source="per" target="lf"><mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="874" y="338" /><mxPoint x="1388" y="338" /></Array></mxGeometry></mxCell><mxCell id="p3" value="acreditaciones que exige el AR" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#6b3fa0;fontColor=#6b3fa0;strokeWidth=2;fontStyle=1;labelBackgroundColor=#ffffff;endArrow=classic;dashed=1;exitX=0.85;exitY=1;entryX=0.25;entryY=0;" edge="1" parent="1" source="ar" target="hab"><mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="602" y="612" /><mxPoint x="1343" y="612" /></Array></mxGeometry></mxCell><mxCell id="reg" value="&lt;b&gt;Durante la tarea&lt;/b&gt;&lt;br&gt;firma de entrada y salida de cada persona&lt;br&gt;mediciones de gases (PER 006)&lt;br&gt;transferencia del permiso en cambio de turno&lt;br&gt;aviso a Sala de Control (PETS)" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fontSize=12;fillColor=#f1eaf8;strokeColor=#6b3fa0;fontColor=#2d1a47;strokeWidth=2;" vertex="1" parent="1"><mxGeometry x="185" y="1028" width="245" height="84" as="geometry" /></mxCell><mxCell id="p4" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#6b3fa0;fontColor=#6b3fa0;strokeWidth=2;fontStyle=1;labelBackgroundColor=#ffffff;endArrow=classic;" edge="1" parent="1" source="ej" target="reg"><mxGeometry relative="1" as="geometry" /></mxCell><mxCell id="b1" value="B" style="ellipse;html=1;fontStyle=1;fillColor=#6b3fa0;strokeColor=#6b3fa0;fontColor=#ffffff;" vertex="1" parent="1"><mxGeometry x="138" y="1054" width="32" height="32" as="geometry" /></mxCell><mxCell id="p5" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#6b3fa0;fontColor=#6b3fa0;strokeWidth=2;fontStyle=1;labelBackgroundColor=#ffffff;endArrow=classic;" edge="1" parent="1" source="reg" target="b1"><mxGeometry relative="1" as="geometry" /></mxCell><mxCell id="b2" value="B" style="ellipse;html=1;fontStyle=1;fillColor=#6b3fa0;strokeColor=#6b3fa0;fontColor=#ffffff;" vertex="1" parent="1"><mxGeometry x="1752" y="980" width="32" height="32" as="geometry" /></mxCell><mxCell id="cierre" value="&lt;b&gt;Cierre de la tarea y de los permisos&lt;/b&gt;&lt;br&gt;cada persona firma su salida&lt;br&gt;candados retirados = colocados (PER 02)&lt;br&gt;2 h de vigilancia (PER 005)&lt;br&gt;cancelan responsable y coordinador" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fontSize=12;fillColor=#f1eaf8;strokeColor=#6b3fa0;fontColor=#2d1a47;strokeWidth=2;" vertex="1" parent="1"><mxGeometry x="1805" y="950" width="260" height="92" as="geometry" /></mxCell><mxCell id="p6" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#6b3fa0;fontColor=#6b3fa0;strokeWidth=2;fontStyle=1;labelBackgroundColor=#ffffff;endArrow=classic;" edge="1" parent="1" source="b2" target="cierre"><mxGeometry relative="1" as="geometry" /></mxCell><mxCell id="nvtar" value="&lt;b&gt;VTAR: ciclo propio de 7 pasos (form. 5); termina con informe a la gerencia&lt;/b&gt;" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fontSize=11;fillColor=#f1eaf8;strokeColor=#6b3fa0;fontColor=#2d1a47;dashed=1;" vertex="1" parent="1"><mxGeometry x="870" y="846" width="330" height="36" as="geometry" /></mxCell><mxCell id="nper10" value="&lt;b&gt;Quien inspecciona también firma en el permiso (PER 01, secc. 10)&lt;/b&gt;" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fontSize=11;fillColor=#f1eaf8;strokeColor=#6b3fa0;fontColor=#2d1a47;dashed=1;" vertex="1" parent="1"><mxGeometry x="760" y="1104" width="320" height="36" as="geometry" /></mxCell><mxCell id="ngcom" value="&lt;b&gt;Del registro a la GCOM siguiente&lt;/b&gt;&lt;br&gt;la parte A revisa las OPT y SI del turno&lt;br&gt;anterior y califica el desempeño" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fontSize=11;fillColor=#f1eaf8;strokeColor=#6b3fa0;fontColor=#2d1a47;dashed=1;" vertex="1" parent="1"><mxGeometry x="1560" y="204" width="260" height="72" as="geometry" /></mxCell><mxCell id="col0" value="" style="rounded=1;arcSize=4;fillColor=#ffffff;strokeColor=#c9d3df;" vertex="1" parent="1"><mxGeometry x="1270" y="8" width="810" height="146" as="geometry" /></mxCell><mxCell id="colt" value="&lt;b&gt;Código de colores&lt;/b&gt;" style="text;html=1;fontSize=13;fontColor=#13253d;align=left;spacingLeft=4;" vertex="1" parent="1"><mxGeometry x="1282" y="12" width="300" height="22" as="geometry" /></mxCell><mxCell id="col1" value="&lt;b&gt;Azul&lt;/b&gt;&lt;br&gt;paso confirmado" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fontSize=11;fillColor=#e6eef8;strokeColor=#1f4e8c;fontColor=#13253d;" vertex="1" parent="1"><mxGeometry x="1284" y="40" width="252" height="46" as="geometry" /></mxCell><mxCell id="col2" value="&lt;b&gt;Verde&lt;/b&gt;&lt;br&gt;documento que tenemos" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fontSize=11;fillColor=#e5f4ea;strokeColor=#2e7d4f;fontColor=#163d27;" vertex="1" parent="1"><mxGeometry x="1549" y="40" width="252" height="46" as="geometry" /></mxCell><mxCell id="col3" value="&lt;b&gt;Gris punteado&lt;/b&gt;&lt;br&gt;documento que falta recibir" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fontSize=11;fillColor=#f2f2f2;strokeColor=#888888;fontColor=#444444;dashed=1;" vertex="1" parent="1"><mxGeometry x="1814" y="40" width="252" height="46" as="geometry" /></mxCell><mxCell id="col4" value="&lt;b&gt;Naranja punteado&lt;/b&gt;&lt;br&gt;duda abierta" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fontSize=11;fillColor=#fff3e0;strokeColor=#d9822b;fontColor=#6b3a07;dashed=1;" vertex="1" parent="1"><mxGeometry x="1284" y="96" width="252" height="46" as="geometry" /></mxCell><mxCell id="col5" value="&lt;b&gt;Rojo&lt;/b&gt;&lt;br&gt;paso manual que hoy cuesta tiempo" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fontSize=11;fillColor=#fbe9e9;strokeColor=#b23b3b;fontColor=#5c1a1a;" vertex="1" parent="1"><mxGeometry x="1549" y="96" width="252" height="46" as="geometry" /></mxCell><mxCell id="col6" value="&lt;b&gt;Violeta&lt;/b&gt;&lt;br&gt;cambio propuesto el 1/12, sin validar" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;fontSize=11;fillColor=#f1eaf8;strokeColor=#6b3fa0;fontColor=#2d1a47;strokeWidth=2;" vertex="1" parent="1"><mxGeometry x="1814" y="96" width="252" height="46" as="geometry" /></mxCell></root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

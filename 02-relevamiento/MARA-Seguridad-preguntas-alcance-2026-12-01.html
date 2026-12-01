@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Módulo Seguridad: preguntas de alcance</title>
+<style>
+  @page { size: A4; margin: 17mm 17mm 16mm 17mm; }
+  :root { --azul: #1f4e8c; --tinta: #13253d; --gris: #5a6675; --linea: #c9d3df; --fondo: #f4f7fb; }
+  * { box-sizing: border-box; }
+  body { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 10.2pt; line-height: 1.45; color: var(--tinta); margin: 0; }
+  .rotulo { font-size: 8.6pt; letter-spacing: 0.14em; text-transform: uppercase; color: var(--azul); font-weight: 700; margin-bottom: 3mm; }
+  h1 { font-size: 21pt; line-height: 1.15; margin: 0 0 3mm; letter-spacing: -0.01em; }
+  .bajada { font-size: 10.6pt; color: var(--gris); margin: 0 0 2mm; max-width: 165mm; }
+  h2 { font-size: 13pt; margin: 8mm 0 1mm; color: var(--azul); break-after: avoid; }
+  h2::after { content: ""; display: block; width: 20mm; height: 1.4mm; background: var(--azul); margin-top: 1.8mm; }
+  .intro { font-size: 9.4pt; color: var(--gris); margin: 2mm 0 3mm; break-after: avoid; }
+  .q { display: grid; grid-template-columns: 9mm 1fr; column-gap: 2mm; padding: 2.6mm 0 2.2mm; border-bottom: 0.3mm solid var(--linea); break-inside: avoid; }
+  .q .num { font-size: 13pt; font-weight: 800; color: var(--azul); line-height: 1.1; }
+  .q .preg { font-weight: 600; margin: 0 0 0.8mm; }
+  .q .porque { font-size: 9.1pt; color: var(--gris); margin: 0; }
+  .q .resp { height: 9mm; border-bottom: 0.25mm dotted #9aa7b5; margin-top: 0.5mm; }
+  .pie { margin-top: 7mm; font-size: 8.6pt; color: var(--gris); display: flex; justify-content: space-between; border-top: 0.3mm solid var(--linea); padding-top: 2.5mm; }
+</style>
+</head>
+<body>
+
+<div class="rotulo">MARA · Módulo Seguridad</div>
+<h1>Preguntas para definir el alcance</h1>
+<p class="bajada">Son doce preguntas para la próxima reunión. Con las respuestas podemos definir qué entra en la primera etapa y preparar la propuesta. Debajo de cada una está el motivo por el que la hacemos, y un renglón para anotar.</p>
+
+<h2>A quién le sirve y quién decide</h2>
+<div class="q"><div class="num">1</div><div>
+  <p class="preg">¿El sistema es para el Mineraloducto o para toda la operación de MARA?</p>
+  <p class="porque">Cambia la cantidad de usuarios, las áreas que hay que cargar y quiénes tienen que aprobar el diseño.</p>
+  <div class="resp"></div></div></div>
+<div class="q"><div class="num">2</div><div>
+  <p class="preg">¿Quién es el responsable del módulo del lado de MARA: Seguridad, la operación o Sistemas? ¿Quién aprueba el diseño de cada formulario?</p>
+  <p class="porque">Necesitamos que esa persona participe de las reuniones de validación.</p>
+  <div class="resp"></div></div></div>
+<div class="q"><div class="num">3</div><div>
+  <p class="preg">¿El sistema reemplaza al Microsoft Forms de observaciones? ¿A qué sistema de Glencore llegan hoy esos datos, y Glencore aceptaría recibirlos desde otro sistema?</p>
+  <p class="porque">Si el Forms sigue siendo obligatorio, la carga doble de cada OPT no desaparece y hay que resolverla de otra manera.</p>
+  <div class="resp"></div></div></div>
+
+<h2>Permisos de trabajo</h2>
+<div class="q"><div class="num">4</div><div>
+  <p class="preg">De los diez permisos que nos enviaron, ¿cuáles quieren en la primera etapa? ¿Cuáles son los tres que más se usan y cuántos se emiten por semana?</p>
+  <p class="porque">Cada permiso tiene su circuito y sus firmas. Empezar por los más usados da resultado antes.</p>
+  <div class="resp"></div></div></div>
+<div class="q"><div class="num">5</div><div>
+  <p class="preg">¿El PER 01 se usa siempre, solo con contratistas, o solo cuando hay un permiso específico?</p>
+  <p class="porque">El formulario dice que acompaña a todos los demás permisos, y en la reunión del 17/11 entendimos que la operación no lo usa.</p>
+  <div class="resp"></div></div></div>
+<div class="q"><div class="num">6</div><div>
+  <p class="preg">En el permiso de aislamiento, ¿hay que registrar cada candado y cada tarjeta con su número y su dueño, o alcanza con registrar que el aislamiento se hizo y quién lo verificó?</p>
+  <p class="porque">Son dos niveles de detalle muy distintos para quien completa el permiso en el campo.</p>
+  <div class="resp"></div></div></div>
+<div class="q"><div class="num">7</div><div>
+  <p class="preg">¿El permiso tiene que estar en papel en el lugar de trabajo, por norma o por auditoría?</p>
+  <p class="porque">Si es así, el sistema tiene que imprimirlo y el papel sigue existiendo.</p>
+  <div class="resp"></div></div></div>
+
+<h2>Trabajo en campo</h2>
+<div class="q"><div class="num">8</div><div>
+  <p class="preg">¿Qué parte del trabajo se hace sin señal? ¿Qué documentos se completan en el campo y cuáles en la oficina?</p>
+  <p class="porque">Define qué pantallas tienen que funcionar sin conexión y sincronizar después.</p>
+  <div class="resp"></div></div></div>
+<div class="q"><div class="num">9</div><div>
+  <p class="preg">¿Con qué equipos se trabaja: celulares personales, celulares o tablets de la empresa? ¿Los administra Sistemas?</p>
+  <p class="porque">Hay que probar la aplicación en los mismos equipos que se van a usar.</p>
+  <div class="resp"></div></div></div>
+
+<h2>Legajo de habilitaciones</h2>
+<div class="q"><div class="num">10</div><div>
+  <p class="preg">¿Qué habilitaciones figuran en la tarjeta de cada persona y quién la emite? ¿Queda algún registro aparte, aunque sea una planilla? ¿El sistema tiene que impedir la firma cuando una habilitación está vencida, o solo avisar?</p>
+  <p class="porque">Si existe un registro, lo importamos. Si no existe, hay que cargar las tarjetas una por una.</p>
+  <div class="resp"></div></div></div>
+
+<h2>Cantidades y forma de compra</h2>
+<div class="q"><div class="num">11</div><div>
+  <p class="preg">¿Cuántas personas usarían el sistema en cada rol: operadores, supervisores, mandos medios, coordinadores de permisos y Seguridad? ¿Cuántas empresas contratistas trabajan en un mes normal? ¿Cuántas OPT se hacen por semana?</p>
+  <p class="porque">Con estos números dimensionamos el sistema y calculamos el tiempo que ahorra.</p>
+  <div class="resp"></div></div></div>
+<div class="q"><div class="num">12</div><div>
+  <p class="preg">¿Cómo compra software MARA: por licencia mensual o por desarrollo? ¿Lo define MARA o el área de compras de Glencore? ¿Hay una fecha a la que necesitan llegar, como una auditoría o el cierre del presupuesto anual?</p>
+  <p class="porque">Nos permite presentar la propuesta en el formato que el área de compras puede aprobar.</p>
+  <div class="resp"></div></div></div>
+
+<div class="pie"><span>Blackbrand · 1 de diciembre de 2026</span><span>Contacto: Pablo Gatica</span></div>
+
+</body>
+</html>
