@@ -1,0 +1,244 @@
+{
+  "id": "PER-11",
+  "nombre": "Permiso de trabajos en altura",
+  "tipo": "permiso",
+  "ppm_asociado": "PPM 2 Trabajo en altura",
+  "fuente": {
+    "archivo": "PER 011 Permiso de trabajos en altura.docx",
+    "drive": "https://drive.google.com/file/d/1OYx3kO8-9Tf5SS2sQJsxWaw8u9uBR1bR/view",
+    "version": "1.0",
+    "estado_documento": "Aprobado",
+    "vigencia": "2026-02-12",
+    "revision": "1 año"
+  },
+  "transcripcion": {
+    "fecha": "2026-12-02",
+    "estado": "borrador: transcripto del texto extraido del docx, falta cotejar contra el original impreso",
+    "notas": [
+      "El texto de las preguntas se copio tal cual, incluidas las rarezas del original. Pregunta 16: 'se comprara' es probablemente una traduccion de 'procure' (adquirir): la misma pregunta del PER 06 dice 'se ha adquirido'. Pregunta 21: 'Work Cover (cubierta - Area de trabajo)', traduccion literal de una plantilla en ingles.",
+      "El formulario no trae seccion de cierre: solo apertura (secciones 1 a 3). La nota de permisos-de-trabajo.md dice que los diez tienen firmas de cierre; para el PER 011 no es asi.",
+      "El formulario no indica validez ni vencimiento."
+    ]
+  },
+  "criterio_aplicacion": {
+    "texto": "Este permiso debe completarse cuando se cumple al menos una de estas condiciones",
+    "condiciones": [
+      "El personal trabaja a una altura superior a 2 metros fuera de la proteccion de una plataforma de acceso fija con barandillas",
+      "El personal esta obligado a llevar dispositivos de restriccion o detencion de caidas",
+      "Se utiliza una plataforma de trabajo elevadora (EWP), de tipo pluma o tijera, de mas de 2 metros",
+      "Se utiliza una canasta de trabajo suspendida de una grua"
+    ]
+  },
+  "encabezado": [
+    { "id": "fecha", "etiqueta": "Fecha", "tipo": "fecha" },
+    { "id": "sector", "etiqueta": "Sector", "tipo": "texto" },
+    { "id": "tarea", "etiqueta": "Tarea", "tipo": "texto" },
+    { "id": "hora", "etiqueta": "Hora", "tipo": "hora" }
+  ],
+  "escala": ["SI", "NO", "N/A"],
+  "secciones": [
+    {
+      "id": "s1",
+      "titulo": "Seccion 1: Lista de comprobacion del trabajo",
+      "completa": "persona_responsable_del_trabajo",
+      "obligatoria": "Debe responder a todas las preguntas",
+      "items": [
+        {
+          "n": 1,
+          "texto": "¿Se ha designado a la persona de apoyo, y esa persona entiende sus funciones/responsabilidades con respecto a este permiso?",
+          "nota": "Ninguna persona que trabaje en altura podra trabajar sola.",
+          "tipo": "escala"
+        },
+        {
+          "n": 2,
+          "texto": "¿Comprobará todo el grupo de trabajo que sus arneses de seguridad y los EPP necesarios cumplan con el estándar relevante y se asegurará de que estén en buen estado de funcionamiento y tengan una etiqueta con la fecha de inspección según el sistema de inspección?",
+          "nota": "Check List",
+          "tipo": "escala"
+        },
+        {
+          "n": 3,
+          "texto": "¿Se han inspeccionado todas las herramientas, máquinas, equipos de elevación y equipos de seguridad y tienen una etiqueta con la fecha de inspección de conformidad con el sistema de inspección de la ubicación que indica que son aptos para su uso?",
+          "nota": "Certificaciones y mantenimiento del equipo por parte del personal mecánico.",
+          "tipo": "escala"
+        },
+        {
+          "n": 4,
+          "texto": "¿Las colas de amarre son de la longitud y el tipo correctos para la tarea?",
+          "nota": "Se requiere un sistema de doble cola de amarre cuando las personas se separan y vuelven a engancharse en altura.",
+          "tipo": "escala"
+        },
+        {
+          "n": 5,
+          "texto": "¿Se señalizará adecuadamente la zona en la que se va a trabajar y se pondrán barreras? (¿Ha considerado desviar los objetos que caen de las estructuras, etc.?)",
+          "tipo": "escala"
+        },
+        {
+          "n": 6,
+          "texto": "¿Estará la zona limpia y libre de riesgos de resbalones y tropiezos?",
+          "tipo": "escala"
+        },
+        {
+          "n": 7,
+          "texto": "¿Se identificarán y verificarán los puntos de anclaje, líneas de vida, colas de amarre de los arneses de seguridad, y se comprobará que estén aprobados para su uso y en buenas condiciones?",
+          "nota": "Los puntos de anclaje deben estar por encima de la cabeza y, en ningún caso, por debajo de la altura de los hombros (cuando no sea posible, se requiere una evaluación de riesgos).",
+          "tipo": "escala"
+        },
+        {
+          "n": 8,
+          "texto": "Complete el siguiente cálculo de la distancia de detención de caídas (supone un punto de anclaje fijo). ¿Es adecuada la distancia de caída real? (¿es «f» mayor que «e»?)",
+          "nota": "Este cálculo no es necesario para la restricción de caídas. El cálculo debe aplicarse cubriendo el tiempo total que el usuario trabajará en detención de caídas.",
+          "tipo": "calculo",
+          "entradas": [
+            { "id": "a", "etiqueta": "a = longitud fija máxima del cordón", "unidad": "m" },
+            { "id": "b", "etiqueta": "b = longitud del absorbedor de energía desplegado", "unidad": "m" },
+            { "id": "c", "etiqueta": "c = altura de la persona", "unidad": "m" },
+            { "id": "d", "etiqueta": "d = distancia residual obligatoria", "unidad": "m", "valor_fijo": 1 },
+            { "id": "f", "etiqueta": "f = distancia de caída real (punto de anclaje al suelo u objeto por debajo)", "unidad": "m" }
+          ],
+          "formula": { "e": "a + b + c + d", "etiqueta_e": "e = distancia mínima de detención de caídas requerida" },
+          "regla": "reglas.distancia_de_caida",
+          "respuesta": "escala"
+        }
+      ]
+    },
+    {
+      "id": "s1b",
+      "titulo": "Seccion 1 (continuacion): Requisitos adicionales para el uso de EWP de tipo pluma, elevadores de tijera y cajas elevadoras de personas",
+      "completa": "persona_responsable_del_trabajo",
+      "obligatoria": "Debe responder a todas las preguntas",
+      "aplica_si": "se usa una EWP de tipo pluma, un elevador de tijera o una caja elevadora de personas",
+      "items": [
+        {
+          "n": 9,
+          "texto": "¿Se limitará la distancia máxima de caída libre (utilizando colas de amarre sin amortiguación)?",
+          "tipo": "escala"
+        },
+        {
+          "n": 10,
+          "texto": "¿El operador del equipo está capacitado y autorizado para operar este tipo de equipo y permanecerá el operador en el dispositivo durante el transcurso de la tarea?",
+          "tipo": "escala",
+          "habilitacion_requerida": true
+        },
+        {
+          "n": 11,
+          "texto": "¿Se inspeccionará y probará el EWP, la canasta elevadora de personas, el elevador de tijera u otro dispositivo para comprobar el cumplimiento de los estándares relevantes de la ubicación, por ejemplo:",
+          "tipo": "grupo",
+          "subitems": [
+            { "id": "11a", "texto": "¿Se han colocado señales de carga de trabajo segura (SWL – Plataforma elevadora)?", "tipo": "escala" },
+            { "id": "11b", "texto": "¿El accesorio de arnés de seguridad está disponible y es apto para su uso?", "tipo": "escala" },
+            { "id": "11c", "texto": "¿Se han probado todas las funciones antes de abandonar el nivel del suelo?", "tipo": "escala" },
+            { "id": "11d", "texto": "¿Acceso/salida seguros, cierre de seguridad de la puerta de entrada a la plataforma seguro y operativo?", "tipo": "escala" },
+            { "id": "11e", "texto": "¿Suelos completos, barandillas y tablas de protección en su lugar y aptos para la tarea?", "tipo": "escala" }
+          ],
+          "registro": [
+            { "id": "inspeccionado_por", "etiqueta": "Inspeccionado por", "tipo": "texto" },
+            { "id": "inspeccionado_fecha", "etiqueta": "Fecha", "tipo": "fecha" }
+          ],
+          "nota": "Los libros de inspección (Check list) previa al comienzo deben estar disponibles en la máquina y actualizados."
+        },
+        {
+          "n": 12,
+          "texto": "¿Se inspeccionará la pendiente y la estabilidad del suelo y permanecerá en ese estado durante el transcurso de la tarea?",
+          "tipo": "escala"
+        },
+        {
+          "n": 13,
+          "texto": "¿La pendiente del suelo estará dentro de las capacidades operativas (según los requisitos del OEM capacidad de la grúa) de la EWP (plataforma elevadora)?",
+          "tipo": "escala"
+        },
+        {
+          "n": 14,
+          "texto": "¿Todo el personal que trabaje en el dispositivo o sobre él llevará arneses de seguridad con colas de amarre sujetos a un punto de anclaje aprobado en el dispositivo?",
+          "tipo": "escala"
+        },
+        {
+          "n": 15,
+          "texto": "¿Se proporcionará un medio para impedir que las herramientas se caigan (por ejemplo, bolsa de herramientas, muñequera)?",
+          "tipo": "escala"
+        },
+        {
+          "n": 16,
+          "texto": "¿Se comprará el equipo de comunicación adecuado, se probará y se demostrará que es apto para el servicio?",
+          "tipo": "escala",
+          "registro": [
+            { "id": "tipo_equipo_comunicacion", "etiqueta": "Tipo de equipo de comunicación", "tipo": "texto" }
+          ]
+        },
+        {
+          "n": 17,
+          "texto": "Registre la velocidad del viento apta para el equipo.",
+          "nota": "Todas las EWP, canastas elevadoras de personas, grúas, etc. llevan una placa en la que se indica la velocidad máxima del viento con la que pueden operarse.",
+          "tipo": "medicion",
+          "registro": [
+            { "id": "velocidad_viento", "etiqueta": "Velocidad del viento", "tipo": "numero", "unidad": "km/h" }
+          ],
+          "regla": "reglas.viento",
+          "tabla_referencia": [
+            { "desde_kmh": 0, "hasta_kmh": 20, "accion": "Trabajo normal permitido.", "resultado": "permitido" },
+            { "desde_kmh": 21, "hasta_kmh": 39, "accion": "Se requiere evaluación de riesgos específica y autorización.", "resultado": "requiere_autorizacion" },
+            { "desde_kmh": 40, "hasta_kmh": null, "accion": "Trabajo suspendido. No se debe elevar personal en canasta.", "resultado": "suspendido" }
+          ],
+          "titulo_tabla": "Acción recomendada – Minera Alumbrera"
+        },
+        {
+          "n": 18,
+          "texto": "¿Se controlará la velocidad del viento durante el transcurso del trabajo para asegurarse de que esté dentro de la clasificación de velocidad del viento del equipo?",
+          "nota": "Con equipo Anemómetro.",
+          "tipo": "escala"
+        },
+        {
+          "n": 19,
+          "texto": "¿Dejará de trabajar si hay rayos en la zona?",
+          "tipo": "escala"
+        },
+        {
+          "n": 20,
+          "texto": "¿Se exhibirá el permiso lo más cerca posible del trabajo?",
+          "tipo": "escala"
+        },
+        {
+          "n": 21,
+          "texto": "¿Se ha registrado el diseño de los EWP de tipo pluma en Work Cover (cubierta - Área de trabajo)?",
+          "tipo": "escala"
+        },
+        {
+          "n": 22,
+          "texto": "¿El trabajo implicará operar a menos de 20 metros de las líneas eléctricas aéreas?",
+          "nota": "En caso afirmativo, complete el PER 004 ─ Permiso para trabajar cerca de fuentes de alimentación",
+          "tipo": "escala",
+          "si_responde_si_exige": "PER-04"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "titulo": "Seccion 2: Persona de apoyo",
+      "completa": "persona_de_apoyo",
+      "declaracion": "Mis funciones y responsabilidades conforme a este permiso son permanecer en comunicación constante con la/s persona/s que está/n trabajando en altura y facilitar la respuesta de emergencia en caso necesario.",
+      "registro": [
+        { "id": "protocolos_comunicacion", "etiqueta": "Los protocolos de comunicación son los siguientes (por ejemplo, radio de dos vías, línea de visión, señales manuales, etc.)", "tipo": "texto_largo" }
+      ]
+    }
+  ],
+  "firmas": [
+    {
+      "seccion": "s2",
+      "rol": "persona_de_apoyo",
+      "campos": ["nombre", "firma"]
+    },
+    {
+      "seccion": "s3",
+      "titulo": "Seccion 3: Aprobacion de permiso",
+      "rol": "persona_responsable_del_trabajo",
+      "campos": ["nombre_impreso", "firma", "fecha", "hora"]
+    },
+    {
+      "seccion": "s3",
+      "rol": "coordinador_de_tareas",
+      "campos": ["nombre_impreso", "firma", "fecha", "hora"]
+    }
+  ],
+  "nota_libre": true,
+  "validez": null,
+  "cierre": null
+}

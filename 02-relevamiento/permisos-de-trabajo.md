@@ -74,3 +74,13 @@ El 1/12 se los mostramos y Orlando los validó: en papel no pueden tener estados
 ## Qué cambia con un sistema
 
 Un permiso pasa a tener estado y vencimiento visibles. Las reglas con números se calculan solas y bloquean cuando corresponde. El registro de entrada y salida de personas deja saber quién está adentro, y el permiso no se cancela mientras falte una salida. La VTAR, que pide leer cada permiso y verificar que se cumplan sus condiciones, puede abrirlos directamente en lugar de pedir copias.
+
+## Correcciones al 2/12/2026
+
+Al transcribir los diez permisos ítem por ítem (`03-dominio/plantillas/`) aparecieron diferencias con este análisis. Manda lo que dicen las plantillas:
+
+- No todos tienen cierre: el PER 03 y el PER 011 no tienen sección de cierre.
+- El PER 14 no tiene validez escrita; "limitado al turno actual" es una pregunta del checklist.
+- PER 04: la fila de 22 a 66 kV son tres valores puntuales (22, 33 y 66 kV), no un rango, y la tabla no cubre de 11 a 22 kV ni menos de 1000 V.
+- Las firmas no son siempre "las dos básicas". En el PER 005 firma además todo el personal, y en el PER 006, el probador atmosférico y cada ingresante. El PER 02 usa titular del permiso y coordinador de tarea, y en el PER 13 el coordinador es quien ejecuta la tarea.
+- El PER 03, el PER 006 y el PER 14 se usan junto con el PER 01, y el PER 02 pide su número. El PER 01 parece estar en uso.

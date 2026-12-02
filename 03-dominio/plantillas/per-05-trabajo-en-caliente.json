@@ -1,0 +1,289 @@
+{
+  "id": "PER-05",
+  "nombre": "Permiso de trabajo en caliente",
+  "tipo": "permiso",
+  "ppm_asociado": "PPM 9 Incendios y explosiones",
+  "fuente": {
+    "archivo": "PER 005 PERMISO DE TRABAJO EN CALIENTE - 2026 - REV01 26 10 2026.pdf",
+    "drive": "https://drive.google.com/file/d/1LQTozVbaZ6WoXEmdNjYM38_XMk2WX0-l/view",
+    "version": "REV01",
+    "estado_documento": null,
+    "vigencia": null,
+    "revision": null
+  },
+  "transcripcion": {
+    "fecha": "2026-12-02",
+    "estado": "borrador: transcripto del texto extraido, falta cotejar contra el original impreso",
+    "notas": [
+      "El PDF (2 paginas, generado con Word el 29/10/2026) se extrae desordenado con la herramienta de Drive. El orden y el texto se reconstruyeron con pdftotext -layout sobre el mismo PDF y se cotejaron contra las dos paginas renderizadas como imagen. Las preguntas, su numeracion y su orden se leen sin ambiguedad en la imagen.",
+      "El PDF no trae pie con version, estado, vigencia ni revision. 'REV01' y la fecha 26/10/2026 salen solo del nombre del archivo; por eso vigencia queda en null. Hay que pedir el dato al cliente.",
+      "En el PDF hay palabras en negrita dentro de las preguntas (por ejemplo '15 m', 'limpia', 'protegidos contra el ingreso de chispas o partículas incandescentes'); la negrita no se conserva en la plantilla. La extraccion parte esas palabras con espacios ('chispa s', 'control ados', 'Ejecut ante', 'APROBACI Ó N'): se unieron segun la imagen.",
+      "Errores del original copiados tal cual: titulo de la seccion 1 'ANTES DE INCIAR EL TRABAJO' (por INICIAR); seccion 1 pregunta 3 '¿...incandescentes ?' con espacio antes del signo; pregunta 5 empieza con un espacio y tiene doble coma ('cintas transportadoras, , revestimientos'); pregunta 8 'hidrantes, etc?' sin punto en etc y 'es necesario la presencia'; seccion 2 pregunta 4 abre con '¿' y cierra con punto en lugar de '?'; pregunta 7 'Para maquinas con motor' sin tilde y la pregunta abre con '¿' y cierra con punto; seccion 3 'confecciono' sin tilde y 'FUNCION (VIGIA, SOLDADOR, AYUDANTE , SUPERVISOR)' sin tildes y con espacio antes de la coma; 'ÁREA CRITICA' sin tilde; seccion 5 'FINALIZACION' sin tilde, 'La finalización permiso' (falta 'del'), 'debe firmarse como mínima 2 horas' (por 'como mínimo'), y 'Solicitante / Ejecutante de la tarea (Mara o contratista :' sin cerrar el parentesis.",
+      "Seccion 1, preguntas 1 y 7 no estan redactadas como pregunta (no tienen '¿?'): la 1 es 'Área 15 m alrededor (abajo) limpia de combustibles/inflamables' y la 7 es 'Se designará a una persona para que monitoree...'. Se copiaron como estan, con escala SI/NO/N/A como el resto (tienen las casillas).",
+      "Seccion 1, pregunta 8: 'Para la realización de la tarea es necesario la presencia de 1 extintor ABC de 10 kg como mínimo.' esta en la misma celda, en negrita, a continuacion de la pregunta. Se separo como nota y como requisito estructurado.",
+      "Seccion 2, pregunta 6: la pregunta condicional ('Si la respuesta es SÍ: ¿Se verificó que el tanque o recipiente esté libre de vapores inflamables antes de iniciar el trabajo en caliente?') esta en la misma fila y comparte un unico juego de casillas SI/NO/N/A con la pregunta 6. Se transcribio como 'si_responde_si' dentro del item; no esta claro en el papel como se responde cada una por separado.",
+      "Seccion 2, pregunta 7: 'No se debe utilizar el equipo en espacios confinados.' esta en la misma frase que la pregunta; se separo como nota. Contradice el titulo de la seccion (trabajos en espacios confinados) y la pregunta (gases del escape): la lectura probable es que una maquina con motor no se usa dentro del espacio confinado, pero hay que confirmarlo.",
+      "La seccion 2 se titula 'TRABAJOS EN ESPACIOS CONFINADOS' pero el formulario no dice cuando aplica ni exige el PER 006. El 'aplica_si' es deduccion nuestra del titulo. No se puso derivacion (si_responde_si_exige) porque el original no la tiene.",
+      "El recuadro rojo entre la seccion 2 y la 3 ('TODO PERMISO DE TRABAJO DEBE CONTEMPLAR...' y 'TODO PERMISO DEBE CONTAR CON UNA EVALUACIÓN DE RIESGOS DOCUMENTADA (PETS / AR).') se transcribio en criterio_aplicacion.requisitos.",
+      "Seccion 4: la descripcion del Emisor de permiso de trabajo (Mara) dice 'Generalmente pertenece a MARA – Alumbrera y es responsable de la empresa ejecutora, responsable de mantenimiento, operaciones o quien planifica la tarea.' Parece copiada de la del Solicitante/Ejecutante (que dice 'Supervisor de la empresa ejecutora...'); se copio tal cual. Hay que preguntar quien es el emisor.",
+      "Las firmas de las secciones 4 y 5 piden Nombre y apellido, Firma y Hora; no piden fecha.",
+      "La tabla de la seccion 3 (listado de personal) tiene 8 filas en blanco en el papel.",
+      "Validez: '12 hs o hasta que finalice la jornada de trabajo' no aclara cual de los dos manda si la jornada termina antes o despues de las 12 horas. Se cargaron ambos valores sin decidir.",
+      "Vigilancia posterior: aparece tres veces (criterios: 'Vigilancia mínima 2 horas posterior a la tarea.'; seccion 1 pregunta 7: 'durante un mínimo de 2 horas (en función del riesgo) tras la finalización de la tarea'; seccion 5: la finalizacion debe firmarse como minimo 2 horas despues de la tarea)."
+    ]
+  },
+  "criterio_aplicacion": {
+    "texto": "CRITERIOS DE LOS PERMISOS",
+    "condiciones": [
+      "Trabajo en caliente es cualquier soldadura, corte térmico u oxhídrico, corte por fricción, calentamiento y otras operaciones que produzcan fuego o chispas realizadas en cualquier área no designada como zona de trabajo en caliente."
+    ],
+    "nota": "El permiso de trabajo en caliente se mantendrá en el lugar de trabajo mientras dure la tarea. Vigilancia mínima 2 horas posterior a la tarea.",
+    "vigilancia_posterior": { "minimo_horas": 2 },
+    "requisitos": [
+      "TODO PERMISO DE TRABAJO DEBE CONTEMPLAR LA COLOCACIÓN DE BARRICADAS Y ZONAS DE EXCLUSIÓN DEL ÁREA CRITICA DE TRABAJO.",
+      "TODO PERMISO DEBE CONTAR CON UNA EVALUACIÓN DE RIESGOS DOCUMENTADA (PETS / AR)."
+    ]
+  },
+  "encabezado": [
+    { "id": "fecha", "etiqueta": "FECHA:", "tipo": "fecha" },
+    { "id": "sector", "etiqueta": "SECTOR:", "tipo": "texto" },
+    { "id": "tarea", "etiqueta": "TAREA:", "tipo": "texto" },
+    { "id": "hora", "etiqueta": "HORA:", "tipo": "hora" }
+  ],
+  "escala": ["SI", "NO", "N/A"],
+  "secciones": [
+    {
+      "id": "s1",
+      "titulo": "SECCIÓN 1 ─ ANTES DE INCIAR EL TRABAJO",
+      "completa": "persona_responsable_del_trabajo",
+      "subtitulo": "(para ser completado por la persona responsable del trabajo)",
+      "items": [
+        {
+          "n": 1,
+          "texto": "Área 15 m alrededor (abajo) limpia de combustibles/inflamables",
+          "tipo": "escala",
+          "umbral": { "radio_libre_de_combustibles_m": 15 }
+        },
+        {
+          "n": 2,
+          "texto": "Si no se pueden retirar los materiales peligrosos o combustibles, ¿se han protegido?",
+          "nota": "Por ejemplo, regando o cubriendo con material resistente al fuego.",
+          "tipo": "escala"
+        },
+        {
+          "n": 3,
+          "texto": "¿Las aberturas, rejillas, drenajes y pasajes de cables están protegidos contra el ingreso de chispas o partículas incandescentes ?",
+          "tipo": "escala"
+        },
+        {
+          "n": 4,
+          "texto": "¿Se verificaron plataformas, bandejas, canaletas, estructuras y equipos ubicados en niveles inferiores donde puedan acumularse partículas calientes?",
+          "tipo": "escala"
+        },
+        {
+          "n": 5,
+          "texto": " ¿Se verificó que las chispas, escorias y calor no puedan alcanzar cintas transportadoras, , revestimientos de goma, lubricantes u otros componentes combustibles?",
+          "tipo": "escala"
+        },
+        {
+          "n": 6,
+          "texto": "Si un sistema de detección/protección contra incendios debe quedar temporalmente fuera de servicio, ¿existe una autorización y medidas complementarias?",
+          "tipo": "escala"
+        },
+        {
+          "n": 7,
+          "texto": "Se designará a una persona para que monitoree continuamente durante el trabajo en caliente, durante las pausas (por ejemplo, pausa para comer o cambio de turno) y durante un mínimo de 2 horas (en función del riesgo) tras la finalización de la tarea (requisito obligatorio)",
+          "tipo": "escala",
+          "umbral": { "vigilancia_posterior_minimo_horas": 2 }
+        },
+        {
+          "n": 8,
+          "texto": "¿Existe un equipo de protección contra incendios adecuado como gabinetes de mangueras contra incendios, hidrantes, etc?",
+          "nota": "Para la realización de la tarea es necesario la presencia de 1 extintor ABC de 10 kg como mínimo.",
+          "tipo": "escala",
+          "umbral": { "extintor": { "cantidad_minima": 1, "clase": "ABC", "capacidad_minima_kg": 10 } }
+        },
+        {
+          "n": 9,
+          "texto": "¿Se necesitan pantallas (barreras físicas) para contener, desviar o detener la proyección de chispas, escorias incandescentes y así prevenir incendios o quemaduras?",
+          "tipo": "escala"
+        },
+        {
+          "n": 10,
+          "texto": "Para oxicorte, ¿los cilindros están asegurados, correctamente ubicados y protegidos contra golpes, calor y proyección de chispas?",
+          "tipo": "escala"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "titulo": "SECCIÓN 2 ─ TRABAJOS EN ESPACIOS CONFINADOS",
+      "aplica_si": "el trabajo en caliente se realiza en un espacio confinado (deducido del titulo; el original no lo dice)",
+      "items": [
+        {
+          "n": 1,
+          "texto": "¿Se verificó que no exista riesgo de atmósfera inflamable o explosiva en el área de trabajo?",
+          "tipo": "escala"
+        },
+        {
+          "n": 2,
+          "texto": "¿Se llevará a cabo la supervisión de los gases (medición) de forma continua mientras se utilice el equipo de gases, ya que los niveles de oxígeno pueden cambiar rápidamente?",
+          "tipo": "escala"
+        },
+        {
+          "n": 3,
+          "texto": "¿Los cilindros de gases y el equipo de soldar permanecerán fuera del espacio confinado, ingresando únicamente las mangueras, cables y elementos necesarios para realizar el trabajo?",
+          "tipo": "escala"
+        },
+        {
+          "n": 4,
+          "texto": "¿Se ha previsto un punto de aislamiento (dispositivo de corte o desconexión de energía como interruptor, llave térmica o seccionador) para que el vigía pueda interrumpir rápidamente el suministro eléctrico en caso de emergencia.",
+          "tipo": "escala"
+        },
+        {
+          "n": 5,
+          "texto": "¿Los equipos de oxicorte o de gas (tubos y/o garrafas) se encuentran en una base fija y estable y posicionados en un lugar visible, iluminado y constantemente controlados por el vigía?",
+          "tipo": "escala"
+        },
+        {
+          "n": 6,
+          "texto": "¿El trabajo en caliente se realizará sobre un tanque, recipiente, contenedor o estructura cerrada?",
+          "tipo": "escala",
+          "si_responde_si": {
+            "texto_introductorio": "Si la respuesta es SÍ:",
+            "texto": "¿Se verificó que el tanque o recipiente esté libre de vapores inflamables antes de iniciar el trabajo en caliente?",
+            "tipo": "escala",
+            "nota_transcripcion": "En el papel comparte las casillas con la pregunta 6."
+          }
+        },
+        {
+          "n": 7,
+          "aplica_si": "Para maquinas con motor",
+          "texto": "¿Se dispersan los gases de combustión del escape lejos de la zona de trabajo y de cualquier otro personal que trabaje en las inmediaciones.",
+          "nota": "No se debe utilizar el equipo en espacios confinados.",
+          "tipo": "escala"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "titulo": "SECCIÓN 3- LISTADO DE PERSONAL",
+      "declaracion": "El personal debe firmar para verificar que ha recibido información de la persona que confecciono el permiso de que el trabajo está autorizado para proceder y que conoce las condiciones de la zona.",
+      "tabla": {
+        "columnas": [
+          { "id": "nombre_y_apellido", "etiqueta": "NOMBRE Y APELLIDO", "tipo": "texto" },
+          { "id": "firma", "etiqueta": "FIRMA", "tipo": "firma" },
+          { "id": "funcion", "etiqueta": "FUNCION (VIGIA, SOLDADOR, AYUDANTE , SUPERVISOR)", "tipo": "opcion", "opciones_sugeridas": ["VIGIA", "SOLDADOR", "AYUDANTE", "SUPERVISOR"] }
+        ],
+        "filas_en_papel": 8
+      }
+    },
+    {
+      "id": "s4",
+      "titulo": "SECCIÓN 4 ─ APROBACIÓN DE TAREAS",
+      "roles": [
+        {
+          "rol": "emisor_del_permiso",
+          "etiqueta": "Emisor de permiso de trabajo (Mara):",
+          "descripcion": "Generalmente pertenece a MARA – Alumbrera y es responsable de la empresa ejecutora, responsable de mantenimiento, operaciones o quien planifica la tarea."
+        },
+        {
+          "rol": "solicitante_ejecutante",
+          "etiqueta": "Solicitante / Ejecutante de la tarea (Mara o contratista):",
+          "descripcion": "Supervisor de la empresa ejecutora, responsable de mantenimiento, operaciones o quien planifica la tarea."
+        },
+        {
+          "rol": "dueno_del_area",
+          "etiqueta": "Dueño del área o sector (Mara)",
+          "descripcion": "Es quien tiene autoridad sobre el área, proceso, equipo o instalación donde se realizará el trabajo (Generalmente pertenece a MARA – Alumbrera). En algunas oportunidades puede coincidir con el emisor."
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "titulo": "SECCIÓN 5 ─ FINALIZACION DE PERMISO",
+      "declaracion": "La finalización permiso comprende que los riesgos de incendios y explosiones, y orden y limpieza del sector, posterior a la tarea han sido controlados. (Tener en cuenta que la finalización de permisos de trabajo debe firmarse como mínima 2 horas posterior a la tarea.)",
+      "regla": "reglas.finalizacion_trabajo_en_caliente",
+      "umbral": { "firma_de_finalizacion_minimo_horas_despues_de_la_tarea": 2 },
+      "roles": [
+        {
+          "rol": "solicitante_ejecutante",
+          "etiqueta": "Solicitante / Ejecutante de la tarea (Mara o contratista :",
+          "descripcion": "Supervisor de la empresa ejecutora, responsable de mantenimiento, operaciones o quien planifica la tarea."
+        },
+        {
+          "rol": "dueno_del_area",
+          "etiqueta": "Dueño del área o sector (Mara)",
+          "descripcion": "Es quien tiene autoridad sobre el área, proceso, equipo o instalación donde se realizará el trabajo (Generalmente pertenece a MARA – Alumbrera). En algunas oportunidades puede coincidir con el emisor."
+        }
+      ]
+    },
+    {
+      "id": "extension_horaria",
+      "titulo": "Extensión horaria:",
+      "texto": "En caso de solicitar extensión horaria este permiso debe estar firmado por el Gerente de Área o adjuntar el email con dicha aprobación.",
+      "alternativa_a_la_firma": { "id": "email_aprobacion", "etiqueta": "adjuntar el email con dicha aprobación", "tipo": "archivo" }
+    }
+  ],
+  "firmas": [
+    {
+      "seccion": "s3",
+      "momento": "apertura",
+      "rol": "personal_de_la_tarea",
+      "por_fila": true,
+      "campos": ["nombre_y_apellido", "firma", "funcion"]
+    },
+    {
+      "seccion": "s4",
+      "momento": "apertura",
+      "rol": "emisor_del_permiso",
+      "campos": ["nombre_y_apellido", "firma", "hora"]
+    },
+    {
+      "seccion": "s4",
+      "momento": "apertura",
+      "rol": "solicitante_ejecutante",
+      "campos": ["nombre_y_apellido", "firma", "hora"]
+    },
+    {
+      "seccion": "s4",
+      "momento": "apertura",
+      "rol": "dueno_del_area",
+      "campos": ["nombre_y_apellido", "firma", "hora"]
+    },
+    {
+      "seccion": "s5",
+      "momento": "cierre",
+      "rol": "solicitante_ejecutante",
+      "campos": ["nombre_y_apellido", "firma", "hora"]
+    },
+    {
+      "seccion": "s5",
+      "momento": "cierre",
+      "rol": "dueno_del_area",
+      "campos": ["nombre_y_apellido", "firma", "hora"]
+    },
+    {
+      "seccion": "extension_horaria",
+      "momento": "extension",
+      "etiqueta": "Firma Gerente de Área (extensión horaria):",
+      "rol": "gerente_de_area",
+      "campos": ["firma"],
+      "opcional": "solo si se solicita extensión horaria; puede reemplazarse por el email de aprobación"
+    }
+  ],
+  "validez": {
+    "texto": "Validez: Este permiso tiene una duración de 12 hs o hasta que finalice la jornada de trabajo.",
+    "duracion_horas": 12,
+    "o_fin_de_jornada": true,
+    "extension": {
+      "texto": "Extensión horaria: En caso de solicitar extensión horaria este permiso debe estar firmado por el Gerente de Área o adjuntar el email con dicha aprobación.",
+      "aprueba": "gerente_de_area",
+      "seccion": "extension_horaria"
+    }
+  },
+  "cierre": {
+    "seccion": "s5",
+    "resumen": "Finalización del permiso: firman el solicitante/ejecutante y el dueño del área (nombre y apellido, firma y hora) declarando que los riesgos de incendio y explosión y el orden y limpieza del sector posteriores a la tarea están controlados. La finalización se firma como mínimo 2 horas después de terminada la tarea."
+  }
+}

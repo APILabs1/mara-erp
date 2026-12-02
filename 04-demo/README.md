@@ -1,5 +1,9 @@
 # Demo de producto
 
+## Estado al 2/12/2026
+
+El prototipo nuevo está en `prototipo/`, armado sobre el flujo de `../03-dominio/flujo-tarea-critica.html` y las plantillas de `../03-dominio/plantillas/`. Corrige los puntos de la lista de abajo: el eje es el análisis de riesgo, los diez permisos van completos ítem por ítem, firman el líder de la tarea y el supervisor responsable, y la OPT tiene observaciones y acciones. Cómo levantarlo y qué incluye: `prototipo/README.md`. Publicado en https://claude.ai/artifact/MyB9eJKM93KVjqpcH5QnLS.
+
 ## Estado al 1/12/2026
 
 El 1/12 se armó y se mostró una primera demo, hecha en Claude. No sigue el brief de más abajo: se armó solo con el paquete del 26/11 y quedó centrada en el PER 01. El cliente validó el concepto y pidió correcciones (ver `02-relevamiento/reuniones/2026-12-01-notas.md`).

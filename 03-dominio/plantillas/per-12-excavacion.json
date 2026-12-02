@@ -1,0 +1,259 @@
+{
+  "id": "PER-12",
+  "nombre": "Permiso de trabajos de excavación",
+  "tipo": "permiso",
+  "ppm_asociado": null,
+  "fuente": {
+    "archivo": "PER 012 Trabajos de excavación.docx",
+    "drive": "https://drive.google.com/file/d/1St_6prbi0v_PFL_CngxyVaQzq_3AhcyN/view",
+    "version": "1.0",
+    "estado_documento": "Aprobado",
+    "vigencia": "2014-02-12",
+    "revision": "1 año"
+  },
+  "transcripcion": {
+    "fecha": "2026-12-02",
+    "estado": "borrador: transcripto del texto extraido, falta cotejar contra el original impreso",
+    "notas": [
+      "El original se titula 'PER 012 ─ PERMISO DE TRABAJOS DE EXCAVACIÓN' y cita 'PER 004'; en la plantilla los identificadores son PER-12 y PER-04.",
+      "Vigencia del pie: '12/02/14'. Se interpreto como 12/02/2014 (dd/mm/aa); hay que confirmar si existe una version mas nueva.",
+      "El texto extraido no trae encabezado (fecha, sector, tarea, hora): el formulario empieza directamente en la Seccion 1. Por eso 'encabezado' queda vacio; hay que verificarlo en el original.",
+      "El comentario de la Seccion 1 dice 'Se deberán aclarar los puntos marcados en los cuadros sombreados antes de iniciar la actividad.' El sombreado no sale en el texto extraido: no se sabe que casillas estan sombreadas.",
+      "Pregunta 3: en el original es una sola fila con SÍ/NO/N/A y una lista de servicios ('Instalación eléctrica', 'Red de Incendio', 'Instalación de Gas.', 'Instalación cloacal', 'Instalación de Agua.', 'Instalación de fibra óptica.', 'Otros.'). No se ve si cada servicio tiene casilla propia; se modelo como un registro de seleccion multiple. Puntuacion de las opciones copiada tal cual (algunas con punto final y otras sin).",
+      "Pregunta 4: el original pone dos preguntas en la misma fila con una sola casilla SÍ/NO/N/A ('¿Se realizaron los bloqueos correspondientes de las energías involucradas?' y '¿Se realizo el bloqueo por parte del personal involucrado en la tarea?'). Se copio como un unico item, tal cual, incluido 'realizo' sin tilde.",
+      "Pregunta 9: la segunda oracion ('Si la respuesta es SÍ, Se cumple la distancia mínima...') es una verificacion condicional en la misma fila; se modelo en 'si_responde_si'. Mayuscula de 'Se' copiada tal cual.",
+      "Las preguntas 4 y 6 no llevan punto despues del numero en el original; el resto si. Sin efecto en la plantilla.",
+      "Seccion 2: los roles 'RESPONSABLE DE LA TAREA' y 'COORDINADOR DE LA TAREA' se mapearon a persona_responsable_del_trabajo y coordinador_de_tareas, que son los nombres que usa la Seccion 3 del mismo formulario. Las areas aprobadoras usan 'Nombre y Apellido', salvo el responsable del area, que dice solo 'Nombre'.",
+      "La nota 'Cuando la persona responsable no esté presente, deberá autorizarse a un delegado.' aparece dos veces, bajo el responsable de la tarea y bajo el coordinador de la tarea.",
+      "El original tiene dos secciones numeradas 4: 'SECCIÓN 4 - TRANSFERENCIA DEL PERMISO (de ser necesario)' y 'SECCIÓN 4 ─ MAPA/ESQUEMA'. Se copiaron las dos con su numero; los ids internos son s4 y s4b.",
+      "La tabla de transferencia no deja ver cuantas filas tiene en papel (el texto extraido solo trae la cabecera): filas_en_papel queda null.",
+      "El titulo de la Seccion 3 dice 'FINALIZACIÓN/CANCELACIÓN DEL PERMISO POR AMBAS PARTES', pero no trae preguntas ni comprobaciones de cierre: solo las dos firmas."
+    ]
+  },
+  "criterio_aplicacion": {
+    "texto": "Este permiso debe completarse para cualquier trabajo que implique la excavación.",
+    "condiciones": [
+      "Cualquier trabajo que implique la excavación"
+    ]
+  },
+  "encabezado": [],
+  "escala": ["SI", "NO", "N/A"],
+  "secciones": [
+    {
+      "id": "s1",
+      "titulo": "SECCIÓN 1 ─ DETALLES DE LA EXCAVACIÓN",
+      "completa": "persona_responsable_del_trabajo",
+      "obligatoria": "DEBE RESPONDER A TODAS LAS PREGUNTAS",
+      "items": [
+        {
+          "n": 1,
+          "texto": "¿Se han verificado los planos de la ubicación para ver si hay servicios subterráneos?",
+          "tipo": "escala"
+        },
+        {
+          "n": 2,
+          "texto": "¿Se han determinado los puntos donde exista la permanencia de instalaciones subterráneas antes de iniciar la excavación?",
+          "nota": "Adjunte un croquis de la zona a excavar.",
+          "tipo": "escala",
+          "registro": [
+            { "id": "croquis_zona_a_excavar", "etiqueta": "Croquis de la zona a excavar", "tipo": "adjunto" }
+          ]
+        },
+        {
+          "n": 3,
+          "texto": "Indica los servicios afectados:",
+          "tipo": "escala",
+          "registro": [
+            {
+              "id": "servicios_afectados",
+              "etiqueta": "Servicios afectados",
+              "tipo": "seleccion_multiple",
+              "opciones": [
+                "Instalación eléctrica",
+                "Red de Incendio",
+                "Instalación de Gas.",
+                "Instalación cloacal",
+                "Instalación de Agua.",
+                "Instalación de fibra óptica.",
+                "Otros."
+              ]
+            },
+            { "id": "servicios_afectados_otros", "etiqueta": "Otros", "tipo": "texto" }
+          ]
+        },
+        {
+          "n": 4,
+          "texto": "¿Se realizaron los bloqueos correspondientes de las energías involucradas?¿Se realizo el bloqueo por parte del personal involucrado en la tarea?",
+          "tipo": "escala"
+        },
+        {
+          "n": 5,
+          "texto": "¿Se realizaron las evaluaciones de riesgo correspondientes? Uso de procedimientos de trabajo seguro y/o Análisis de Riesgo.",
+          "tipo": "escala"
+        },
+        {
+          "n": 6,
+          "texto": "¿Se verificaron las condiciones de seguridad en cuanto al terreno antes del inicio de la actividad?",
+          "tipo": "escala"
+        },
+        {
+          "n": 7,
+          "texto": "¿Se señalizará y se colocarán barreras en la zona para restringir el ingreso al personal ajeno a la tarea?",
+          "tipo": "escala"
+        },
+        {
+          "n": 8,
+          "texto": "¿Se ha verificado la condición del suelo para comprobar su estabilidad?",
+          "tipo": "escala"
+        },
+        {
+          "n": 9,
+          "texto": "¿Las personas tendrán necesidad de acceder a la excavación, mientras se realice la excavación con equipos?",
+          "tipo": "escala",
+          "si_responde_si": {
+            "texto": "Si la respuesta es SÍ, Se cumple la distancia mínima de seguridad entre el equipo y la persona (Dos veces el largo del brazo de la maquina)",
+            "tipo": "escala",
+            "regla_texto": "Distancia mínima de seguridad entre el equipo y la persona: dos veces el largo del brazo de la máquina"
+          }
+        },
+        {
+          "n": 10,
+          "texto": "¿En caso de realizar la excavación con maquinaria, las mismas se encuentran a menos de 20 metros de una línea eléctrica aérea?",
+          "nota": "Si la respuesta es SÍ, complete el permiso para trabajar cerca de fuentes de alimentación (PER 004)",
+          "tipo": "escala",
+          "si_responde_si_exige": "PER-04"
+        }
+      ],
+      "comentarios": {
+        "etiqueta": "Comentarios:",
+        "texto": "Se deberán aclarar los puntos marcados en los cuadros sombreados antes de iniciar la actividad.",
+        "tipo": "texto_largo"
+      }
+    },
+    {
+      "id": "s2",
+      "titulo": "SECCIÓN 2 ─ AUTORIZACIÓN DE EXCAVACIÓN",
+      "tabla": {
+        "columnas": [
+          "Área",
+          "Aprobación SI / NO",
+          "Los trabajos de excavación de forma segura se han comprobado con los planos SI / NO",
+          "Nombre y Apellido",
+          "Firma"
+        ],
+        "filas_fijas": [
+          "AREA ELECTRICA",
+          "AREA DE IT",
+          "MANTENIMIENTO DE EDIFICIOS",
+          "RESPONSABLE DEL AREA DONDE SE REALIZARÁ LA EXCAVACION"
+        ],
+        "filas_en_papel": 4
+      },
+      "autorizacion": [
+        {
+          "etiqueta": "RESPONSABLE DE LA TAREA",
+          "rol": "persona_responsable_del_trabajo",
+          "campo": "Autorizado para proceder SI / NO",
+          "nota": "Cuando la persona responsable no esté presente, deberá autorizarse a un delegado."
+        },
+        {
+          "etiqueta": "COORDINADOR DE LA TAREA",
+          "rol": "coordinador_de_tareas",
+          "campo": "Autorizado para proceder SI / NO",
+          "nota": "Cuando la persona responsable no esté presente, deberá autorizarse a un delegado."
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "titulo": "SECCIÓN 3 ─ FINALIZACIÓN/CANCELACIÓN DEL PERMISO POR AMBAS PARTES",
+      "momento": "cierre"
+    },
+    {
+      "id": "s4",
+      "titulo": "SECCIÓN 4 - TRANSFERENCIA DEL PERMISO (de ser necesario)",
+      "momento": "transferencia",
+      "declaracion_cedente": "Por el presente, cedo mis responsabilidades como titular del permiso y confirmo que he brindado indicaciones al nuevo titular del permiso sobre las condiciones del Permiso y el estado del trabajo.",
+      "declaracion_receptor": "Por el presente, confirmo la recepción de este permiso y que entiendo plenamente mis deberes. Asimismo, declaro estar consciente de las condiciones del permiso.",
+      "tabla": {
+        "columnas": [
+          "RESPONSABLE / COORDINADOR DE LA TAREA (cede): Nombre y Apellido",
+          "Firma",
+          "Fecha/hora",
+          "RESPONSABLE / COORDINADOR DE LA TAREA (recibe): Nombre y Apellido",
+          "Firma",
+          "Fecha/hora"
+        ],
+        "filas_en_papel": null
+      }
+    },
+    {
+      "id": "s4b",
+      "titulo": "SECCIÓN 4 ─ MAPA/ESQUEMA",
+      "texto": "Cualquier esquema explicativo sobre los trabajos de excavación debe ADJUNTARSE",
+      "registro": [
+        { "id": "mapa_esquema", "etiqueta": "Mapa/esquema de los trabajos de excavación", "tipo": "adjunto" }
+      ]
+    }
+  ],
+  "firmas": [
+    {
+      "seccion": "s2",
+      "etiqueta": "AREA ELECTRICA",
+      "rol": "area_electrica",
+      "campos": ["aprobacion_si_no", "comprobado_con_planos_si_no", "nombre_y_apellido", "firma"]
+    },
+    {
+      "seccion": "s2",
+      "etiqueta": "AREA DE IT",
+      "rol": "area_de_it",
+      "campos": ["aprobacion_si_no", "comprobado_con_planos_si_no", "nombre_y_apellido", "firma"]
+    },
+    {
+      "seccion": "s2",
+      "etiqueta": "MANTENIMIENTO DE EDIFICIOS",
+      "rol": "mantenimiento_de_edificios",
+      "campos": ["aprobacion_si_no", "comprobado_con_planos_si_no", "nombre_y_apellido", "firma"]
+    },
+    {
+      "seccion": "s2",
+      "etiqueta": "RESPONSABLE DEL AREA DONDE SE REALIZARÁ LA EXCAVACION",
+      "rol": "responsable_del_area",
+      "campos": ["aprobacion_si_no", "comprobado_con_planos_si_no", "nombre", "firma"]
+    },
+    {
+      "seccion": "s2",
+      "etiqueta": "RESPONSABLE DE LA TAREA",
+      "rol": "persona_responsable_del_trabajo",
+      "campos": ["autorizado_para_proceder_si_no", "nombre", "firma"]
+    },
+    {
+      "seccion": "s2",
+      "etiqueta": "COORDINADOR DE LA TAREA",
+      "rol": "coordinador_de_tareas",
+      "campos": ["autorizado_para_proceder_si_no", "nombre", "firma"]
+    },
+    {
+      "seccion": "s3",
+      "etiqueta": "Persona responsable del trabajo",
+      "rol": "persona_responsable_del_trabajo",
+      "momento": "cierre",
+      "campos": ["nombre_impreso", "firma", "fecha", "hora"]
+    },
+    {
+      "seccion": "s3",
+      "etiqueta": "Coordinador de tareas",
+      "rol": "coordinador_de_tareas",
+      "momento": "cierre",
+      "campos": ["nombre_impreso", "firma", "fecha", "hora"]
+    }
+  ],
+  "validez": {
+    "texto": "Este permiso tendrá la duración por el turno de trabajo",
+    "regla": "turno_de_trabajo"
+  },
+  "cierre": {
+    "seccion": "s3",
+    "resumen": "Finalización o cancelación del permiso por ambas partes: firman la persona responsable del trabajo y el coordinador de tareas, con nombre impreso, firma, fecha y hora. No hay comprobaciones de cierre. La Sección 4 permite transferir el permiso de un responsable/coordinador a otro, con firma de quien cede y de quien recibe."
+  }
+}

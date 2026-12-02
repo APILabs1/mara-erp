@@ -1,0 +1,478 @@
+{
+  "id": "GUIA-PPM",
+  "nombre": "Guía de riesgos y sus controles críticos",
+  "fuente": {
+    "archivo": "GUIA_DE_RIESGOS_Y_SUS_CONTROLES_CRITICOS-final.xlsx",
+    "drive": "https://drive.google.com/file/d/1eKFU6LlrDjLX2Yfcxj7DifLSptOII2Gk/view",
+    "version": "Rev. 00",
+    "vigencia": "2026-07-22"
+  },
+  "transcripcion": {
+    "fecha": "2026-12-02",
+    "estado": "copiado de 02-relevamiento/paquete-seguridad-2026-11-26.md; falta cotejar contra la planilla",
+    "notas": [
+      "La numeración de los PPM cambia entre versiones: se identifican por nombre y versión del catálogo.",
+      "Los códigos no tienen formato único: el PPM 2 usa CC1 y el resto CC-01. Se copian tal cual."
+    ]
+  },
+  "riesgos": [
+    {
+      "id": "PPM-01",
+      "nombre": "PPM 1 Aislamiento de energía",
+      "tipo": "ppm",
+      "controles": [
+        {
+          "codigo": "CC-01",
+          "descripcion": "Identificación completa de todas las fuentes de energía"
+        },
+        {
+          "codigo": "CC-02",
+          "descripcion": "Aislamiento positivo de todas las energías peligrosas"
+        },
+        {
+          "codigo": "CC-03",
+          "descripcion": "Bloqueo físico y etiquetado"
+        },
+        {
+          "codigo": "CC-04",
+          "descripcion": "Verificación de energía cero"
+        },
+        {
+          "codigo": "CC-05",
+          "descripcion": "Control de energías residuales"
+        },
+        {
+          "codigo": "CC-06",
+          "descripcion": "Control de acceso y exclusión"
+        },
+        {
+          "codigo": "CC-07",
+          "descripcion": "Retorno seguro al servicio"
+        }
+      ]
+    },
+    {
+      "id": "PPM-02",
+      "nombre": "PPM 2 Trabajo en altura",
+      "tipo": "ppm",
+      "controles": [
+        {
+          "codigo": "CC1",
+          "descripcion": "Protección física de bordes (barandas)"
+        },
+        {
+          "codigo": "CC2",
+          "descripcion": "Sistema de detención de caídas (arnés)"
+        },
+        {
+          "codigo": "CC3",
+          "descripcion": "Integridad de andamios"
+        },
+        {
+          "codigo": "CC4",
+          "descripcion": "Integridad de plataformas elevadoras (MEWP)"
+        },
+        {
+          "codigo": "CC5",
+          "descripcion": "Control de zonas de exclusión"
+        },
+        {
+          "codigo": "CC6",
+          "descripcion": "Plan de rescate en altura"
+        }
+      ]
+    },
+    {
+      "id": "PPM-03",
+      "nombre": "PPM 3 Espacios confinados",
+      "tipo": "ppm",
+      "controles": [
+        {
+          "codigo": "CC-01",
+          "descripcion": "Aislamiento efectivo de todas las energías peligrosas"
+        },
+        {
+          "codigo": "CC-02",
+          "descripcion": "Verificación y monitoreo continuo de atmósfera segura"
+        },
+        {
+          "codigo": "CC-03",
+          "descripcion": "Control de acceso y segregación del espacio confinado"
+        },
+        {
+          "codigo": "CC-04",
+          "descripcion": "Observador y comunicación permanente"
+        },
+        {
+          "codigo": "CC-05",
+          "descripcion": "Capacidad de rescate disponible e inmediata"
+        },
+        {
+          "codigo": "CC-06",
+          "descripcion": "Control de ingreso mediante autorización positiva"
+        }
+      ]
+    },
+    {
+      "id": "PPM-04",
+      "nombre": "PPM 4 Equipos móviles",
+      "tipo": "ppm",
+      "controles": [
+        {
+          "codigo": "CC-01",
+          "descripcion": "Integridad de frenos y dirección"
+        },
+        {
+          "codigo": "CC-02",
+          "descripcion": "Bermas o barreras a estándar en bordes"
+        },
+        {
+          "codigo": "CC-03",
+          "descripcion": "Plan de tráfico (segregación de vehículo pesado y liviano, control de intersecciones)"
+        },
+        {
+          "codigo": "CC-04",
+          "descripcion": "Restricción o cierre por clima, condición o visibilidad"
+        },
+        {
+          "codigo": "CC-05",
+          "descripcion": "Geotecnia: radar y criterio de exclusión por umbrales peligrosos"
+        },
+        {
+          "codigo": "CC-06",
+          "descripcion": "Supresión semiautomática (Ansul y aguatero)"
+        },
+        {
+          "codigo": "CC-07",
+          "descripcion": "Corte de energía o aislamiento (incluye camión de combustible)"
+        },
+        {
+          "codigo": "CC-08",
+          "descripcion": "Retención del ocupante (cinturón de seguridad)"
+        }
+      ]
+    },
+    {
+      "id": "PPM-05",
+      "nombre": "PPM 5 Falla de macizo rocoso",
+      "tipo": "ppm",
+      "controles": [
+        {
+          "codigo": "CC-01",
+          "descripcion": "Radar geotécnico operativo"
+        },
+        {
+          "codigo": "CC-02",
+          "descripcion": "Diseño geotécnico y límites operacionales vigentes para taludes y botaderos"
+        },
+        {
+          "codigo": "CC-03",
+          "descripcion": "TARP geotécnico"
+        },
+        {
+          "codigo": "CC-04",
+          "descripcion": "Zonas de exclusión con barreras o bermas continuas"
+        }
+      ]
+    },
+    {
+      "id": "PPM-06",
+      "nombre": "PPM 6 Seguridad eléctrica",
+      "tipo": "ppm",
+      "controles": [
+        {
+          "codigo": "CC-01",
+          "descripcion": "Aislamiento positivo de todas las fuentes de energía"
+        },
+        {
+          "codigo": "CC-02",
+          "descripcion": "Verificación de ausencia de tensión"
+        },
+        {
+          "codigo": "CC-03",
+          "descripcion": "Sistema de protección eléctrica funcional"
+        },
+        {
+          "codigo": "CC-04",
+          "descripcion": "Puesta a tierra y equipotencialidad efectiva"
+        },
+        {
+          "codigo": "CC-05",
+          "descripcion": "Control de exposición a arco eléctrico"
+        },
+        {
+          "codigo": "CC-06",
+          "descripcion": "Segregación y control de acceso a áreas energizadas"
+        },
+        {
+          "codigo": "CC-07",
+          "descripcion": "Diseño e integridad de instalaciones eléctricas"
+        },
+        {
+          "codigo": "CC-08",
+          "descripcion": "Gestión de áreas peligrosas y control de ignición"
+        }
+      ]
+    },
+    {
+      "id": "PPM-07",
+      "nombre": "PPM 7 Respuesta a emergencia",
+      "tipo": "ppm",
+      "controles": [
+        {
+          "codigo": "CC-01",
+          "descripcion": "Canal único y confiable de comunicaciones"
+        },
+        {
+          "codigo": "CC-02",
+          "descripcion": "Confirmación de la información recibida y registro"
+        },
+        {
+          "codigo": "CC-03",
+          "descripcion": "Matriz de actuación por tipo de emergencia"
+        },
+        {
+          "codigo": "CC-04",
+          "descripcion": "Líder de emergencia designado por turno"
+        },
+        {
+          "codigo": "CC-05",
+          "descripcion": "Control de perímetro y puntos de acceso"
+        },
+        {
+          "codigo": "CC-06",
+          "descripcion": "Zonificación (caliente, tibia, fría) y autorización de ingreso"
+        },
+        {
+          "codigo": "CC-07",
+          "descripcion": "Atención prehospitalaria desplegada"
+        },
+        {
+          "codigo": "CC-08",
+          "descripcion": "Evacuación o derivación a mayor complejidad (incluye traslado aéreo)"
+        }
+      ]
+    },
+    {
+      "id": "PPM-08",
+      "nombre": "PPM 8 Grúas e izajes",
+      "tipo": "ppm",
+      "controles": [
+        {
+          "codigo": "CC-01",
+          "descripcion": "Integridad estructural del equipo de izaje"
+        },
+        {
+          "codigo": "CC-02",
+          "descripcion": "Integridad de aparejos y accesorios de izaje"
+        },
+        {
+          "codigo": "CC-03",
+          "descripcion": "Configuración y capacidad correcta del sistema de izaje"
+        },
+        {
+          "codigo": "CC-04",
+          "descripcion": "Control de estabilidad del equipo"
+        },
+        {
+          "codigo": "CC-05",
+          "descripcion": "Control positivo de la carga suspendida"
+        },
+        {
+          "codigo": "CC-06",
+          "descripcion": "Segregación y exclusión de personas"
+        },
+        {
+          "codigo": "CC-07",
+          "descripcion": "Control de interacción con energía eléctrica"
+        },
+        {
+          "codigo": "CC-08",
+          "descripcion": "Control de condiciones ambientales"
+        }
+      ]
+    },
+    {
+      "id": "PPM-09",
+      "nombre": "PPM 9 Incendios y explosiones",
+      "tipo": "ppm",
+      "controles": [
+        {
+          "codigo": "CC-01",
+          "descripcion": "Control de materiales combustibles e inflamables"
+        },
+        {
+          "codigo": "CC-02",
+          "descripcion": "Control de fuentes de ignición"
+        },
+        {
+          "codigo": "CC-03",
+          "descripcion": "Diseño e integridad de instalaciones con riesgo de incendio o explosión"
+        },
+        {
+          "codigo": "CC-04",
+          "descripcion": "Sistemas de detección temprana de incendio o gases"
+        },
+        {
+          "codigo": "CC-05",
+          "descripcion": "Sistemas de supresión y extinción automáticos"
+        },
+        {
+          "codigo": "CC-06",
+          "descripcion": "Control de atmósferas explosivas y áreas clasificadas"
+        },
+        {
+          "codigo": "CC-07",
+          "descripcion": "Segregación y protección de personas"
+        },
+        {
+          "codigo": "CC-08",
+          "descripcion": "Capacidad de respuesta a emergencias por incendio y explosión"
+        }
+      ]
+    },
+    {
+      "id": "PPM-10",
+      "nombre": "PPM 10 Explosivos y voladuras",
+      "tipo": "ppm",
+      "controles": [
+        {
+          "codigo": "CC-01",
+          "descripcion": "Control seguro de almacenamiento de explosivos"
+        },
+        {
+          "codigo": "CC-02",
+          "descripcion": "Control seguro de transporte y manipulación"
+        },
+        {
+          "codigo": "CC-03",
+          "descripcion": "Diseño y aprobación técnica de la voladura"
+        },
+        {
+          "codigo": "CC-04",
+          "descripcion": "Integridad del sistema de iniciación"
+        },
+        {
+          "codigo": "CC-05",
+          "descripcion": "Control de exclusión y despeje del área de voladura"
+        },
+        {
+          "codigo": "CC-06",
+          "descripcion": "Control de iniciación y disparo"
+        },
+        {
+          "codigo": "CC-07",
+          "descripcion": "Gestión de tiros quedados"
+        },
+        {
+          "codigo": "CC-08",
+          "descripcion": "Verificación y liberación segura posvoladura"
+        }
+      ]
+    },
+    {
+      "id": "PPM-11",
+      "nombre": "PPM 11 Gestión de neumáticos y aros",
+      "tipo": "ppm",
+      "controles": [
+        {
+          "codigo": "CC-01",
+          "descripcion": "Exclusión de 30 m con barrera física portátil y control de acceso por gomero"
+        },
+        {
+          "codigo": "CC-02",
+          "descripcion": "Regulación o limitación de presión de inflado según CAT/Michelin"
+        },
+        {
+          "codigo": "CC-03",
+          "descripcion": "Criterio de rechazo y compatibilidad de componentes antes de presurizar"
+        },
+        {
+          "codigo": "CC-04",
+          "descripcion": "Soportes mecánicos rígidos sosteniendo la carga (no depender del criquet)"
+        }
+      ]
+    },
+    {
+      "id": "EST-AVIACION",
+      "nombre": "Estándar Aviación",
+      "tipo": "estandar",
+      "controles": [
+        {
+          "codigo": "CC-01",
+          "descripcion": "Cerco perimetral de la pista de aterrizaje"
+        },
+        {
+          "codigo": "CC-02",
+          "descripcion": "Inspección de la pista previa al vuelo"
+        },
+        {
+          "codigo": "CC-03",
+          "descripcion": "Dos pilotos para el vuelo"
+        },
+        {
+          "codigo": "CC-04",
+          "descripcion": "Autobomba operativa en guardia para vuelos"
+        },
+        {
+          "codigo": "CC-05",
+          "descripcion": "Aviso de emergencia al 911"
+        }
+      ]
+    },
+    {
+      "id": "EST-TRANSPORTE",
+      "nombre": "Estándar de seguridad en transporte por carreteras",
+      "tipo": "estandar",
+      "controles": [
+        {
+          "codigo": "CC-01",
+          "descripcion": "Diseño e integridad del transporte de personal"
+        },
+        {
+          "codigo": "CC-02",
+          "descripcion": "Aptitud para el trabajo de los conductores"
+        },
+        {
+          "codigo": "CC-03",
+          "descripcion": "Sistema de asistencia al conductor"
+        },
+        {
+          "codigo": "CC-04",
+          "descripcion": "Plan de respuesta a la emergencia"
+        }
+      ]
+    },
+    {
+      "id": "EST-DIQUE-COLAS",
+      "nombre": "Integridad del dique de colas",
+      "tipo": "estandar",
+      "controles": [
+        {
+          "codigo": "CC-01",
+          "descripcion": "Controles de borde libre"
+        },
+        {
+          "codigo": "CC-02",
+          "descripcion": "Gestión operativa del nivel de laguna del TSF"
+        },
+        {
+          "codigo": "CC-03",
+          "descripcion": "Diseño y estabilidad de la presa"
+        },
+        {
+          "codigo": "CC-04",
+          "descripcion": "Sistema de drenaje y control de presiones internas"
+        },
+        {
+          "codigo": "CC-05",
+          "descripcion": "Preparación y respuesta a emergencias (dique)"
+        },
+        {
+          "codigo": "CC-06",
+          "descripcion": "Sistema de alerta temprana operativo"
+        }
+      ]
+    }
+  ]
+}

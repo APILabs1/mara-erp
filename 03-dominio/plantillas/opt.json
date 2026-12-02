@@ -1,0 +1,128 @@
+{
+  "id": "OPT",
+  "nombre": "Observación de tareas planificadas (OPT)",
+  "tipo": "liderazgo_visible",
+  "fuente": {
+    "archivo": "6-Formulario Observaciones de tareas planificadas (OPT) MARA.docx",
+    "ruta_repo": "01-fuentes/cliente/2026-11-03-liderazgo-visible/6-Formulario Observaciones de tareas planificadas (OPT) MARA.docx",
+    "codigo": "G-S-FRM-0004",
+    "version": "2-2",
+    "publicado": "2021-04-01",
+    "emisor": "Departamento HSEC y de Derechos Humanos del Grupo (Glencore)",
+    "nota": "El pie lo llama PTO, la sigla en inglés. Es un estándar corporativo: el texto no lo define MARA y se copia tal cual."
+  },
+  "transcripcion": {
+    "fecha": "2026-12-02",
+    "estado": "borrador",
+    "origenes": {
+      "formulario": "está en el papel G-S-FRM-0004",
+      "forms_observaciones": "lo pide el Microsoft Forms de observaciones que Raúl mostró el 1/12; hoy se carga aparte",
+      "propuesta": "lo agregamos nosotros a partir del flujo del 29/10; el cliente no lo validó"
+    },
+    "notas": [
+      "El papel tiene una sola clasificación y un solo resumen por OPT, pero según el 29/10 cada desvío o acierto es una observación y se carga una por una en el Forms. La plantilla modela una OPT con varias observaciones.",
+      "La lista de peligros del papel es la corporativa de 22 (13 mortales y 9 catastróficos). La guía de MARA tiene 11 PPM y 3 estándares con controles críticos. Las equivalencias están en peligros[].guia_mara; los que no tienen equivalente no tienen controles críticos para elegir.",
+      "El Forms pide tres datos que el papel no tiene: área y superintendencia observada, factores contribuyentes, y área del observador con a quién reporta.",
+      "Los bloques comunes con SI y VTAR estan en liderazgo-visible-comun.json."
+    ]
+  },
+  "flujo": [
+    "En la GCOM se definen las tareas críticas del turno. Si la tarea tiene un PPM, un supervisor tiene que hacerle una OPT, y la GCOM asigna quién.",
+    "El supervisor va al lugar con el AR, los permisos y los checklists de la tarea, y la recorre paso por paso contra lo planificado.",
+    "Cada desvío o acierto es una observación. Si hace falta se para la tarea hasta corregir.",
+    "Junta evidencia: fotos de documentos firmados, de elementos de izaje y su inspección, a veces video.",
+    "Las observaciones van al sistema de observaciones de seguridad. Hoy es carga manual en Forms, 30 a 45 minutos por OPT."
+  ],
+  "encabezado": [
+    {
+      "id": "fecha",
+      "etiqueta": "Fecha",
+      "tipo": "fecha",
+      "origen": "formulario"
+    },
+    {
+      "id": "hora",
+      "etiqueta": "Hora",
+      "tipo": "hora",
+      "origen": "formulario"
+    },
+    {
+      "id": "tarea",
+      "etiqueta": "Tarea o actividad",
+      "tipo": "texto",
+      "origen": "formulario",
+      "vinculo_propuesto": "tarea del día (GCOM, planificación o espontánea)"
+    },
+    {
+      "id": "ubicacion",
+      "etiqueta": "Ubicación",
+      "tipo": "texto",
+      "origen": "formulario"
+    },
+    {
+      "id": "inspector",
+      "etiqueta": "Gerente/Superintendente/Supervisor o líder que inspecciona",
+      "tipo": "persona",
+      "origen": "formulario"
+    },
+    {
+      "id": "equipo_inspeccion",
+      "etiqueta": "Miembros del equipo de inspección",
+      "tipo": "lista_personas",
+      "origen": "formulario"
+    },
+    {
+      "id": "empresa_contratada",
+      "etiqueta": "Empresa contratada (si procede)",
+      "tipo": "empresa",
+      "origen": "formulario",
+      "opcional": true
+    },
+    {
+      "id": "equipo_implicado",
+      "etiqueta": "Equipo implicado (incluya el número de la planta, si procede)",
+      "tipo": "texto",
+      "origen": "formulario",
+      "opcional": true,
+      "vinculo_propuesto": "activo del registro de equipos"
+    },
+    {
+      "id": "area_superintendencia_observada",
+      "etiqueta": "Área y superintendencia observada",
+      "tipo": "texto",
+      "origen": "forms_observaciones"
+    }
+  ],
+  "verificacion": [
+    {
+      "id": "norma_revisada",
+      "etiqueta": "Nombre de la norma, AR o procedimiento revisados",
+      "tipo": "texto",
+      "origen": "formulario",
+      "vinculo_propuesto": "AR, PETS y permisos de la tarea"
+    },
+    {
+      "id": "controles_criticos_comprobados",
+      "etiqueta": "Controles críticos comprobados",
+      "tipo": "texto",
+      "origen": "formulario",
+      "vinculo_propuesto": "selección de los CC de la guía de MARA para los PPM marcados, cada uno con cumple / no cumple"
+    },
+    {
+      "id": "conforme",
+      "etiqueta": "¿Se ha realizado la tarea de conformidad con la norma, el AR o el procedimiento?",
+      "tipo": "si_no",
+      "origen": "formulario"
+    }
+  ],
+  "usa_comun": [
+    "metodo_gestion_riesgos",
+    "peligros",
+    "clasificacion",
+    "observacion",
+    "acciones",
+    "estado_observacion",
+    "exportacion_forms"
+  ],
+  "tipo_forms": "OPT"
+}
