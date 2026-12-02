@@ -27,13 +27,13 @@ Otros comandos:
 
 El template pide Node 26 (`.nvmrc`); el prototipo se probó con Node 22 y funciona.
 
-## Publicación en GitHub Pages
+## Publicación en Netlify
 
-El workflow `.github/workflows/pages.yml` valida las plantillas, corre los tests, arma el build y lo publica en GitHub Pages en cada push a `main` que toque el prototipo o las plantillas. También se puede correr a mano desde la pestaña Actions.
+`netlify.toml`, en la raíz del repo, configura el build: valida las plantillas, corre los tests, arma el prototipo y publica `04-demo/prototipo/dist`. Netlify vuelve a publicar solo en cada push a `main`.
 
-- **Requisito:** activarlo una vez en el repo, en Settings → Pages → Source: GitHub Actions. En un repo privado hace falta un plan pago de GitHub.
-- **El sitio es público aunque el repo sea privado.** Incluye el texto de los formularios de MARA y Glencore que están en `03-dominio/plantillas`. Se decidió publicarlo así el 2/12; si eso cambia, hay que desactivar Pages.
-- **Dirección esperada:** https://apilabs1.github.io/mara-erp/ (la confirma GitHub en Settings → Pages).
+- **Alta, una sola vez:** en Netlify, Add new site → Import an existing project → GitHub → `APILabs1/mara-erp`. La configuración se toma del archivo, no hay que completar nada. Para leer un repo privado, Netlify pide autorizar su app de GitHub en la organización.
+- **El sitio es público.** Incluye el texto de los formularios de MARA y Glencore que están en `03-dominio/plantillas`. Se decidió publicarlo así el 2/12. Lleva el encabezado `X-Robots-Tag: noindex` para que no aparezca en buscadores, pero cualquiera con la dirección lo puede abrir.
+- El 2/12 se descartó GitHub Pages: no se activó en el repo.
 
 ## Datos y modos
 
