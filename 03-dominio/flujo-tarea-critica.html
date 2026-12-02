@@ -1,0 +1,230 @@
+<title>Flujo de tarea crítica</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: documento para validar con Seguridad de MARA
+   IDEA un diagrama de metro: la tarea recorre una sola línea con estaciones, y los permisos son ramales
+   PICTURE la línea vertical con sus 12 estaciones, más un resumen horizontal de las cuatro fases arriba
+   COLOUR blanco, tinta negra, azul planificar, rojo habilitar, verde ejecutar, ámbar verificar
+   TYPE Figtree 800 + Figtree
+   LAYOUT laptop: línea a la izquierda, dudas fijas a la derecha; teléfono: una columna, dudas al final */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1116);--ink:light-dark(#111418,#e9edf2);--mute:light-dark(#5b6470,#9aa4b0);--rule:light-dark(#e3e6ea,#262c35);--card:light-dark(#f6f7f9,#151a21);--azul:light-dark(#0a5cff,#5b93ff);--rojo:light-dark(#e6261f,#ff5a52);--verde:light-dark(#00a05a,#2fcf86);--ambar:light-dark(#c98a00,#ffc233);--duda:light-dark(#fff3d6,#3a2f12)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(24px,4vw,48px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+h1{font-weight:800;font-size:clamp(32px,4.4vw,50px);line-height:1.05;letter-spacing:-.02em;margin:0 0 14px;max-width:16em}
+h2{font-weight:800;font-size:26px;line-height:1.15;letter-spacing:-.01em;margin:0 0 6px}
+.lead{font-size:18px;max-width:46em;margin:0 0 22px}
+.nota{color:var(--mute);font-size:14px;margin:0}
+.resumen{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin:26px 0 8px}
+.fase{position:relative;padding:22px 14px 0 0}
+.fase::before{content:"";position:absolute;left:0;right:0;top:8px;height:8px;background:var(--c)}
+.fase:first-child::before{border-radius:4px 0 0 4px}
+.fase:last-child::before{border-radius:0 4px 4px 0}
+.fase .pts{position:absolute;top:2px;left:0;right:14px;display:flex;justify-content:space-between}
+.fase .pts i{width:20px;height:20px;border-radius:50%;background:var(--bg);border:4px solid var(--c)}
+.fase b{display:block;font-size:17px;margin-top:8px}
+.fase span{display:block;color:var(--mute);font-size:14px;line-height:1.35}
+.cifras{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:18px}
+.cifras div{font-size:14px;color:var(--mute)}
+.cifras strong{display:block;font-size:30px;line-height:1.1;color:var(--ink);font-weight:800}
+.main{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:40px;align-items:start}
+.linea{list-style:none;margin:0;padding:0}
+.est{position:relative;padding:0 0 26px 58px}
+.est::before{content:"";position:absolute;left:17px;top:0;bottom:0;width:8px;background:var(--c)}
+.est:last-child::before{bottom:auto;height:22px}
+.est .num{position:absolute;left:6px;top:0;width:30px;height:30px;border-radius:50%;background:var(--bg);border:5px solid var(--c);display:grid;place-items:center;font-weight:800;font-size:13px}
+.est h3{font-size:20px;line-height:1.2;margin:2px 0 2px;font-weight:800}
+.quien{font-size:14px;color:var(--mute);margin:0 0 8px}
+.quien b{color:var(--ink);font-weight:600}
+.est ul{margin:0 0 10px;padding-left:18px}
+.est li{margin:2px 0}
+.tags{display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center}
+.doc{font-size:13px;border:1px solid var(--rule);border-radius:4px;padding:2px 8px;background:var(--card)}
+.gate{display:flex;gap:10px;align-items:flex-start;border-left:4px solid var(--rojo);background:color-mix(in srgb,var(--rojo) 8%,var(--bg));padding:8px 12px;margin:0 0 10px;font-size:15px}
+.gate::before{content:"";flex:none;width:12px;height:12px;margin-top:5px;background:var(--rojo)}
+.ramal{display:grid;grid-template-columns:repeat(auto-fit,minmax(14em,1fr));gap:8px;margin:4px 0 10px}
+.ramal div{border:1px solid var(--rule);border-left:4px solid var(--c);padding:6px 10px;font-size:14px;line-height:1.4}
+.ramal b{display:block;font-size:15px}
+a.d{display:inline-grid;place-items:center;min-width:24px;height:24px;padding:0 6px;border-radius:12px;background:var(--duda);color:var(--ink);font-size:13px;font-weight:600;text-decoration:none;border:1px solid color-mix(in srgb,var(--ambar) 50%,transparent)}
+.lado{position:sticky;top:16px;border:1px solid var(--rule);background:var(--card);padding:18px 18px 8px}
+.lado h2{font-size:20px}
+.lado ol{list-style:none;margin:10px 0 0;padding:0}
+.lado li{display:grid;grid-template-columns:30px minmax(0,1fr);gap:8px;padding:10px 0;border-top:1px solid var(--rule);font-size:15px;line-height:1.4}
+.lado li:target{background:var(--duda)}
+.lado li span{font-size:13px;color:var(--mute);display:block;margin-top:2px}
+.ciclo{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.ciclo>div{border-top:6px solid var(--c);padding-top:12px}
+.ciclo h3{margin:0 0 6px;font-size:19px}
+.ciclo p{margin:0 0 8px}
+.estados{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:14px 0 8px}
+.estados span{border:2px solid var(--ink);border-radius:18px;padding:4px 12px;font-weight:600;font-size:15px;white-space:nowrap}
+.estados em{font-style:normal;color:var(--mute)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-weight:600;color:var(--mute);font-size:14px}
+td:first-child{white-space:nowrap;font-weight:600}
+@media(max-width:900px){.main{grid-template-columns:minmax(0,1fr)}.lado{position:static}.ciclo{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.resumen{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:18px}.fase:nth-child(2)::before{border-radius:0 4px 4px 0}.fase:nth-child(3)::before{border-radius:4px 0 0 4px}.est{padding-left:48px}table{font-size:13px}th,td{padding:6px 4px}}
+</style>
+
+<header class="band">
+  <div class="wrap">
+    <h1>Una tarea crítica, de la GCOM al cierre</h1>
+    <p class="lead">El análisis de riesgo es el eje. De él salen los permisos, y la tarea arranca recién cuando el equipo firma el registro del día. El supervisor verifica en campo con la VTAR y la OPT, y lo que encuentra se sigue como acciones hasta cerrarlo.</p>
+    <p class="nota">Borrador del 2/12/2026 para validar con Seguridad de MARA. Sale de las reuniones del 29/10 y 1/12 y de los formularios recibidos. Los puntos marcados con un número amarillo son dudas a confirmar.</p>
+    <div class="resumen" id="resumen"></div>
+    <div class="cifras">
+      <div><strong>12</strong>pasos</div>
+      <div><strong>4</strong>puntos que bloquean el inicio</div>
+      <div><strong>10</strong>permisos transcriptos</div>
+      <div><strong>11</strong>dudas para confirmar</div>
+    </div>
+  </div>
+</header>
+
+<section class="band" style="padding-top:8px">
+  <div class="wrap main">
+    <ol class="linea" id="linea"></ol>
+    <aside class="lado">
+      <h2>Dudas para confirmar</h2>
+      <p class="nota">Cada una cambia cómo se arma el sistema.</p>
+      <ol id="dudas"></ol>
+    </aside>
+  </div>
+</section>
+
+<section class="band" style="border-top:1px solid var(--rule)">
+  <div class="wrap">
+    <h2>Si la tarea sigue al día siguiente</h2>
+    <p class="nota" style="margin-bottom:18px">El análisis de riesgo se reutiliza; lo que se renueva cada día es la firma, y cada permiso vence según su propia regla.</p>
+    <div class="ciclo">
+      <div style="--c:var(--rojo)"><h3>Nueva firma del día</h3><p>Los participantes vuelven a firmar el registro y el supervisor firma con fecha y hora. Sin la firma del día la tarea no arranca. La planilla trae lugar para siete días.</p></div>
+      <div style="--c:var(--azul)"><h3>Permisos que vencen</h3><p>Cada permiso tiene su regla, y seis de los diez no tienen ninguna escrita. El sistema avisa antes del vencimiento y no deja trabajar con uno vencido. <a class="d" href="#d5">5</a></p></div>
+      <div style="--c:var(--ambar)"><h3>Cambio de condiciones</h3><p>Si cambian las condiciones (clima, equipo, personas, alcance), el permiso activo vuelve a revisión y el análisis de riesgo se revisa antes de seguir.</p></div>
+    </div>
+    <div class="scroll" style="margin-top:22px">
+      <table>
+        <thead><tr><th>Permiso</th><th>Validez según el formulario</th></tr></thead>
+        <tbody>
+          <tr><td>PER 01</td><td>Hasta la fecha que fija el coordinador, máximo 7 días. Después, nueva autorización.</td></tr>
+          <tr><td>PER 04</td><td>Desde y hasta, con hora y fecha. Sin máximo.</td></tr>
+          <tr><td>PER 05</td><td>12 horas o hasta que termine la jornada. La extensión la firma el gerente de área.</td></tr>
+          <tr><td>PER 12</td><td>El turno de trabajo.</td></tr>
+          <tr><td>PER 02, 03, 06, 11, 13, 14</td><td>El formulario no indica validez.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="band" style="border-top:1px solid var(--rule)">
+  <div class="wrap">
+    <h2>Estados de un permiso</h2>
+    <p class="nota">Los validó Orlando el 1/12: en papel no se ven, pero el ciclo es este.</p>
+    <div class="estados">
+      <span>Borrador</span><em>→</em><span>En revisión</span><em>→</em><span>Autorizado</span><em>→</em><span>Activo</span><em>→</em><span>Cerrado</span>
+    </div>
+    <p style="margin:0">Desde cualquier estado abierto se puede <b>cancelar</b>. Un permiso activo pasa a <b>vencido</b> cuando se cumple su validez, y vuelve a <b>en revisión</b> si cambian las condiciones. Transferirlo a otro coordinador no cambia el estado.</p>
+  </div>
+</section>
+
+<script>
+{
+const F = {
+  plan: { n: 'Planificar', c: 'var(--azul)', t: 'GCOM y análisis de riesgo' },
+  hab: { n: 'Habilitar', c: 'var(--rojo)', t: 'Permisos, lista final y firmas' },
+  ejec: { n: 'Ejecutar', c: 'var(--verde)', t: 'Tarea en curso' },
+  ver: { n: 'Verificar y seguir', c: 'var(--ambar)', t: 'VTAR, OPT, acciones y cierre' }
+};
+const orden = ['plan', 'hab', 'ejec', 'ver'];
+
+const pasos = [
+  { f: 'plan', t: 'GCOM: se definen las tareas críticas del turno', q: 'Supervisores y jefes, antes del turno',
+    li: ['Para cada tarea de alto riesgo se marca su PPM y sus controles críticos.', 'Se asigna qué tareas reciben una OPT o una SI y quién las hace.', 'Las tareas también pueden venir de la planificación o ser espontáneas.'],
+    doc: ['Formulario GCOM (falta transcribir)'], d: [1] },
+  { f: 'plan', t: 'Análisis de riesgo: encabezado', q: 'Líder de la tarea',
+    li: ['Fecha, área, gerencia, empresa y título de la actividad.', 'Habilitaciones requeridas: el sistema puede verificar que cada participante las tenga.', 'PETS asociados (pueden ser varios), EPP específico y peligros mortales.', 'Líder de la tarea y supervisor responsable.'],
+    doc: ['analisis-de-riesgo.json'], d: [2, 3] },
+  { f: 'plan', t: 'Análisis de riesgo: pasos y matriz', q: 'Líder de la tarea con el equipo',
+    li: ['Cada paso con sus riesgos y tres evaluaciones: sin controles, con los existentes y con los adicionales.', 'La matriz 5×5 calcula el valor y la categoría.'],
+    gate: 'Si el riesgo queda alto, se reanaliza y se agregan controles. El objetivo es trabajar en verde.',
+    doc: ['Matriz de MARA'], d: [4] },
+  { f: 'hab', t: 'Se desprenden los permisos', q: 'Persona responsable del trabajo y coordinador de tareas',
+    li: ['Cada peligro mortal marcado sugiere su permiso. El permiso es un checklist que se completa ítem por ítem.', 'Las reglas con números se calculan solas: distancia de caída, viento, distancias por voltaje, atmósfera.'],
+    ramal: [
+      ['PER 11 Altura', 'Viento de 40 km/h o más suspende. Línea a menos de 20 m exige PER 04.'],
+      ['PER 03 Elevación compleja', 'Sin distancia de 20 m a una línea exige PER 04.'],
+      ['PER 06 Espacio confinado', 'Oxígeno, LEL, CO y H2S dentro de límites. Puede requerir PER 05.'],
+      ['PER 12 Excavación', 'Aprueban cuatro áreas. Línea a menos de 20 m exige PER 04.'],
+      ['PER 01 Autorización', 'El PER 03, el 06 y el 14 dicen que se usan junto con él.']
+    ],
+    gate: 'Una regla fuera de rango o una casilla sombreada marcada detiene el permiso hasta que el coordinador lo resuelva.',
+    doc: ['10 plantillas de permisos'], d: [5, 6, 7] },
+  { f: 'hab', t: 'Lista final de control', q: 'Líder de la tarea',
+    li: ['¿Se identificaron y evaluaron todos los peligros?', '¿Se identificaron y aislaron todas las fuentes de energía?', '¿Se concedieron todos los permisos?', '¿Están disponibles los demás controles?', '¿Se comunicaron peligros y controles a todo el equipo?'],
+    gate: 'Si alguna respuesta es NO, la tarea no comienza y se informa al supervisor.', doc: ['analisis-de-riesgo.json'] },
+  { f: 'hab', t: 'Registro de firmas del día', q: 'Cada participante y el supervisor de MARA',
+    li: ['Cada participante firma dando fe de que leyó todas las medidas de control.', 'El supervisor firma con fecha y hora.', 'Firma desde una tablet o el escritorio; el celular queda para leer un QR.'],
+    gate: 'Sin el registro firmado del día, la tarea no está habilitada.', doc: ['Hoja REG FIRMAS'], d: [8] },
+  { f: 'ejec', t: 'Ejecución', q: 'Equipo de trabajo',
+    li: ['Los permisos pasan a activos, con su vencimiento a la vista.', 'Ingresos y salidas registrados (espacios confinados, alto voltaje, PER 01): se sabe quién está adentro.', 'Mediciones de atmósfera durante la tarea (PER 06).', 'Un cambio de condiciones devuelve el permiso a revisión.'],
+    doc: ['Registros de cada permiso'] },
+  { f: 'ver', t: 'VTAR: verificación del trabajo de alto riesgo', q: 'Mando medio',
+    li: ['18 preguntas sobre la planificación. El sistema sugiere 11 desde el AR, los permisos y la OPT; el verificador confirma o corrige.', 'Abre cada permiso en vez de pedir copias.', 'Cada desvío pasa a ser una observación.'],
+    doc: ['vtar.json'] },
+  { f: 'ver', t: 'OPT o SI: observación en campo', q: 'Supervisor asignado en la GCOM',
+    li: ['Recorre la tarea contra el análisis de riesgo y marca cada control crítico como cumple o no cumple.', 'Cada desvío o acierto es una observación, con fotos o video.', 'Si hace falta, para la tarea hasta que se corrija.'],
+    doc: ['opt.json', 'si.json'], d: [9] },
+  { f: 'ver', t: 'Acciones y seguimiento', q: 'Responsable asignado y quien aprueba',
+    li: ['Lo simple se corrige en el momento y la observación queda cerrada.', 'Lo demás es una acción con responsable, vencimiento y aprobación.', 'Lo que requiere recursos genera una orden de trabajo.', 'La observación queda abierta hasta que se cierran sus acciones.'],
+    doc: ['liderazgo-visible-comun.json'], d: [10] },
+  { f: 'ver', t: 'Sistema de observaciones de seguridad', q: 'Automático',
+    li: ['Cada observación sale como una fila con los campos del Forms de hoy.', 'Se elimina la carga manual de 30 a 45 minutos por OPT.'],
+    doc: ['Exportación al Forms'], d: [11] },
+  { f: 'ver', t: 'Cierre de permisos y de la tarea', q: 'Persona responsable y coordinador de tareas',
+    li: ['Ocho de los diez permisos tienen sección de cierre; el PER 03 y el PER 11 no.', 'Trabajo en caliente: la finalización se firma como mínimo 2 horas después, con vigilancia.', 'Aislamiento grupal: los candados retirados tienen que ser igual a los colocados.', 'No se cierra mientras quede alguien adentro sin registrar su salida.'],
+    doc: ['Secciones de cierre'] }
+];
+
+const dudas = [
+  ['¿La lista de tareas del turno se puede leer de su sistema de planificación?', 'Solo lectura. Es para la reunión con sistemas.'],
+  ['¿Qué versión del análisis de riesgo usan?', 'La planilla que recibimos solo trae fecha y ubicación; el encabezado completo lo vimos en la reunión del 1/12.'],
+  ['¿Las habilitaciones se pueden verificar con un QR público?', 'Depende de sistemas: qué datos pueden ser públicos y quién puede modificarlos.'],
+  ['Si el riesgo queda alto, ¿el sistema bloquea o solo advierte?', 'Hoy la regla es reanalizar hasta llegar a verde.'],
+  ['¿El PER 01 se llena siempre que hay un permiso específico?', 'El 1/12 se dijo que la firma del AR casi lo reemplaza, pero tres permisos dicen que se usan con él.'],
+  ['¿El coordinador de tareas es el supervisor responsable del AR?', 'Los permisos usan nombres distintos: titular, emisor, dueño del área, y en el PER 13 el coordinador es quien ejecuta.'],
+  ['¿Qué distancia aplica debajo de 1000 V y entre 11 y 22 kV?', 'La tabla del PER 04 no cubre esos voltajes.'],
+  ['¿Firman todos los participantes desde su propio usuario?', 'Hay contratistas: falta saber si tienen usuario corporativo.'],
+  ['¿Una OPT puede tener varias observaciones?', 'El papel tiene una sola; el 29/10 contaron que se carga cada una por separado.'],
+  ['¿De qué sistema sale el número de la orden de trabajo?', 'SAP, Maximo u otro, o se numera a mano.'],
+  ['¿El sistema reemplaza al Forms o lo alimenta?', 'Necesitamos un export de la planilla de unas 17 columnas.']
+];
+
+const enl = ds => (ds || []).map(n => `<a class="d" href="#d${n}" aria-label="Duda ${n}">${n}</a>`).join('');
+
+document.getElementById('resumen').innerHTML = orden.map(k => {
+  const cant = pasos.filter(p => p.f === k).length;
+  return `<div class="fase" style="--c:${F[k].c}"><div class="pts">${'<i></i>'.repeat(Math.min(cant, 4))}</div><b>${F[k].n}</b><span>${F[k].t}</span></div>`;
+}).join('');
+
+document.getElementById('linea').innerHTML = pasos.map((p, i) => `
+  <li class="est" style="--c:${F[p.f].c}">
+    <span class="num">${i + 1}</span>
+    <h3>${p.t}</h3>
+    <p class="quien"><b>${F[p.f].n}</b> · ${p.q}</p>
+    <ul>${p.li.map(x => `<li>${x}</li>`).join('')}</ul>
+    ${p.ramal ? `<div class="ramal">${p.ramal.map(r => `<div style="--c:${F.hab.c}"><b>${r[0]}</b>${r[1]}</div>`).join('')}</div>` : ''}
+    ${p.gate ? `<div class="gate">${p.gate}</div>` : ''}
+    <div class="tags">${p.doc.map(d => `<span class="doc">${d}</span>`).join('')}${enl(p.d)}</div>
+  </li>`).join('');
+
+document.getElementById('dudas').innerHTML = dudas.map((d, i) =>
+  `<li id="d${i + 1}"><a class="d" href="#d${i + 1}">${i + 1}</a><div>${d[0]}<span>${d[1]}</span></div></li>`).join('');
+}
+</script>
