@@ -1,0 +1,209 @@
+{
+  "id": "PER-03",
+  "nombre": "Permiso de elevación compleja",
+  "tipo": "permiso",
+  "ppm_asociado": "PPM 8 Grúas e izajes",
+  "fuente": {
+    "archivo": "PER 03 Permiso de elevación compleja.docx",
+    "drive": "https://drive.google.com/file/d/1BRRzA2-24vjvJ1LGN2pqzDRfQbKdxXTv/view",
+    "version": "1.0",
+    "estado_documento": "Aprobado",
+    "vigencia": "2024-12-12",
+    "revision": "1 año"
+  },
+  "transcripcion": {
+    "fecha": "2026-12-02",
+    "estado": "borrador: transcripto del texto extraido, falta cotejar contra el original impreso",
+    "notas": [
+      "El título interno es 'PER 003 – PERMISO DE ELEVACIÓN COMPLEJA' y la referencia al PER 01 dice 'PER 001 ─ PERMISO DE AUTORIZACIÓN DE TRABAJO'; los ids se normalizaron a PER-03 y PER-01. El listado del cliente lo llama 'Grúas e izaje'.",
+      "Pregunta 2: en el original es una sola fila con una sola respuesta SÍ/NO/N/A, con tres puntos dentro del texto. Se modeló como 'grupo' con 'respuesta': 'escala' y los tres puntos como subitems sin respuesta propia. El texto extraído une los puntos sin separador; se separaron por los signos de pregunta. El tercer punto dice tal cual 'Información relativa a los factores de riesgo meteorológico, de estabilidad del terreno, de comunicación, de ruta de viaje, ¿y los controles relacionados?' (signo de apertura fuera de lugar).",
+      "Las preguntas 1 y 2 no tienen punto después del número ('1 ¿Se desarrolló...', '2 El plan...'); las demás sí. Es solo formato.",
+      "Pregunta 5: la derivación al PER 04 es por respuesta NO (la pregunta es si la grúa 'tendrá una distancia mínima de 20 metros'); el original solo dice 'Vea el PER 004 ─ Permiso para trabajar cerca de fuentes de alimentación.' Se usó 'si_responde_no_exige': 'PER-04' en lugar de 'si_responde_si_exige'.",
+      "Pregunta 20 dice '¿El permiso debe exhibirse lo más cerca posible del trabajo?' (en el PER 011 es '¿Se exhibirá...?'); tal cual.",
+      "Pregunta 9: 'anti doble bloqueo' (anti-two-block) tal cual.",
+      "Al final del documento hay un párrafo sobre el cálculo del 90 % de la capacidad nominal ('usas una simple regla de fórmula de porcentaje') y la palabra 'Fórmula:' sin fórmula en el texto extraído: probablemente es una imagen. No se inventó la fórmula; queda en 'calculo_capacidad' con 'formula': null. Hay que mirarla en el original. El párrafo está en otro registro (tuteo) que el resto del formulario: parece agregado localmente.",
+      "La sección 1 tiene dos campos 'Notas:' (después de la pregunta 11 y después de la 20); el segundo está dentro de la tabla.",
+      "El formulario no tiene sección de cierre ni de cancelación: solo la lista (sección 1) y la aprobación del permiso por ambas partes (sección 2). permisos-de-trabajo.md dice que los diez permisos tienen firmas de cierre; para el PER 03 no es así.",
+      "El formulario no indica validez ni vencimiento del permiso. La 'Vigencia: 12/12/24' del pie es del documento, no del permiso emitido, y ya pasó (revisión 1 año): puede haber una versión más nueva."
+    ]
+  },
+  "usar_con": "PER-01",
+  "criterio_aplicacion": {
+    "nota_previa": "ESTE PERMISO DEBE UTILIZARSE JUNTO CON EL PER 001 ─ PERMISO DE AUTORIZACIÓN DE TRABAJO",
+    "titulo": "CRITERIOS DE LOS PERMISOS",
+    "texto": "Este permiso es obligatorio para elevaciones (incluido el posicionamiento horizontal) que impliquen cualquiera de las siguientes condiciones:",
+    "condiciones": [
+      "Grúas/ múltiples gruas",
+      "Elevaciones realizadas por encima o muy cerca de personas que no participan en la tarea de elevación y/o por encima y/o cerca de edificios;",
+      "Elevaciones realizadas por encima o cerca de líneas eléctricas o en espacios restringidos;",
+      "Elevaciones que superan el 90 % de la capacidad nominal de los dispositivos de elevación;",
+      "Otras elevaciones consideradas complejas, identificadas mediante la evaluación de riesgos (por ejemplo, tres o más puntos de elevación)."
+    ],
+    "nota": "Nota: las elevaciones que implican plataformas elevadas están cubiertas en el permiso de trabajo en altura.",
+    "deriva_a": "PER-11"
+  },
+  "encabezado": [],
+  "escala": ["SI", "NO", "N/A"],
+  "secciones": [
+    {
+      "id": "s1",
+      "titulo": "SECCIÓN 1 ─ LISTA DE COMPROBACIÓN DEL TRABAJO",
+      "subtitulo": "(para ser completado por la persona responsable del trabajo y por el coordinador de tareas)",
+      "completa": ["persona_responsable_del_trabajo", "coordinador_de_tareas"],
+      "obligatoria": "DEBE RESPONDER A TODAS LAS PREGUNTAS",
+      "items": [
+        {
+          "n": 1,
+          "texto": "¿Se desarrolló un plan de elevaciones documentado para cada una de las elevaciones complejas identificadas, y se aprobó?",
+          "tipo": "escala"
+        },
+        {
+          "n": 2,
+          "texto": "El plan de elevaciones documentado, ¿incluye:",
+          "tipo": "grupo",
+          "respuesta": "escala",
+          "subitems": [
+            { "id": "2a", "texto": "¿Datos de elevación, equipos y aparejos?" },
+            { "id": "2b", "texto": "¿Cómputo de elevaciones?" },
+            { "id": "2c", "texto": "Información relativa a los factores de riesgo meteorológico, de estabilidad del terreno, de comunicación, de ruta de viaje, ¿y los controles relacionados?" }
+          ]
+        },
+        {
+          "n": 3,
+          "texto": "¿Los conductores de grúas y los aparejadores participaron en la fase de desarrollo de los planes de elevaciones o se les consultó antes de finalizar los planes?",
+          "tipo": "escala"
+        },
+        {
+          "n": 4,
+          "texto": "¿Se establecieron barreras y procedimientos para verificar que ninguna persona ingrese en una zona debajo de una carga suspendida y que la carga no se desplace sobre otros grupos de trabajo?",
+          "tipo": "escala"
+        },
+        {
+          "n": 5,
+          "texto": "¿La grúa/el equipo de elevación tendrá una distancia mínima de 20 metros respecto de todas las líneas eléctricas aéreas (la distancia se medirá con las máquinas totalmente extendidas)? Vea el PER 004 ─ Permiso para trabajar cerca de fuentes de alimentación.",
+          "tipo": "escala",
+          "si_responde_no_exige": "PER-04"
+        },
+        {
+          "n": 6,
+          "texto": "¿El operador de la grúa se quedará en los controles de la grúa mientras la carga esté suspendida?",
+          "tipo": "escala"
+        },
+        {
+          "n": 7,
+          "texto": "¿Se utilizarán cables de retención cuando haya que estabilizar o guiar una carga?",
+          "tipo": "escala"
+        },
+        {
+          "n": 8,
+          "texto": "¿Las grúas están equipadas con un captador dinamométrico, y el indicador de pantalla del captador dinamométrico está al alcance visual del operador de la grúa?",
+          "tipo": "escala"
+        },
+        {
+          "n": 9,
+          "texto": "Cuando sea posible, ¿las grúas están equipadas con un dispositivo de anti doble bloqueo y un interruptor de límite que incluya sistemas de alarma sonora y/o visual?",
+          "tipo": "escala"
+        },
+        {
+          "n": 10,
+          "texto": "¿Hay un certificado de inspección de seguridad de la grúa vigente, y se ha realizado una inspección previa al uso para verificar que se ha mantenido en buenas condiciones de uso?",
+          "tipo": "escala"
+        },
+        {
+          "n": 11,
+          "texto": "Todo el equipo de elevación y de aparejos que se usará para la elevación, ¿está inscrito en un registro? ¿Existen pruebas para verificar que el equipo se inspeccionó dentro del plazo previsto, por ejemplo, los elementos están etiquetados o marcados con códigos de color para verificar la conformidad y/o para indicar el SWL (carga segura de trabajo)?",
+          "tipo": "escala"
+        }
+      ],
+      "registro": [
+        { "id": "notas_1", "etiqueta": "Notas:", "tipo": "texto_largo" }
+      ]
+    },
+    {
+      "id": "s1b",
+      "titulo": "SECCIÓN 1 ─ LISTA DE COMPROBACIÓN DEL TRABAJO (CONTINUACIÓN)",
+      "completa": ["persona_responsable_del_trabajo", "coordinador_de_tareas"],
+      "obligatoria": "DEBE RESPONDER A TODAS LAS PREGUNTAS",
+      "items": [
+        {
+          "n": 12,
+          "texto": "¿Están operativos todos los dispositivos de seguridad de las grúas (bloqueo de caída libre)?",
+          "tipo": "escala"
+        },
+        {
+          "n": 13,
+          "texto": "¿Están todos los ganchos del equipo de elevación de la grúa equipados con un pestillo de seguridad positivo?",
+          "tipo": "escala"
+        },
+        {
+          "n": 14,
+          "texto": "¿Los pasadores de giro estarán en su sitio cuando la grúa móvil se desplace?",
+          "tipo": "escala"
+        },
+        {
+          "n": 15,
+          "texto": "¿El brazo estará completamente extendido y colocado sobre terreno firme y estable?",
+          "tipo": "escala"
+        },
+        {
+          "n": 16,
+          "texto": "¿Se realizará una prueba de giro para verificar la integridad del brazo?",
+          "tipo": "escala"
+        },
+        {
+          "n": 17,
+          "texto": "¿La zona de trabajo estará debidamente señalizada, delimitada y con barreras?",
+          "tipo": "escala"
+        },
+        {
+          "n": 18,
+          "texto": "¿Son competentes el operador de la grúa y el aparejador y están autorizados a realizar trabajos en esta ubicación?",
+          "tipo": "escala",
+          "habilitacion_requerida": true,
+          "registro": [
+            { "id": "operador_grua", "etiqueta": "Nombre y legajo/DNI del operador de la grúa:", "tipo": "texto" },
+            { "id": "aparejador_rigger", "etiqueta": "Nombre y Legajo/DNI del aparejador-rigger:", "tipo": "texto" }
+          ]
+        },
+        {
+          "n": 19,
+          "texto": "¿Se ha decidido el método de comunicación adecuado?",
+          "tipo": "escala",
+          "registro": [
+            { "id": "metodo_comunicacion", "etiqueta": "Método de comunicación:", "tipo": "texto" }
+          ]
+        },
+        {
+          "n": 20,
+          "texto": "¿El permiso debe exhibirse lo más cerca posible del trabajo?",
+          "tipo": "escala"
+        }
+      ],
+      "registro": [
+        { "id": "notas_2", "etiqueta": "Notas:", "tipo": "texto_largo" }
+      ]
+    }
+  ],
+  "calculo_capacidad": {
+    "texto": "Para calcular si una elevación supera el 90% de la capacidad nominal de un dispositivo de izaje (como una grúa o hidrogrúa), usas una simple regla de fórmula de porcentaje. (Capacidad nominal del EQUIPO).",
+    "etiqueta_formula": "Fórmula:",
+    "formula": null,
+    "umbral_porcentaje": 90,
+    "efecto": "más del 90 % de la capacidad nominal hace obligatorio este permiso (criterio de aplicación)"
+  },
+  "firmas": [
+    {
+      "seccion": "s2",
+      "titulo": "SECCIÓN 2 ─ APROBACION DEL PERMISO POR AMBAS PARTES",
+      "rol": "persona_responsable_del_trabajo",
+      "campos": ["nombre_impreso", "firma", "fecha", "hora"]
+    },
+    {
+      "seccion": "s2",
+      "rol": "coordinador_de_tareas",
+      "campos": ["nombre_impreso", "firma", "fecha", "hora"]
+    }
+  ],
+  "validez": null,
+  "cierre": null
+}

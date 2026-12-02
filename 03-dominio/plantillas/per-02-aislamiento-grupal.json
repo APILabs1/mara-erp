@@ -1,0 +1,185 @@
+{
+  "id": "PER-02",
+  "nombre": "Permiso de aislamiento grupal/multibloqueo",
+  "tipo": "permiso",
+  "ppm_asociado": "PPM 1 Aislamiento de energía",
+  "fuente": {
+    "archivo": "PER 02 - Permiso de aislamiento grupal (SPA).docx",
+    "drive": "https://drive.google.com/file/d/16Q1S9H5j2MnO0DQ0X48n8D8Prgoepm2u/view",
+    "version": "1.1",
+    "estado_documento": "Aprobado",
+    "vigencia": null,
+    "revision": null,
+    "id_documento": "GRP-FRM-HSEC-053-v1.1",
+    "publicado_por": "HSEC y Derechos Humanos del Grupo",
+    "publicado_el": "2014-02-12",
+    "ultima_revision": "2023-03-21"
+  },
+  "transcripcion": {
+    "fecha": "2026-12-02",
+    "estado": "borrador: transcripto del texto extraido, falta cotejar contra el original impreso",
+    "notas": [
+      "El título del documento dice 'PER 02 - Permiso de aislamiento grupal/mULTIBLOQUEO' (mayúsculas mal puestas) y el encabezado interno dice 'PER 002 ─ PERMISO DE AISLAMIENTO GRUPAL/MULTIBLOQUEO'. Se copió así en 'titulo_original'; el id es PER-02.",
+      "El permiso no tiene preguntas SÍ/NO/N/A: es un registro (tareas, autorizaciones, candados, ingreso/salida, transferencia y cierre). Por eso no hay secciones con 'items' numerados ni 'escala'. Las confirmaciones de las secciones 4 y 7 llevan en el original un símbolo de casilla (sale como espacio en el texto extraído); se modelaron como 'confirmaciones' de tipo 'casilla', sin numerar porque el original no las numera.",
+      "Las dos primeras secciones no tienen número en el texto extraído. La primera se titula 'TAREAS/TRABAJOS'. La segunda tiene un título cortado: 'CIONES' (probablemente 'SECCIÓN 2 - AUTORIZACIONES' o similar). Se copió 'CIONES' tal cual; hay que mirarlo en el original. Por el orden, son las secciones 1 y 2 (la siguiente es la SECCIÓN 3).",
+      "Criterio: el texto extraído une las tres condiciones sin separador; se separaron por el sentido de las oraciones. La primera dice 'mas de 3 puntos' sin tilde; tal cual.",
+      "Sección 3: la columna 'Acción' no dice qué valores lleva (probablemente colocar/retirar). El texto de la sección dice que el responsable autorizado de aislamiento 'firma y aclara el retiro de cada Candado', pero la tabla no tiene columna de firma, solo 'Apellido y Nombre'. Se transcribió la tabla como está.",
+      "Sección 4: el título dice 'APERTURA DEL PERMISO POR TITULAR DEL PERMISO / PUNTERO / COORDINADOR DE LA TAREA' y pide dos firmas: 'titular del permiso' y 'responsable del permiso'. No queda claro quién es el 'responsable del permiso' (¿el responsable autorizado de aislamiento?).",
+      "Sección 7: el título dice 'CIERRE / CANCELACIÓN DEL PERMISO POR PARTE DEL COORDINADOR DE TAREA' y el texto 'YO, EL COORDINADOR DE TAREA', pero el campo de nombre dice 'Nombre del titular del permiso:'. Se copió tal cual. Luego pide una segunda firma del coordinador de tarea o representante designado al devolver el permiso.",
+      "Cantidad de filas en papel de las tablas (candados, ingreso/salida, transferencia): el texto extraído no las muestra; 'filas_en_papel' queda en null.",
+      "El formulario no indica validez ni vencimiento.",
+      "El pie dice 'Página / 4 7' (numeración de páginas rota en la extracción). No trae 'Vigencia' ni 'Revisión: 1 año' como el PER 011: trae publicado el 12/02/2014 y última revisión 21/03/2023.",
+      "Roles: el titular del permiso es 'Coordinador de MARA / Supervisor contratista'; el responsable autorizado de aislamiento es '(Supervisor)' y, en la tabla de candados, del 'Departamento de Operaciones'. Aparece además el 'responsable de restaurar la energía'. permisos-de-trabajo.md habla de 'persona responsable del trabajo' y 'coordinador de tareas' como las dos firmas básicas; este permiso usa 'titular del permiso' y 'coordinador de tarea'."
+    ]
+  },
+  "titulo_original": "PER 002 ─ PERMISO DE AISLAMIENTO GRUPAL/MULTIBLOQUEO",
+  "criterio_aplicacion": {
+    "titulo": "Criterios del permiso",
+    "texto": "Se utiliza este permiso cuando:",
+    "condiciones": [
+      "El trabajo que requiere un aislamiento simple o complejo involucra a más de seis (6) personas o mas de 3 puntos de aislamiento de energía (bloqueo)",
+      "Las personas a cargo de la ejecución del trabajo consideran que el aislamiento individual no es suficiente; o",
+      "El permiso y análisis de trabajo seguro establecen al Permiso de Aislamiento Grupal como un control."
+    ],
+    "umbrales": { "personas_mas_de": 6, "puntos_de_aislamiento_mas_de": 3 }
+  },
+  "encabezado": [],
+  "escala": null,
+  "secciones": [
+    {
+      "id": "s1",
+      "titulo": "TAREAS/TRABAJOS",
+      "registro": [
+        { "id": "descripcion_tareas", "etiqueta": "Descripción de las tareas que se llevarán a cabo con este permiso", "tipo": "texto_largo" },
+        { "id": "nro_autorizacion_trabajo", "etiqueta": "Nro. Referencia de Autorización de Trabajo", "tipo": "texto", "vincula": "PER-01" }
+      ]
+    },
+    {
+      "id": "s2",
+      "titulo": "CIONES",
+      "registro": [
+        { "id": "nombre_multibloqueo", "etiqueta": "Nombre del Multibloqueo/Grupal:", "tipo": "texto" },
+        { "id": "responsable_aislamiento", "etiqueta": "Nombre de responsable (Supervisor) autorizado de aislamiento:", "tipo": "texto" },
+        { "id": "titular_del_permiso", "etiqueta": "Nombre de titular del permiso (Coordinador de MARA / Supervisor contratista)", "tipo": "texto" },
+        { "id": "empresa", "etiqueta": "Nombre de la empresa:", "tipo": "texto" }
+      ]
+    },
+    {
+      "id": "s3",
+      "titulo": "SECCIÓN 3 - AISLAMIENTO",
+      "subtitulo": "BLOQUEO Y AISLAMIENTO / RESTAURACIÓN DE ENERGÍA",
+      "texto": [
+        "El titular del permiso y el responsable autorizado de aislamiento identifican o confirman la instalación o el equipo que será aislado/bloqueado.",
+        "El responsable autorizado de aislamiento verifica que la instalación o el equipo están aislados de toda fuente de energía pertinente.",
+        "El titular del permiso y el responsable autorizado de aislamiento verifican que el aislamiento es efectivo.",
+        "Para el retiro del aislamiento / restauración de energía, el responsable autorizado de aislamiento firma y aclara el retiro de cada Candado de Bloqueo y compara la cantidad total de candados retirados con el total de candados colocados."
+      ],
+      "tabla": {
+        "columnas": [
+          "Nro. Candado",
+          "Nro/TAG descripción de la instalación / equipo",
+          "Acción",
+          "Apellido y Nombre del responsable de aislamiento autorizado (Departamento de Operaciones)",
+          "Apellido y Nombre del titular del permiso",
+          "Apellido y Nombre del responsable de restaurar la energía"
+        ],
+        "filas_en_papel": null
+      },
+      "registro": [
+        { "id": "total_candados_colocados", "etiqueta": "Cantidad total de candados de bloqueo colocados:", "tipo": "numero" },
+        { "id": "candados_retirados", "etiqueta": "Cantidad de candados retirados:", "tipo": "numero" }
+      ],
+      "regla": "candados retirados = candados colocados (el responsable autorizado de aislamiento compara la cantidad total de candados retirados con el total de candados colocados)"
+    },
+    {
+      "id": "s4",
+      "titulo": "SECCIÓN 4 - APERTURA DEL PERMISO POR TITULAR DEL PERMISO / PUNTERO / COORDINADOR DE LA TAREA",
+      "texto": "POR EL PRESENTE CONFIRMO LA RECEPCIÓN DE ESTE PERMISO Y DE HABER:",
+      "confirmaciones": [
+        { "id": "c1", "texto": "Comprobado que todos los candados de bloqueo (tarjetas amarillas) han sido colocadas en los puntos de aislamientos/bloqueos correctos.", "tipo": "casilla" },
+        { "id": "c2", "texto": "Se ha colocado el candado de cierre de caja por parte del supervisor de operaciones.", "tipo": "casilla" }
+      ]
+    },
+    {
+      "id": "s5",
+      "titulo": "SECCIÓN 5 - INGRESO / SALIDA",
+      "texto": "Los miembros del grupo de trabajo deben registrar su ingreso para confirmar que han recibido la información del titular del permiso, que todo está conforme para empezar con el trabajo, que conocen las condiciones en el área y que han colocado su candado personal en la caja de multibloqueo. Una vez que hayan completado sus tareas y antes de salir del área de trabajo, los miembros del Grupo de Trabajo deben retirar su Candado Personal y registrar su salida.",
+      "tabla": {
+        "columnas": [
+          "NOMBRE y APELLIDO",
+          "INGRESO – Firma",
+          "INGRESO – Fecha/hora",
+          "SALIDA – Firma",
+          "SALIDA – Fecha/hora"
+        ],
+        "encabezado_en_papel": [["NOMBRE y APELLIDO", "INGRESO", "SALIDA"], ["Firma", "Fecha/hora", "Firma", "Fecha/hora"]],
+        "filas_en_papel": null
+      },
+      "regla": "cada miembro coloca su candado personal en la caja de multibloqueo al ingresar y lo retira antes de registrar su salida"
+    },
+    {
+      "id": "s6",
+      "titulo": "SECCIÓN 6 - TRANSFERENCIA DEL PERMISO (de ser necesario)",
+      "declaraciones": {
+        "titular_anterior": {
+          "titulo": "RESPONSABLE / TITULAR DEL PERMISO ANTERIOR (ANTIGUO)",
+          "texto": "Por el presente, cedo mis responsabilidades como titular del permiso y confirmo que he brindado indicaciones al nuevo titular del permiso sobre las condiciones del Permiso y el estado del trabajo."
+        },
+        "titular_nuevo": {
+          "titulo": "RESPONSABLE / TITULAR DEL PERMISO NUEVO",
+          "texto": "Por el presente, confirmo la recepción de este permiso y que entiendo plenamente mis deberes. Asimismo, declaro estar consciente de las condiciones del permiso."
+        }
+      },
+      "tabla": {
+        "columnas": [
+          "Nombre y Apellido (anterior)",
+          "Firma (anterior)",
+          "Fecha/hora (anterior)",
+          "Nombre y Apellido (nuevo)",
+          "Firma (nuevo)",
+          "Fecha/hora (nuevo)"
+        ],
+        "encabezado_en_papel": ["Nombre y Apellido", "Firma", "Fecha/hora", "Nombre y Apellido", "Firma", "Fecha/hora"],
+        "filas_en_papel": null
+      }
+    },
+    {
+      "id": "s7",
+      "titulo": "SECCIÓN 7 - CIERRE / CANCELACIÓN DEL PERMISO POR PARTE DEL COORDINADOR DE TAREA",
+      "texto": "YO, EL COORDINADOR DE TAREA, CONFIRMO POR EL PRESENTE QUE HE CERRADO / CANCELADO ESTE PERMISO Y:",
+      "confirmaciones": [
+        { "id": "c1", "texto": "Confirmo que todas las personas han retirado sus candados personales de la caja de Multibloqueo y que es seguro operar el equipo en relación con el trabajo ejecutado en virtud de este permiso, o que se ha colocado una etiqueta de Fuera de Servicio en el equipo correspondiente.", "tipo": "casilla" },
+        { "id": "c2", "texto": "He verificado que solo se han retirado los candados de bloqueo registrados en la Sección 3 de este permiso.", "tipo": "casilla" }
+      ],
+      "registro": [
+        { "id": "nombre_titular", "etiqueta": "Nombre del titular del permiso:", "tipo": "texto" },
+        { "id": "empresa", "etiqueta": "Nombre de la empresa:", "tipo": "texto" }
+      ],
+      "subtitulo": "CIERRE / CANCELACIÓN DEL PERMISO",
+      "notas": [
+        "NOTA: SOLO A LA CANCELACIÓN DE ESTE PERMISO ES QUE LA INSTALACIÓN O EL EQUIPO PUEDE VOLVER A OPERAR.",
+        "EL PERMISO COMPLETADO DEBE SER DEVUELTO AL COORDINADOR DE TAREA O REPRESENTANTE DESIGNADO PARA SER FIRMADO LÍNEAS ABAJO."
+      ],
+      "regla": "no se cierra mientras haya candados personales en la caja de multibloqueo; la instalación o el equipo solo puede volver a operar con el permiso cancelado"
+    }
+  ],
+  "firmas": [
+    { "seccion": "s2", "rol": "responsable_autorizado_de_aislamiento", "etiqueta": "Nombre de responsable (Supervisor) autorizado de aislamiento:", "campos": ["nombre", "firma", "fecha", "hora"] },
+    { "seccion": "s2", "rol": "titular_del_permiso", "etiqueta": "Nombre de titular del permiso (Coordinador de MARA / Supervisor contratista)", "campos": ["nombre", "firma", "fecha", "hora"] },
+    { "seccion": "s3", "rol": "responsable_autorizado_de_aislamiento", "etiqueta": "Apellido y Nombre del responsable de aislamiento autorizado (Departamento de Operaciones)", "campos": ["apellido_y_nombre"], "por_fila": true },
+    { "seccion": "s3", "rol": "titular_del_permiso", "etiqueta": "Apellido y Nombre del titular del permiso", "campos": ["apellido_y_nombre"], "por_fila": true },
+    { "seccion": "s3", "rol": "responsable_de_restaurar_la_energia", "etiqueta": "Apellido y Nombre del responsable de restaurar la energía", "campos": ["apellido_y_nombre"], "por_fila": true },
+    { "seccion": "s4", "rol": "titular_del_permiso", "etiqueta": "Nombre y Firma del titular del permiso:", "campos": ["nombre", "firma"] },
+    { "seccion": "s4", "rol": "responsable_del_permiso", "etiqueta": "Nombre y Firma del responsable del permiso:", "campos": ["nombre", "firma"] },
+    { "seccion": "s5", "rol": "miembros_del_grupo_de_trabajo", "campos": ["nombre_y_apellido", "firma_ingreso", "fecha_hora_ingreso", "firma_salida", "fecha_hora_salida"], "por_fila": true },
+    { "seccion": "s6", "rol": "titular_del_permiso_anterior", "campos": ["nombre_y_apellido", "firma", "fecha_hora"] },
+    { "seccion": "s6", "rol": "titular_del_permiso_nuevo", "campos": ["nombre_y_apellido", "firma", "fecha_hora"] },
+    { "seccion": "s7", "rol": "coordinador_de_tarea", "etiqueta": "Nombre del titular del permiso: / Nombre de la empresa: / Firma: / CIERRE / CANCELACIÓN DEL PERMISO Fecha: Hora:", "campos": ["nombre", "empresa", "firma", "fecha", "hora"] },
+    { "seccion": "s7", "rol": "coordinador_de_tarea_o_representante_designado", "etiqueta": "Firma: / Fecha: / Nombre: (al devolver el permiso completado)", "campos": ["firma", "fecha", "nombre"] }
+  ],
+  "validez": null,
+  "cierre": {
+    "resumen": "Sección 7: el coordinador de tarea cierra o cancela el permiso confirmando que todas las personas retiraron sus candados personales de la caja de multibloqueo y que es seguro operar el equipo (o que se colocó etiqueta de Fuera de Servicio), y que solo se retiraron los candados registrados en la sección 3; firma con fecha y hora. Solo con el permiso cancelado la instalación o el equipo puede volver a operar. El permiso completado se devuelve al coordinador de tarea o representante designado, que firma al pie. Antes, la sección 3 registra el retiro de cada candado de bloqueo (retirados contra colocados) y la sección 6 prevé la transferencia a otro titular.",
+    "secciones": ["s6", "s7"]
+  }
+}

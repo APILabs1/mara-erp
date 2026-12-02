@@ -1,0 +1,387 @@
+{
+  "id": "PER-01",
+  "nombre": "Permiso de autorización de trabajo",
+  "tipo": "permiso",
+  "ppm_asociado": null,
+  "fuente": {
+    "archivo": "PER 01 - Permiso de autorización de trabajo (SPA).docx",
+    "drive": "https://drive.google.com/file/d/1P-M44XjbikarAXP5cCNJQr2H73LXXOgk/view",
+    "version": "1.1",
+    "estado_documento": "Aprobado",
+    "vigencia": null,
+    "revision": null,
+    "id_documento": "GRP-FRM-HSEC-058-v1.1",
+    "publicado_por": "HSEC y Derechos Humanos del Grupo",
+    "publicado_el": "2014-02-12",
+    "ultima_revision": "2023-02-22"
+  },
+  "transcripcion": {
+    "fecha": "2026-12-02",
+    "estado": "borrador: transcripto del texto extraido, falta cotejar contra el original impreso",
+    "notas": [
+      "Casillas sombreadas: las secciones 5 y 11 dicen 'Si una casilla gris está marcada, póngase en contacto con el coordinador de la tarea', pero el sombreado no sale en el texto extraído. No se sabe qué respuesta (SÍ, NO o N/A) es la gris en cada pregunta. Hay que mirarlo en el original; mientras tanto 'casilla_gris' queda en null en cada ítem.",
+      "El pie no trae 'Vigencia' ni 'Revisión: 1 año' como el PER 011. Trae ID GRP-FRM-HSEC-058-v1.1, publicado el 12/02/2014 y última revisión 22/02/2023; se cargaron en fuente.publicado_el y fuente.ultima_revision. El pie dice 'Página: / 7 8' (numeración de páginas rota en la extracción).",
+      "El documento es una traducción de una plantilla corporativa de Glencore y conserva restos en francés: un recuadro con 'PERMIS D'AUTORISATION D'UN TRAVAIL', un pie con 'CE DOCUMENT EST CONSIDÉRÉ COMME CONTRÔLÉ SEULEMENT S'IL EST CONSULTÉ SUR L'INTRANET' y la columna 'NON' en lugar de 'NO' en la tabla de clasificación de riesgos de la sección 4. Se copiaron tal cual.",
+      "El título del encabezado aparece repetido varias veces en el texto extraído ('PERMISO DE AUTORIZACIÓNDE TRABAJO', sin espacio); se tomó una sola vez.",
+      "Sección 2: la lista de permisos dice 'POR 14 - PERMITE DESACTIVAR UN SISTEMA CRÍTICO' (por 'PER 14 - Permiso para desactivar un sistema crítico'); se copió tal cual. 'PER 04 PERMISO PARA TRABAJAR CERCA DE FUENTES DE ALIMENTACIÓN' no tiene guion; también tal cual.",
+      "Sección 2: entre 'TRABAJO POTENCIALMENTE PELIGROSO' y 'PERMISO No' hay una columna sin título; probablemente es la casilla para marcar el permiso que aplica. Se modeló como columna 'marca' sin etiqueta en el original.",
+      "Sección 4: la tabla de clasificación de riesgos tiene cuatro columnas de fuentes de energía. En el texto extraído no se distingue cuáles son categorías (probablemente en negrita: Eléctrica, Presión, Mecánica, Gravedad, Química, etc.) y cuáles son subtipos. Se transcribieron las cuatro columnas en orden, sin agrupar. 'Incendio' aparece dos veces (columna 1 y columna 2); se copió así.",
+      "Secciones 9, 10 y la certificación del coordinador usan 'Tiempo' donde corresponde 'Hora' (traducción de 'Time'), y la sección 9 tiene 'Tiempo de espera' donde por la posición (entre 'Firma a la entrada' y 'Firma a la salida') corresponde 'Hora de salida' ('Time out'). Se copió tal cual.",
+      "Las preguntas de la certificación del coordinador (4) y de la sección 11 (7) no están numeradas en el original; el 'n' de esos ítems se asignó por orden y lo indica 'numeracion_original': false en la sección.",
+      "Cantidad de filas en papel de las tablas (secciones 7, 9 y 10): el texto extraído no muestra las filas vacías; 'filas_en_papel' queda en null.",
+      "Sección 1: 'Duración prevista del trabajo (máximo 7 días)' y la nota de la certificación del coordinador ('no debe extenderse más allá de un máximo de siete (7) días') fijan la validez máxima; la sección 11 pide un nuevo número de autorización para trabajo en curso más allá de 7 días.",
+      "La sección 6 (SWP de permiso) en el texto extraído tiene dos filas de títulos y ninguna fila para completar; se modeló como tabla con esas cinco columnas.",
+      "En el encabezado figura 'Número de orden de trabajo/orden de compra:(cuando corresponda)', sin espacio antes del paréntesis; tal cual."
+    ]
+  },
+  "criterio_aplicacion": {
+    "texto": "En todos los emplazamientos operados por Glencore se requiere un permiso de trabajo para:",
+    "condiciones": [
+      "Todas las tareas realizadas por contratistas externos (excluyendo el personal bajo responsabilidad de las agencias de empleo); o",
+      "Cuando una persona realice trabajos regidos por el o los permisos que se indican a continuación."
+    ],
+    "nota": "ESTE PERMISO DEBE UTILIZARSE CON TODOS LOS DEMÁS PERMISOS"
+  },
+  "encabezado": [
+    { "id": "numero_ot_oc", "etiqueta": "Número de orden de trabajo/orden de compra:(cuando corresponda)", "tipo": "texto" }
+  ],
+  "escala": ["SI", "NO", "N/A"],
+  "secciones": [
+    {
+      "id": "s1",
+      "titulo": "SECCIÓN 1 ─ INFORMACIÓN GENERAL",
+      "completa": "persona_responsable_del_puesto",
+      "texto": "Datos del puesto de trabajo (lo debe completar el responsable del puesto/líder de equipo).",
+      "registro": [
+        { "id": "nombre", "etiqueta": "Nombre:", "tipo": "texto" },
+        { "id": "firma", "etiqueta": "Firma:", "tipo": "firma" },
+        { "id": "fecha", "etiqueta": "Fecha:", "tipo": "fecha" },
+        { "id": "empresa", "etiqueta": "Empresa:", "tipo": "texto" },
+        { "id": "ubicacion", "etiqueta": "Ubicación:", "tipo": "texto" },
+        { "id": "equipos", "etiqueta": "Equipos:", "tipo": "texto" },
+        { "id": "descripcion_trabajo", "etiqueta": "Descripción del trabajo:", "tipo": "texto_largo" },
+        { "id": "duracion_prevista", "etiqueta": "Duración prevista del trabajo (máximo 7 días):", "tipo": "texto", "regla": "maximo 7 dias" },
+        { "id": "coordinador_de_tareas", "etiqueta": "Coordinador de tareas:", "tipo": "texto" }
+      ]
+    },
+    {
+      "id": "s2",
+      "titulo": "SECCIÓN 2 ─ SECCIÓN DE PLANIFICACIÓN DEL TRABAJO",
+      "items": [
+        {
+          "n": 1,
+          "texto": "Inspección previa al trabajo requerida (marque)",
+          "nota": "Nota: la inspección debe incluir una revisión de los peligros mortales.",
+          "tipo": "escala",
+          "escala": ["SI", "NO"],
+          "registro": [
+            { "id": "inspeccion_realizada_por", "etiqueta": "Inspección realizada por (nombre):", "tipo": "texto" },
+            { "id": "inspeccion_firma", "etiqueta": "Firma:", "tipo": "firma" },
+            { "id": "inspeccion_fecha", "etiqueta": "Fecha:", "tipo": "fecha" }
+          ]
+        }
+      ],
+      "numeracion_original": false
+    },
+    {
+      "id": "s2b",
+      "titulo": "Permiso de trabajo específico",
+      "texto": "El permiso de trabajo es una autorización para trabajar en zonas de peligro inherente o potencial en las que es necesario aplicar precauciones rigurosas. Si su tarea implica trabajar en cualquiera de las zonas que se enumeran a continuación, también deberá/n completarse y aprobarse el/los correspondiente/s permiso/s de trabajo.",
+      "nota": "Adjunte el/los permiso/s de trabajo cumplimentado/s a esta autorización de trabajo.",
+      "tabla": {
+        "columnas": [
+          { "id": "trabajo", "etiqueta": "TRABAJO POTENCIALMENTE PELIGROSO" },
+          { "id": "marca", "etiqueta": null },
+          { "id": "permiso_no", "etiqueta": "PERMISO No" },
+          { "id": "iniciales", "etiqueta": "INICIALES" }
+        ],
+        "filas_fijas": [
+          { "trabajo": "PER 02 – PERMISO DE AISLAMIENTO DEL GRUPO", "permiso": "PER-02" },
+          { "trabajo": "PER 03 – PERMISO DE ELEVACIÓN COMPLEJA", "permiso": "PER-03" },
+          { "trabajo": "PER 04 PERMISO PARA TRABAJAR CERCA DE FUENTES DE ALIMENTACIÓN", "permiso": "PER-04" },
+          { "trabajo": "PER 05 – PERMISO DE TRABAJO EN CALIENTE", "permiso": "PER-05" },
+          { "trabajo": "PER 06 – PERMISO DE TRABAJO EN ESPACIOS CONFINADOS", "permiso": "PER-06" },
+          { "trabajo": "PER 07 – PERMISO DE PERTURBACIÓN DEL SUELO", "permiso": "PER-07" },
+          { "trabajo": "PER 08 – PERMISO DE TRABAJOS EN CONSTRUCCIÓN", "permiso": "PER-08" },
+          { "trabajo": "PER 09 – PERMISO DE RADIACIÓN", "permiso": "PER-09" },
+          { "trabajo": "PER 10 – PERMISO DE GENERADOR MÓVIL", "permiso": "PER-10" },
+          { "trabajo": "PER 11 – PERMISO DE TRABAJO EN ALTURA", "permiso": "PER-11" },
+          { "trabajo": "PER 12 – PERMISO DE TRABAJOS DE EXCAVACIÓN", "permiso": "PER-12" },
+          { "trabajo": "PER 13 – PERMISO DE ACCESO AL ALTO VOLTAJE", "permiso": "PER-13" },
+          { "trabajo": "POR 14 - PERMITE DESACTIVAR UN SISTEMA CRÍTICO", "permiso": "PER-14" }
+        ],
+        "filas_en_papel": 13,
+        "disposicion_en_papel": "dos columnas: PER 02 a PER 08 a la izquierda, PER 09 a POR 14 a la derecha"
+      }
+    },
+    {
+      "id": "s3",
+      "titulo": "SECCIÓN 3 ─ PROCEDIMIENTO DE TRABAJO SEGURO (SWP)",
+      "numeracion_original": false,
+      "items": [
+        {
+          "n": 1,
+          "texto": "¿Hay un SWP aprobado (si la respuesta es SÍ, adjunte el documento)?",
+          "tipo": "escala",
+          "escala": ["SI", "NO"],
+          "registro": [
+            { "id": "nombre_swp", "etiqueta": "Nombre del SWP:", "tipo": "texto" }
+          ],
+          "nota": "Nota: El SWP debe revisarse para comprobar que esté vigente y completo antes de comenzar la tarea."
+        },
+        {
+          "n": 2,
+          "texto": "¿Es necesario SWP de permiso (marque)?",
+          "nota": "Si no hay un SWP para la tarea en cuestión o si la tarea es diferente, puede ser necesario completar la Sección 6 (SWP de permiso).",
+          "tipo": "escala",
+          "escala": ["SI", "NO"],
+          "si_responde_si_exige_seccion": "s6"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "titulo": "SECCIÓN 4 - MEDIDAS DE CONTROL DE RIESGOS",
+      "texto": [
+        "1. Identificar los peligros ─ ¿Cuál es la fuente de energía perjudicial que podría causar daños?",
+        "2. Implementar MEDIDAS DE CONTROL acordes con el riesgo.",
+        "Por cada fuente de energía peligrosa aplicable, implementar las medidas de control y registrar los detalles en el formulario de permiso de SWP."
+      ],
+      "tabla_clasificacion": {
+        "titulo": "TABLA DE CLASIFICACIÓN DE RIESGOS",
+        "instruccion": "(clasifique el riesgo de exposición para CADA fuente de energía peligrosa - marque lo que corresponda)",
+        "encabezado_columnas": ["Fuente de energía peligrosa", "SÍ", "NON"],
+        "escala": ["SI", "NO"],
+        "columnas": [
+          ["Eléctrica", "Descarga eléctrica", "Incendio", "Fuente de ignición", "Presión", "Aire", "Fluido", "Gas", "Mecánica", "Golpeado por", "Atrapado en", "Gravedad", "Persona caída", "Objeto caído"],
+          ["Química", "Reacción", "Quemadura", "Inhalación", "Absorción", "Ingestión", "Ruido", "Impacto", "Gradual", "Continuo", "Calor/Frío", "Ambiente", "Superficie", "Incendio"],
+          ["Manipulación manual", "Elevar/bajar", "Empujar/tirar", "Retorcer", "Medioambiental", "Viento/Polvo", "Granizo/Lluvia", "Flora y fauna", "Relámpago", "Niebla", "Depósito de sedimentos", "Rehabilitación perturbadora", "Yacimientos arqueológicos"],
+          ["Explosión", "Atmósfera", "Bajo nivel de oxígeno", "Enriquecido en oxígeno (exceso)", "Contaminantes", "Radiación", "UV", "Infrarroja", "Láser", "Soldadura", "Fuente radiactiva"]
+        ]
+      },
+      "registro": [
+        { "id": "puntos_de_aislamiento", "etiqueta": "Enumerar puntos de aislamiento:", "tipo": "texto_largo" }
+      ]
+    },
+    {
+      "id": "s5",
+      "titulo": "SECCIÓN 5 ─ COMIENZO DEL TRABAJO",
+      "completa": "persona_responsable_del_puesto",
+      "texto": "NO DEBE PROCEDER CON ESTA TAREA HASTA HABER CUMPLIDO LOS SIGUIENTES REQUISITOS, INCLUIDO EL ESTABLECIMIENTO DE CONTROLES EFICACES PARA LOS PELIGROS IDENTIFICADOS.",
+      "nota": "Nota: Si una casilla gris está marcada, póngase en contacto con el coordinador de la tarea.",
+      "regla": "si una casilla gris está marcada, contactar al coordinador de la tarea (casillas grises sin identificar)",
+      "items": [
+        { "n": 1, "texto": "¿Todos los miembros de su equipo están iniciados, son competentes y están autorizados para los trabajos que se van a realizar?", "tipo": "escala", "casilla_gris": null },
+        { "n": 2, "texto": "Si es contratista, ¿su equipo se ha conectado y se ha puesto en contacto con su coordinador de tareas?", "tipo": "escala", "casilla_gris": null },
+        { "n": 3, "texto": "¿Están todos los miembros del equipo en condiciones de trabajar (por ejemplo, fatiga, drogas y alcohol)?", "tipo": "escala", "casilla_gris": null },
+        { "n": 4, "texto": "¿Todos los miembros del equipo conocen perfectamente los PROCEDIMIENTOS DE EMERGENCIA de la ubicación y los medios para activarlos?", "tipo": "escala", "casilla_gris": null },
+        { "n": 5, "texto": "¿Todos los miembros del equipo comprenden cabalmente el trabajo o la tarea que deben realizar?", "tipo": "escala", "casilla_gris": null },
+        { "n": 6, "texto": "¿Usted y su equipo han identificado los peligros y los controles?", "tipo": "escala", "casilla_gris": null },
+        { "n": 7, "texto": "¿Todos los miembros del equipo han verificado que su EPP es adecuado para la tarea y está en buenas condiciones?", "tipo": "escala", "casilla_gris": null },
+        { "n": 8, "texto": "¿Necesita delimitar o colocar barreras en su zona de trabajo, incluso por encima y por debajo?", "tipo": "escala", "casilla_gris": null },
+        { "n": 9, "texto": "¿La ubicación ha aprobado los productos químicos que está utilizando y están disponibles las hojas de datos de seguridad de materiales (MSDS)?", "tipo": "escala", "casilla_gris": null },
+        { "n": 10, "texto": "¿Asegurará todos los objetos o herramientas sueltos que puedan caer o resbalar sobre otras personas que estén debajo?", "tipo": "escala", "casilla_gris": null },
+        { "n": 11, "texto": "¿Se han identificado todas las fuentes de energía que pueden ser peligrosas? ¿Se las aislará y bloqueará con seguridad?", "tipo": "escala", "casilla_gris": null },
+        { "n": 12, "texto": "¿Sus equipos y herramientas se inspeccionarán y etiquetarán, se considerarán aptos para el propósito y uso previsto y cumplirán los estándares de la ubicación?", "tipo": "escala", "casilla_gris": null },
+        { "n": 13, "texto": "Si hay otro grupo de trabajo en su zona, ¿identificará los controles adecuados para gestionar cualquier problema?", "tipo": "escala", "casilla_gris": null }
+      ]
+    },
+    {
+      "id": "s6",
+      "titulo": "PROCEDIMIENTO DE TRABAJO SEGURO DEL PERMISO",
+      "subtitulo": "SECCIÓN 6 (nota: si se adjunta un SWP existente, no complete la sección 6)",
+      "aplica_si": "no se adjunta un SWP existente",
+      "tabla": {
+        "columnas": [
+          "Trabajo/Actividad",
+          "Equipos/Herramientas/EPP requeridos",
+          "Formación requerida para la actividad",
+          "Funciones/responsabilidades específicas",
+          "Códigos de prácticas/legislación, Estándares/procedimientos de la ubicación aplicables al riesgo"
+        ],
+        "filas_en_papel": null
+      }
+    },
+    {
+      "id": "s7",
+      "titulo": "SECCIÓN 7: TAREA",
+      "tabla": {
+        "columnas": [
+          "ETAPAS CRÍTICAS DE LA ACTIVIDAD",
+          "PELIGROS POTENCIALES",
+          "CONTROLES",
+          "FIRMA DE LA PERSONA RESPONSABLE DE LOS CONTROLES"
+        ],
+        "filas_en_papel": null
+      },
+      "nota": "Si necesita más espacio, adjunte páginas."
+    },
+    {
+      "id": "s8",
+      "titulo": "SECCIÓN 8 ─ PLAN DE EMERGENCIA",
+      "registro": [
+        { "id": "canal_radio", "etiqueta": "Canal de radio de dos vías:", "tipo": "texto" },
+        { "id": "contactos_internos", "grupo": "CONTACTOS DE EMERGENCIA", "etiqueta": "Internos:", "tipo": "texto" },
+        { "id": "contactos_externos", "etiqueta": "Externos (complete datos de la mina):", "tipo": "texto" },
+        { "id": "escenarios", "etiqueta": "Potencial/es escenario/s de emergencia:", "tipo": "texto_largo" }
+      ],
+      "items": [
+        {
+          "n": 1,
+          "texto": "¿Es necesario desarrollar un plan de emergencia para esta tarea, como contingencia en caso de que surja un incidente? (normalmente se requiere para tareas de alto riesgo en las que el tiempo puede ser crítico)?",
+          "nota": "Marque la respuesta correcta. Si la respuesta es SÍ, complete la siguiente sección. Si se necesitan varios planes de emergencia, copie esta página y adjúntela.",
+          "tipo": "escala",
+          "escala": ["SI", "NO"],
+          "si_responde_si_exige_seccion": "s8b"
+        }
+      ],
+      "numeracion_original": false
+    },
+    {
+      "id": "s8b",
+      "titulo": "SECCIÓN 8 ─ PLAN DE EMERGENCIA (detalle)",
+      "aplica_si": "la pregunta de la sección 8 se responde SÍ",
+      "tablas": [
+        {
+          "id": "equipos",
+          "titulo": "EQUIPOS",
+          "columnas": ["EQUIPOS", null, "Proporcionar detalles del equipo preparado/disponible.", "Ubicación"],
+          "filas_fijas": ["Equipo de comunicación", "Equipo de extinción de incendios", "Equipo de primeros auxilios", "Sistema de recuperación de personas", "Otro (especificar)"],
+          "filas_en_papel": 5
+        },
+        {
+          "id": "personal",
+          "titulo": "PERSONAL DE RESPUESTA A EMERGENCIAS - competente y listo para responder y/o proveedores de servicios",
+          "columnas": ["COMPETENCIA", null, "Detallar QUIÉN es competente para intervenir"],
+          "filas_fijas": ["Primeros auxilios", "Incendios", "Rescate/recuperación", "Otro (especificar)"],
+          "filas_en_papel": 4
+        },
+        {
+          "id": "etapas",
+          "titulo": "Método de emergencia/rescate",
+          "columnas": ["Etapas del procedimiento de emergencia", "Equipos:"],
+          "filas_fijas": ["1", "2", "3", "4", "5"],
+          "filas_en_papel": 5
+        }
+      ],
+      "registro": [
+        { "id": "diagrama_rescate", "etiqueta": "Diagrama de rescate", "tipo": "dibujo" }
+      ],
+      "nota": "Este plan de respuesta a emergencias debe ser leído y comprendido por todas las personas que firmen este permiso."
+    },
+    {
+      "id": "s9",
+      "titulo": "SECCIÓN 9 ─ PERSONA INVOLUCRADA EN LA TAREA",
+      "texto": "Cada persona involucrada en la tarea debe firmar para reconocer la participación y la aceptación de las condiciones, en el marco de esta autorización de trabajo y de los permisos de trabajo adjuntos, y luego firmar la salida.",
+      "tabla": {
+        "columnas": [
+          "Persona responsable del puesto",
+          "Número de teléfono móvil",
+          "Tiempo",
+          "Fecha",
+          "Firma a la entrada",
+          "Tiempo de espera",
+          "Firma a la salida"
+        ],
+        "filas_fijas": ["Persona responsable del puesto", "Otras personas que trabajan en la tarea"],
+        "filas_en_papel": null
+      }
+    },
+    {
+      "id": "s9_cambio",
+      "titulo": "CAMBIO DE CONDICIONES:",
+      "texto": [
+        "Si hay un cambio de condiciones, esta autorización de trabajo deberá revisarse.",
+        "Observe el cambio a continuación y revise la autorización de trabajo."
+      ],
+      "registro": [
+        { "id": "cambio_de_condiciones", "etiqueta": "CAMBIO DE CONDICIONES:", "tipo": "texto_largo" }
+      ],
+      "regla": "un cambio de condiciones obliga a revisar la autorización de trabajo"
+    },
+    {
+      "id": "s9_certificacion",
+      "titulo": "CERTIFICACIÓN DEL COORDINADOR DE TAREAS",
+      "completa": "coordinador_de_tareas",
+      "texto": "He revisado el contenido de este formulario de autorización y confirmo que:",
+      "numeracion_original": false,
+      "items": [
+        { "n": 1, "texto": "He verificado la inspección previa al comienzo (cuando sea necesario) y he revisado los peligros mortales y los controles para este trabajo;", "tipo": "escala", "registro": [{ "id": "iniciales", "etiqueta": "INICIALES", "tipo": "texto" }] },
+        { "n": 2, "texto": "He proporcionado una comunicación previa al comienzo, incluida la familiarización con el área de trabajo;", "tipo": "escala", "registro": [{ "id": "iniciales", "etiqueta": "INICIALES", "tipo": "texto" }] },
+        { "n": 3, "texto": "He verificado el permiso SWP y otros permisos identificados para el trabajo propuesto; y", "tipo": "escala", "registro": [{ "id": "iniciales", "etiqueta": "INICIALES", "tipo": "texto" }] },
+        { "n": 4, "texto": "Autorizo el comienzo del trabajo propuesto.", "tipo": "escala", "registro": [{ "id": "iniciales", "etiqueta": "INICIALES", "tipo": "texto" }] }
+      ],
+      "registro": [
+        { "id": "valido_hasta", "etiqueta": "Este permiso de trabajo es válido hasta (fecha):", "tipo": "fecha" }
+      ],
+      "nota": "Nota: el permiso de trabajo no debe extenderse más allá de un máximo de siete (7) días."
+    },
+    {
+      "id": "s9_transferencia",
+      "titulo": "TRANSFERENCIA DE LA TAREA A OTRO COORDINADOR",
+      "completa": "coordinador_de_tareas_nuevo",
+      "nota": "Nota: todos los permisos abiertos deben revisarse.",
+      "numeracion_original": false,
+      "items": [
+        { "n": 1, "texto": "Conozco el estado de este trabajo (marque)", "tipo": "escala" }
+      ]
+    },
+    {
+      "id": "s10",
+      "titulo": "SECCIÓN 10 ─ INSPECCIONES DE TAREAS",
+      "texto": "He realizado las siguientes inspecciones del trabajo.",
+      "tabla": {
+        "columnas": ["Nombre", "Firma", "Comentarios", "Fecha", "Tiempo"],
+        "filas_en_papel": null
+      }
+    },
+    {
+      "id": "s11",
+      "titulo": "SECCIÓN 11 ─ CIERRE DEL TRABAJO ─ Persona responsable del puesto",
+      "completa": "persona_responsable_del_puesto",
+      "nota": "Nota: si una casilla gris está marcada, póngase en contacto con el coordinador de la tarea",
+      "regla": "si una casilla gris está marcada, contactar al coordinador de la tarea (casillas grises sin identificar)",
+      "numeracion_original": false,
+      "items": [
+        { "n": 1, "texto": "¿Todas las protecciones están bien colocadas cuando la planta está «lista para el servicio»?", "tipo": "escala", "casilla_gris": null },
+        { "n": 2, "texto": "¿Todas las personas se han retirado del trabajo, todo el personal involucrado en la tarea ha firmado su salida, y todas las herramientas, materiales y equipos se han retirado de la zona de trabajo?", "tipo": "escala", "casilla_gris": null },
+        { "n": 3, "texto": "¿Se ha completado el trabajo/la tarea?", "tipo": "escala", "casilla_gris": null },
+        { "n": 4, "texto": "¿Se han retirado los aislamientos, las barreras, las cintas de peligro y los conos y la zona de trabajo es ahora segura, O se ha colocado señalización, etiquetas «fuera de servicio» / de información en los casos en que es necesario mantener los aislamientos o las barreras?", "tipo": "escala", "casilla_gris": null },
+        { "n": 5, "texto": "¿Se ha limpiado la zona de todos los residuos/consumibles y se los ha eliminado adecuadamente?", "tipo": "escala", "casilla_gris": null },
+        { "n": 6, "texto": "¿Las tareas realizadas han creado otros peligros/riesgos?", "tipo": "escala", "casilla_gris": null },
+        { "n": 7, "texto": "¿El equipo es ahora seguro para su utilización?", "tipo": "escala", "casilla_gris": null }
+      ],
+      "registro": [
+        { "id": "nuevo_numero_autorizacion", "etiqueta": "Nuevo número de autorización de trabajo para trabajo en curso más allá de 7 días:", "tipo": "texto" },
+        { "id": "comentarios", "etiqueta": "Comentarios:", "tipo": "texto_largo" }
+      ],
+      "nota_final": "LOS FORMULARIOS CUMPLIMENTADOS DEBEN ENTREGARSE AL COORDINADOR DE TAREAS CORRESPONDIENTE PARA SU VERIFICACIÓN"
+    },
+    {
+      "id": "s12",
+      "titulo": "SECCIÓN 12 ─ FINALIZACIÓN DEL PERMISO/CANCELACIÓN POR AMBAS PARTES"
+    }
+  ],
+  "firmas": [
+    { "seccion": "s1", "rol": "persona_responsable_del_puesto", "etiqueta": "responsable del puesto/líder de equipo", "campos": ["nombre", "firma", "fecha"] },
+    { "seccion": "s2", "rol": "inspector_previo", "etiqueta": "Inspección realizada por (nombre)", "campos": ["nombre", "firma", "fecha"], "aplica_si": "inspección previa requerida" },
+    { "seccion": "s5", "rol": "persona_responsable_del_puesto", "etiqueta": "Persona responsable del puesto", "campos": ["nombre", "firma", "fecha"] },
+    { "seccion": "s7", "rol": "persona_responsable_de_los_controles", "etiqueta": "FIRMA DE LA PERSONA RESPONSABLE DE LOS CONTROLES", "campos": ["firma"], "por_fila": true },
+    { "seccion": "s9", "rol": "personas_involucradas", "etiqueta": "Persona responsable del puesto y otras personas que trabajan en la tarea", "campos": ["nombre", "numero_movil", "tiempo", "fecha", "firma_entrada", "tiempo_de_espera", "firma_salida"], "por_fila": true },
+    { "seccion": "s9_certificacion", "rol": "coordinador_de_tareas", "campos": ["nombre", "firma", "numero_movil", "fecha", "tiempo"] },
+    { "seccion": "s9_transferencia", "rol": "coordinador_de_tareas_nuevo", "campos": ["nombre", "firma", "numero_movil", "fecha", "tiempo"] },
+    { "seccion": "s10", "rol": "inspector_de_tareas", "campos": ["nombre", "firma", "comentarios", "fecha", "tiempo"], "por_fila": true },
+    { "seccion": "s12", "rol": "persona_responsable_del_puesto", "etiqueta": "Persona responsable del puesto:", "campos": ["nombre_impreso", "firma", "fecha", "hora"] },
+    { "seccion": "s12", "rol": "coordinador_de_tareas", "etiqueta": "Coordinador de tareas:", "campos": ["nombre_impreso", "firma", "fecha", "hora"] }
+  ],
+  "validez": {
+    "texto": "Este permiso de trabajo es válido hasta (fecha): ... Nota: el permiso de trabajo no debe extenderse más allá de un máximo de siete (7) días.",
+    "maximo_dias": 7,
+    "fija": "coordinador_de_tareas",
+    "mas_alla": "Nuevo número de autorización de trabajo para trabajo en curso más allá de 7 días"
+  },
+  "cierre": {
+    "resumen": "Sección 11: la persona responsable del puesto responde 7 comprobaciones de cierre (SÍ/NO/N/A; casilla gris marcada obliga a contactar al coordinador), anota un nuevo número de autorización si el trabajo sigue más allá de 7 días y comentarios, y entrega el formulario al coordinador para su verificación. Sección 12: finalización/cancelación por ambas partes, firman la persona responsable del puesto y el coordinador de tareas (nombre impreso, firma, fecha, hora). Antes, la sección 9 registra la salida de cada persona y prevé cambio de condiciones (obliga a revisar) y transferencia a otro coordinador.",
+    "secciones": ["s9_cambio", "s9_transferencia", "s11", "s12"]
+  }
+}
