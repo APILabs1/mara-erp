@@ -1,174 +1,109 @@
-# React Supabase shadcn/ui Auth Template
+# Prototipo de seguridad operativa (MARA)
 
-<div align="center">
+Prototipo navegable del flujo de una tarea crítica: análisis de riesgo, permisos de trabajo, firmas del día, ejecución y verificación con la OPT. Es para que el cliente lo use con datos de ejemplo y nos diga si el flujo es el suyo. No es el sistema definitivo.
 
-<img src=".github/assets/mark.svg" width="120" alt="React Supabase Auth logo" />
+Está publicado en https://claude.ai/artifact/MyB9eJKM93KVjqpcH5QnLS (privado: hay que compartirlo desde la página para que otros lo abran). El flujo que sigue es el de `../../03-dominio/flujo-tarea-critica.html`.
 
-**React and Supabase auth, ready to build on.**<br />
-A Vite starter with sign-in, sign-up, protected routes and a session hook already wired up, styled with shadcn/ui.
-
-[![License: MIT](https://img.shields.io/github/license/mmvergara/react-supabase-shadcn-auth-template?color=3ECF8E)](./LICENSE.MD)
-[![Stars](https://img.shields.io/github/stars/mmvergara/react-supabase-shadcn-auth-template?style=flat&color=3ECF8E)](https://github.com/mmvergara/react-supabase-shadcn-auth-template/stargazers)
-[![Last commit](https://img.shields.io/github/last-commit/mmvergara/react-supabase-shadcn-auth-template?color=3ECF8E)](https://github.com/mmvergara/react-supabase-shadcn-auth-template/commits/main)
-
-![React 19](https://img.shields.io/badge/React-19-149ECA?logo=react&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-Auth-3ECF8E?logo=supabase&logoColor=white)
-![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-new--york-000000?logo=shadcnui&logoColor=white)
-![Vite 8](https://img.shields.io/badge/Vite-8-646CFF?logo=vite&logoColor=white)
-![TypeScript 7](https://img.shields.io/badge/TypeScript-7-3178C6?logo=typescript&logoColor=white)
-![Tailwind CSS v4](https://img.shields.io/badge/Tailwind%20CSS-v4-06B6D4?logo=tailwindcss&logoColor=white)
-
-<a href="https://react-supabase-shadcn-auth-template.vercel.app/"><img src=".github/assets/preview.png" width="840" alt="React Supabase Auth: the protected page inside the sidebar layout, next to the quick start command" /></a>
-
-[Live demo](https://react-supabase-shadcn-auth-template.vercel.app/) · [Quick start](#quick-start) · [Add a protected page](#add-a-protected-page) · [How it works](#how-it-works) · [FAQ](#faq)
-
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fmmvergara%2Freact-supabase-shadcn-auth-template&env=VITE_SUPABASE_URL,VITE_SUPABASE_PUBLISHABLE_KEY&envDescription=Your%20Supabase%20project%20URL%20and%20publishable%20key%2C%20from%20the%20Connect%20dialog%20in%20the%20Supabase%20dashboard&envLink=https%3A%2F%2Fsupabase.com%2Fdocs%2Fguides%2Fapi%2Fapi-keys&project-name=react-supabase-auth&repository-name=react-supabase-auth)
-
-</div>
-
-> [!NOTE]
-> `main` is trimmed down to the template itself. The landing page and SEO files live on the [`site`](https://github.com/mmvergara/react-supabase-shadcn-auth-template/tree/site) branch.
-
----
-
-## Why
-
-Every app needs sign-in, but wiring Supabase Auth into React means the same chores each time: a session context, a route guard, sign-up with email confirmation, a layout for signed-in pages. This template does that part, so you start on your app, not the login screen.
-
-<!-- Demo video: drag the .mp4 into GitHub's editor here. -->
-
-## Features
-
-- **Protected routes**: nest a route under `AuthProtectedRoute` and signed-out visitors never see it.
-- **Session everywhere**: `useSession()` returns the Supabase session in any component, kept in sync with `onAuthStateChange`.
-- **Email sign-in and sign-up**: register with email confirmation, sign in and sign out, using the Supabase publishable key.
-- **shadcn/ui app shell**: a collapsible sidebar layout with a user menu, built only from the components it uses.
-- **Light and dark mode**: follows the system theme, with a toggle on every page.
-- **Tested**: Vitest and Testing Library cover the session, the route guard and the auth page, with Supabase mocked.
-
-## Screenshots
-
-<table>
-  <tr>
-    <td align="center" width="50%">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset=".github/assets/screenshots/auth-dark.webp" />
-        <img src=".github/assets/screenshots/auth-light.webp" alt="The sign-in page with Login and Register tabs, email and password fields" />
-      </picture>
-      <br /><b>Sign in and sign up</b>
-    </td>
-    <td align="center" width="50%">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset=".github/assets/screenshots/protected-dark.webp" />
-        <img src=".github/assets/screenshots/protected-light.webp" alt="The protected page inside the sidebar layout, showing the signed-in user's email, ID and last sign-in time" />
-      </picture>
-      <br /><b>A protected page with the session</b>
-    </td>
-  </tr>
-</table>
-
-## Quick start
-
-Copy the template without git history or a fork, or click **[Use this template](https://github.com/mmvergara/react-supabase-shadcn-auth-template/generate)** on GitHub:
+## Cómo levantarlo
 
 ```bash
-npx degit mmvergara/react-supabase-shadcn-auth-template my-app
-cd my-app && npm install
+npm install
 ```
 
-Requires Node.js 26 (see `.nvmrc`).
-
-1. Create `.env.local` from `.env.example`. Get both values from your project's **Connect** dialog or **Project Settings > API Keys** in the Supabase dashboard. Use the publishable key (`sb_publishable_...`), not the legacy `anon` key.
-
-   ```bash
-   VITE_SUPABASE_URL=
-   VITE_SUPABASE_PUBLISHABLE_KEY=
-   ```
-
-2. In **Authentication > URL Configuration**, set the Site URL to `http://localhost:5173` and add `http://localhost:5173/protected` (plus your production URL) to the Redirect URLs, so email confirmation links work.
-3. Run `npm run dev` and open http://localhost:5173.
-
-To deploy, use the **Deploy with Vercel** button above, or import the repo into any static host. `vercel.json` already sends every route to the app.
-
-## Add a protected page
-
-1. Create the page, for example `src/pages/SettingsPage.tsx`.
-2. Add it as a child of `AuthProtectedRoute` in `src/router/index.tsx`:
-
-   ```tsx
-   {
-     path: "/settings",
-     lazy: async () => ({
-       Component: (await import("../pages/SettingsPage.tsx")).default,
-     }),
-   },
-   ```
-
-3. List it in `navItems` in `src/components/layout/app-sidebar.tsx` if it belongs in the sidebar.
-
-Read the session anywhere with `const { session } = useSession();`.
-
-## How it works
-
-```mermaid
-flowchart LR
-  A[Supabase Auth] -- onAuthStateChange --> B[SessionProvider]
-  B -- useSession --> C[Pages and components]
-  B --> D{AuthProtectedRoute}
-  D -- signed in --> E[Protected pages]
-  D -- signed out --> F[404 page]
+```bash
+npm run dev
 ```
 
-| File | What it does |
-| --- | --- |
-| `src/context/SessionContext.tsx` | `SessionProvider` listens to Supabase and shares the session; `useSession()` reads it |
-| `src/router/AuthProtectedRoute.tsx` | Renders child routes for signed-in users, inside the sidebar layout |
-| `src/router/index.tsx` | All routes. Pages load on first visit |
-| `src/Providers.tsx` | Theme, session and toast providers. Add your own here |
-| `src/pages/AuthPage.tsx` | Sign-in and sign-up forms |
-| `src/components/layout/` | The sidebar and user menu |
+Se abre en http://localhost:5173. No hace falta `.env`: sin variables de Supabase arranca en modo demostración y se entra eligiendo una persona de ejemplo.
 
-Only the shadcn/ui components the app uses are included. Add more with `npx shadcn@latest add <component>`.
+Otros comandos:
 
-## Scripts
+| Comando | Qué hace |
+|---|---|
+| `npm test` | Tests de las reglas (Vitest) |
+| `npm run lint` | oxlint |
+| `npm run build` | Build de producción en `dist/` |
+| `npm run preview` | Sirve el build en http://localhost:4173 |
 
-| Command | What it does |
-| --- | --- |
-| `npm run dev` | Start the dev server |
-| `npm run build` | Typecheck and build to `dist/` |
-| `npm test` | Run the tests |
-| `npm run lint` | Lint with oxlint |
+El template pide Node 26 (`.nvmrc`); el prototipo se probó con Node 22 y funciona.
 
-## Stack
+## Datos y modos
 
-React 19, React Router 8 (data mode), Vite 8, TypeScript 7, Tailwind CSS v4, shadcn/ui (new-york style on the unified `radix-ui` package), Supabase JS v2 and oxlint.
+- **Modo demostración (por defecto).** Todo se guarda en el `localStorage` del navegador de quien lo usa. No hay servidor ni base de datos, como se acordó el 1/12: durante la prueba no se guarda nada en servidores del cliente. Cada persona ve solo lo que cargó ella.
+- **Modo Supabase.** Si se completan `VITE_SUPABASE_URL` y `VITE_SUPABASE_PUBLISHABLE_KEY` en `.env.local` (ver `.env.example`), se pide login con correo y contraseña antes de elegir la persona. Los datos siguen en el navegador: Supabase solo se usa para autenticar. Dónde viven los datos se decide con sistemas (Gustavo Ramos).
 
-## FAQ
+Las personas y las tareas son inventadas (`src/datos/semilla.ts`). El botón "Reiniciar ejemplo" borra lo cargado y vuelve a ellas.
 
-**Is it free to use?**<br />
-Yes. It's MIT licensed, so you can use it for personal and commercial projects.
+## Recorrido sugerido
 
-**Which Supabase key do I need?**<br />
-Your project URL and the publishable key (`sb_publishable_...`). The legacy `anon` key isn't needed.
+1. Entrar como **Martín Sosa** (líder de la tarea) y abrir "Cambio de luminaria en la BC2".
+2. En **Permisos**, completar el PER 11. Probar un viento de 45 km/h (bloquea) y la pregunta 22 en SÍ (exige el PER 04). Firmar y enviar a revisión.
+3. Cambiar arriba a la derecha a **Laura Gómez** (coordinadora): firmar y autorizar.
+4. Responder la **lista final** con cinco SÍ.
+5. **Firmas del día**: firma cada participante con su persona y al final **Diego Herrera** (supervisor).
+6. En **Ejecución**, iniciar la tarea: los permisos pasan a activos.
+7. Como **Sofía Díaz** (mando medio), hacer la **OPT**: marcar los controles críticos, crear una observación desde uno que no cumple, asignar una acción y registrar.
+8. En **Observaciones y acciones**, ver la fila exportada con las columnas del Forms y cerrar la acción con la persona asignada.
+9. **Pasar al día siguiente** muestra que la firma del día se vuelve a pedir y que el PER 05 y el PER 12 vencen.
 
-**Do I need Next.js or a server?**<br />
-No. It's a client-side Vite app. Supabase handles auth, so it deploys to any static host.
+## Cómo está armado
 
-**Why does `/protected` show a 404 when I'm signed out?**<br />
-`AuthProtectedRoute` renders the 404 page for signed-out visitors, so protected URLs don't reveal that they exist. Swap it for a `<Navigate to="/auth" />` if you'd rather redirect.
+Parte del template [react-supabase-shadcn-auth-template](https://github.com/mmvergara/react-supabase-shadcn-auth-template) (Vite, React 19, TypeScript, Tailwind 4, shadcn/ui, React Router). La licencia del template está en `LICENSE-template.md`.
 
-## More starter templates
+```
+src/
+  dominio/
+    plantillas.ts   importa las plantillas de 03-dominio/plantillas
+    reglas.ts       matriz, reglas de los permisos, estados, validez, habilitación, exportación al Forms
+    reglas.test.ts  los mismos casos que 03-dominio/plantillas/validar.py
+    tipos.ts
+  datos/
+    semilla.ts      personas y tareas de ejemplo
+    store.tsx       estado en localStorage y reloj simulado
+  context/SessionContext.tsx   persona activa; login de Supabase opcional
+  pages/
+    TableroPage.tsx       tareas del día y pendientes de la persona activa
+    TareaPage.tsx         encabezado, pasos y matriz, permisos, lista final, firmas, ejecución, verificación
+    PermisoPage.tsx       formulario de permiso generado desde la plantilla
+    OptPage.tsx           OPT con controles críticos, observaciones y acciones
+    ObservacionesPage.tsx acciones abiertas y exportación al sistema de observaciones
+  components/mara/ui.tsx  componentes propios (escala SÍ/NO/N/A, firma, avisos)
+```
 
-- [React Supabase Auth Template](https://github.com/mmvergara/react-supabase-auth-template)
-- [Next.js MongoDB Prisma Auth Template](https://github.com/mmvergara/nextjs-mongodb-prisma-auth-template)
-- [Next.js shadcn/ui Supabase Auth Template](https://github.com/mmvergara/nextjs-shadcn-supabase-auth-starter)
-- [Next.js Discord Bot Template](https://github.com/mmvergara/nextjs-discord-bot-boilerplate)
-- [React Firebase Auth Template](https://github.com/mmvergara/react-firebase-auth-template)
-- [Golang Postgres Auth Template](https://github.com/mmvergara/golang-postgresql-auth-template)
-- [Vue Golang PostgreSQL Auth Template](https://github.com/mmvergara/vue-golang-postgresql-auth-starter-template)
-- [Vue Supabase Auth Template](https://github.com/mmvergara/vue-supabase-auth-starter-template)
-- [Remix Drizzle Auth Template](https://github.com/mmvergara/remix-drizzle-auth-template)
+**Las plantillas son la única fuente.** El prototipo importa los JSON de `03-dominio/plantillas` mediante el alias `@plantillas` y no tiene copia propia. Si se corrige una pregunta en una plantilla, el prototipo cambia sin tocar código. `PermisoPage` dibuja cualquiera de los diez permisos a partir de su JSON: secciones, preguntas, subpreguntas, tablas, firmas y reglas.
 
-## License
+**Reglas que calcula**, con los umbrales leídos de las plantillas:
+- Matriz 5×5 del AR y aviso cuando el riesgo residual queda alto.
+- PER 11: distancia de caída y viento.
+- PER 04: distancias mínimas por voltaje, incluidos los voltajes que la tabla no cubre.
+- PER 06: límites de atmósfera según el tipo de ingreso (más estricto si la tarea también tiene trabajo en caliente).
+- PER 05: la finalización se firma 2 horas después del fin de la tarea.
+- Respuestas sombreadas (PER 04): bloquean hasta que el coordinador pone sus iniciales.
+- Derivaciones entre permisos (por ejemplo, PER 11 pregunta 22 → PER 04).
+- Validez: PER 01 hasta 7 días, PER 05 12 horas, PER 12 un turno.
 
-[MIT](./LICENSE.MD) © mmvergara
+**Para publicarlo como página estática** el build usa rutas relativas (`base: "./"`) y un router con `#` en la URL, así no necesita reescrituras de servidor.
+
+## Supuestos nuestros, a confirmar con el cliente
+
+Están marcados en pantalla donde aparecen:
+
+- **Permisos sugeridos.** Salen de los peligros mortales marcados en el AR. Es nuestra lectura de los criterios de cada permiso, y el PER 01 se suma cuando hay uno de los permisos que dicen usarse con él.
+- **Quién firma cada línea.** Se deduce del nombre del rol en la plantilla (coordinador, responsable, titular, emisor, dueño del área), porque los permisos no usan los mismos nombres.
+- **Riesgo alto en el AR.** Si queda alto, la tarea no se habilita. Falta saber si el cliente quiere que bloquee o solo advierta.
+- **Duración del turno.** El PER 12 dura "el turno"; el prototipo supone 12 horas.
+- **Encabezado del AR.** Habilitaciones, PETS, EPP, líder y supervisor salen de la reunión del 1/12, no de la planilla.
+- **OPT con varias observaciones**, cada una exportada como una fila del Forms.
+
+## Qué no incluye
+
+- VTAR e interacción de seguridad: están transcriptas en `03-dominio/plantillas` pero no tienen pantalla.
+- Checklists de equipos y herramientas, inspección de área y habilitaciones con QR.
+- Adjuntos reales: de fotos y archivos se guarda solo el nombre.
+- Usuarios, permisos por rol y datos compartidos entre personas: cada navegador tiene sus propios datos.
+
+## Problemas conocidos
+
+- **El bundle principal pesa unos 560 kB.** Incluye el cliente de Supabase aunque no se use en modo demostración. Se puede cargar bajo demanda si hace falta.
+- **Las plantillas mezclan formatos.** Hay textos guardados como cadena, lista u objeto según el permiso. `aTexto` y `<Texto>` en `components/mara/ui.tsx` los muestran a todos; si se agrega una plantilla con una forma nueva, hay que revisar que se vea bien.
+- **Los permisos no se cotejaron todos contra el original impreso** (ver `03-dominio/plantillas/README.md`).
