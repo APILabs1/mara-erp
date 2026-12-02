@@ -27,6 +27,14 @@ Otros comandos:
 
 El template pide Node 26 (`.nvmrc`); el prototipo se probó con Node 22 y funciona.
 
+## Publicación en GitHub Pages
+
+El workflow `.github/workflows/pages.yml` valida las plantillas, corre los tests, arma el build y lo publica en GitHub Pages en cada push a `main` que toque el prototipo o las plantillas. También se puede correr a mano desde la pestaña Actions.
+
+- **Requisito:** activarlo una vez en el repo, en Settings → Pages → Source: GitHub Actions. En un repo privado hace falta un plan pago de GitHub.
+- **El sitio es público aunque el repo sea privado.** Incluye el texto de los formularios de MARA y Glencore que están en `03-dominio/plantillas`. Se decidió publicarlo así el 2/12; si eso cambia, hay que desactivar Pages.
+- **Dirección esperada:** https://apilabs1.github.io/mara-erp/ (la confirma GitHub en Settings → Pages).
+
 ## Datos y modos
 
 - **Modo demostración (por defecto).** Todo se guarda en el `localStorage` del navegador de quien lo usa. No hay servidor ni base de datos, como se acordó el 1/12: durante la prueba no se guarda nada en servidores del cliente. Cada persona ve solo lo que cargó ella.
