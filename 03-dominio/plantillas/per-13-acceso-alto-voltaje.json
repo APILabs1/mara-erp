@@ -1,0 +1,288 @@
+{
+  "id": "PER-13",
+  "nombre": "Permiso de acceso de alto voltaje",
+  "tipo": "permiso",
+  "ppm_asociado": "PPM 6 Seguridad eléctrica",
+  "fuente": {
+    "archivo": "PER 013 Acceso de Alto Voltaje.docx",
+    "drive": "https://drive.google.com/file/d/1pOVNc2oISOsuBlXN8CibDDnQBIiDkrV4/view",
+    "version": null,
+    "estado_documento": null,
+    "vigencia": null,
+    "revision": null
+  },
+  "transcripcion": {
+    "fecha": "2026-12-02",
+    "estado": "borrador: transcripto del texto extraido, falta cotejar contra el original impreso",
+    "notas": [
+      "El original se titula 'PER 013 - PERMISO DE ACCESO DE ALTO VOLTAJE'; en la plantilla el identificador es PER-13.",
+      "El texto extraido sale DESORDENADO (probablemente cuadros de texto y tablas fuera del flujo): la tabla 'Ubicación | Voltaje de Sistema' aparece antes del titulo, los titulos de las secciones 2, 3 y 4 aparecen despues de sus tablas, y 'Si- N/A' aparece debajo del titulo de la Seccion 5. El orden de secciones de esta plantilla es una reconstruccion por numero de seccion; hay que cotejarlo con el original.",
+      "No se pudo ubicar con certeza el campo 'Descripción de tarea' ni la frase 'Complete esta sección detallando el trabajo a realizar bajo este permiso': en el texto extraido estan junto al titulo de la Seccion 2 y en la misma tabla que las preguntas 1 a 16. Se pusieron al principio de la Seccion 2.",
+      "Tampoco es seguro a que seccion pertenece la tabla de puestas a tierra ('Indique los puntos o la ubicación donde se aplicarán los sistemas de puesta a tierra para la tarea.'): aparece despues de la pregunta 16 y antes del titulo de la Seccion 3. Se modelo como parte de la Seccion 2.",
+      "El formulario no tiene pie con version, estado, vigencia ni revision en el texto extraido: esos campos de 'fuente' quedan null.",
+      "La escala no es uniforme: la Seccion 2 dice '(Indique con una tilde los cumplimientos)', la Seccion 5 'Si- N/A' y la Seccion 6 no indica escala. Se asumio para la Seccion 6 la misma escala que la 5; hay que verificarlo. No hay opcion NO en ninguna seccion.",
+      "Errores del original copiados tal cual: pregunta 13 '¿Se conectado a tierra' (falta 'ha'); pregunta 16 'realizo el bloqueo personal correspondientes'; pregunta 2 de la Seccion 5 sin signo de pregunta; pregunta 1 de la Seccion 5 empieza en minuscula ('verificar'); declaracion de salida de la Seccion 3 con 'menciona- dos' cortado por guion; pregunta 10 'Se realizaron los bloqueos de manera correcta de acuerdo con relevamiento realizado y/ o al plano unifilar del sistema' sin signos de pregunta; preguntas 8, 9, 10 y 11 sin signo de apertura o sin signos.",
+      "La pregunta 12 no lleva punto despues del numero en el original; el resto si.",
+      "La pregunta 10 termina con 'Completar SECCION 4' en la misma celda; se copio como nota.",
+      "En la Seccion 3 la tabla de personal tiene cabecera 'Nombre | Entrada | Salida' y debajo 'Firma | Fecha | Hora' dos veces; se interpreto que Entrada y Salida tienen cada una firma, fecha y hora. La declaracion de entrada y la de salida estan sobre cada columna.",
+      "Las firmas finales dicen 'Coordinador (Ejecutor de la Tarea)' y 'Responsable de la Tarea', con 'Nombre Apellido y Firma'. Ojo: aca el coordinador es el ejecutor de la tarea, distinto del PER 011, 012 y 14 donde el coordinador de tareas es de MARA y el responsable ejecuta. No se mapeo a los roles de los otros permisos: hay que confirmarlo. Tampoco tienen fecha ni hora.",
+      "Las firmas finales aparecen despues de la Seccion 6 (finalizacion). No esta claro si son firmas de apertura del permiso, de cierre o de ambas; el formulario no tiene otra firma de autorizacion. Se modelaron como firmas de cierre/cancelacion por la nota que las sigue ('SOLO MEDIANTE LA CANCELACIÓN DE ESTE PERMISO...'); hay que confirmarlo.",
+      "El texto extraido termina con una 'O' suelta despues de la nota final. Se ignoro; puede ser un resto de una casilla o un simbolo.",
+      "Las tablas de ubicaciones, puestas a tierra, personal y bloqueos no dejan ver cuantas filas tienen en papel (el texto extraido solo trae la cabecera): filas_en_papel queda null.",
+      "El encabezado solo tiene 'Fecha:'. No hay sector, tarea ni hora."
+    ]
+  },
+  "criterio_aplicacion": {
+    "texto": "Criterio de Aplicación: Para los trabajos realizados por personas autorizadas a intervenir en sistemas/equipos expuestos a un voltaje mayor a 1000 AC y 1500DC",
+    "condiciones": [
+      "Trabajos realizados por personas autorizadas a intervenir en sistemas/equipos expuestos a un voltaje mayor a 1000 AC y 1500DC"
+    ]
+  },
+  "encabezado": [
+    { "id": "fecha", "etiqueta": "Fecha", "tipo": "fecha" }
+  ],
+  "escala": ["SI", "N/A"],
+  "secciones": [
+    {
+      "id": "s1",
+      "titulo": "SECCION 1 COMPLETAR LOS LUGARES EN LOS QUE SE ACCEDERA",
+      "texto": "Enumere brevemente en la tabla a continuación las áreas y equipos a los que se accederá bajo este permiso.",
+      "tabla": {
+        "columnas": ["Ubicación", "Voltaje de Sistema"],
+        "filas_en_papel": null
+      }
+    },
+    {
+      "id": "s2",
+      "titulo": "SECCION 2 (Indique con una tilde los cumplimientos)",
+      "texto": "Complete esta sección detallando el trabajo a realizar bajo este permiso",
+      "escala": ["CUMPLE"],
+      "nota_escala": "El original pide marcar con una tilde los cumplimientos; no hay casillas SI/NO/N/A.",
+      "registro": [
+        { "id": "descripcion_de_tarea", "etiqueta": "Descripción de tarea", "tipo": "texto_largo" }
+      ],
+      "items": [
+        {
+          "n": 1,
+          "texto": "¿Está todo el equipo disponible para el trabajo, p.ej. cinta de barrera roja y blanca, detector de voltaje sin contacto, equipos de puesta a tierra, varillas de descarga, instrumentos de prueba, estación de bloqueo, clips de tijera y candados?",
+          "tipo": "escala"
+        },
+        {
+          "n": 2,
+          "texto": "Se ha comprobado que el equipo de prueba de alto voltaje funciona correctamente y se ha inspeccionado su conformidad y se ha clasificado adecuadamente para el voltaje requerido.",
+          "tipo": "escala"
+        },
+        {
+          "n": 3,
+          "texto": "Los equipos de puesta a tierra están disponibles y han sido inspeccionados para verificar su cumplimiento.",
+          "tipo": "escala"
+        },
+        {
+          "n": 4,
+          "texto": "Indique la ubicación de los puntos vivos más cercanos:",
+          "tipo": "escala",
+          "registro": [
+            { "id": "puntos_vivos_mas_cercanos", "etiqueta": "Ubicación de los puntos vivos más cercanos", "tipo": "texto_largo" }
+          ]
+        },
+        {
+          "n": 5,
+          "texto": "Análisis y Procedimiento de Trabajo Seguro han sido completados y adjuntados.",
+          "tipo": "escala",
+          "registro": [
+            { "id": "analisis_y_pts", "etiqueta": "Análisis y Procedimiento de Trabajo Seguro", "tipo": "adjunto" }
+          ]
+        },
+        {
+          "n": 6,
+          "texto": "Cuenta con un plano unifilar de alto voltaje que indique los puntos de aislamiento designados y adjúntelo a este permiso.",
+          "tipo": "escala",
+          "registro": [
+            { "id": "plano_unifilar", "etiqueta": "Plano unifilar de alto voltaje", "tipo": "adjunto" }
+          ]
+        },
+        {
+          "n": 7,
+          "texto": "¿En caso de no contar con un plano actualizado, Se hicieron los recorridos por los puntos de bloqueo previo a la tarea para contar un diagrama de bloqueo?",
+          "tipo": "escala"
+        },
+        {
+          "n": 8,
+          "texto": "Se abrieron interruptores y seccionadores asociados en el sistema /equipo?",
+          "tipo": "escala"
+        },
+        {
+          "n": 9,
+          "texto": "Se bloquearon los seccionadores asociados al sistema/equipo?",
+          "tipo": "escala"
+        },
+        {
+          "n": 10,
+          "texto": "Se realizaron los bloqueos de manera correcta de acuerdo con relevamiento realizado y/ o al plano unifilar del sistema",
+          "nota": "Completar SECCION 4",
+          "tipo": "escala",
+          "exige_seccion": "s4"
+        },
+        {
+          "n": 11,
+          "texto": "Se ha contemplado el bloqueo de equipos/sistema de generación de emergencia y/o almacenamiento de energía (capacitores)",
+          "tipo": "escala"
+        },
+        {
+          "n": 12,
+          "texto": "¿Se ha verificado la ausencia de tensión en la línea o equipo antes de intervenir?",
+          "tipo": "escala"
+        },
+        {
+          "n": 13,
+          "texto": "¿Se conectado a tierra las redes y/o equipos antes de intervenir?",
+          "tipo": "escala"
+        },
+        {
+          "n": 14,
+          "texto": "¿Se han colocado barreras o cintas de peligro y/o cartelería indicativa en los puntos o equipos con tensión más cercanos?",
+          "tipo": "escala"
+        },
+        {
+          "n": 15,
+          "texto": "Se verificó que la llave de los Candados con tarjetas amarillas se encuentre dentro de la caja de Bloqueo",
+          "tipo": "escala"
+        },
+        {
+          "n": 16,
+          "texto": "¿Todo el personal involucrado realizo el bloqueo personal correspondientes antes de involucrarse en la tarea?",
+          "tipo": "escala"
+        }
+      ],
+      "tabla": {
+        "titulo": "Indique los puntos o la ubicación donde se aplicarán los sistemas de puesta a tierra para la tarea.",
+        "columnas": ["Ubicación", "Colocado por (Nombre)", "Retirado por (Nombre)"],
+        "filas_en_papel": null
+      }
+    },
+    {
+      "id": "s3",
+      "titulo": "SECCION 3 COMPLETAR EL LISTADO DE PERSONAL A INTERVENIR",
+      "declaracion_entrada": "Yo, el abajo firmante, reconozco haber recibido instrucciones para realizar trabajos en la red y los equipos mencionados en este permiso y estoy convencido de que no debería tener ninguna dificultad para mantenerme alejado de la red y los equipos vivos en el curso de mi trabajo.",
+      "declaracion_salida": "Yo, el abajo firmante, reconozco haber recibido instrucciones para interrumpir el trabajo en la red y los equipos menciona- dos en este permiso y de ahora en adelante consideraré que la red y el equipo están vivos.",
+      "tabla": {
+        "columnas": [
+          "Nombre",
+          "Entrada: Firma",
+          "Entrada: Fecha",
+          "Entrada: Hora",
+          "Salida: Firma",
+          "Salida: Fecha",
+          "Salida: Hora"
+        ],
+        "filas_en_papel": null
+      }
+    },
+    {
+      "id": "s4",
+      "titulo": "SECCION 4 COMPLETAR LOS PUNTOS Y/O EQUIPOS A BLOQUEAR",
+      "nota": "Nota: Antes de iniciar la actividad verificar el cumplimiento de los ítems contemplados en la SECCION 2",
+      "tabla": {
+        "columnas": ["Paso", "Equipo", "Acción", "N° Candado tarjetas Amarillas"],
+        "filas_en_papel": null
+      },
+      "registro": [
+        { "id": "total_candados_amarillos", "etiqueta": "Número total de Candados con tarjetas amarillas colocados:", "tipo": "numero" }
+      ]
+    },
+    {
+      "id": "s5",
+      "titulo": "SECCION 5 VERIFICACION PREVIA A LA FINALIZACION Y/O ENERGIZACION",
+      "momento": "cierre",
+      "escala": ["SI", "N/A"],
+      "items": [
+        {
+          "n": 1,
+          "texto": "verificar que la tarea se haya completado y que todas las cubiertas y protecciones estén nuevamente en sus respectivas posiciones.",
+          "tipo": "escala"
+        },
+        {
+          "n": 2,
+          "texto": "Se han completado todas las pruebas apropiadas y se documentaron en este permiso",
+          "tipo": "escala"
+        },
+        {
+          "n": 3,
+          "texto": "Todos los conectores de puesta a tierra relevantes están en su lugar y seguros.",
+          "tipo": "escala"
+        },
+        {
+          "n": 4,
+          "texto": "Todos los cables y/o adaptadores desconectados están tapados/aislados.",
+          "tipo": "escala"
+        },
+        {
+          "n": 5,
+          "texto": "Todas las etiquetas de identificación y letreros de advertencia se encuentran en su lugar y en condiciones",
+          "tipo": "escala"
+        },
+        {
+          "n": 6,
+          "texto": "Retirar cualquier cinta de barrera u otras barreras que se utilizaron para este permiso de acceso.",
+          "tipo": "escala"
+        },
+        {
+          "n": 7,
+          "texto": "Se ha notificado a las áreas afectadas la restauración del suministro eléctrico.",
+          "tipo": "escala"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "titulo": "SECCION 6 FINALIZACION DE TAREA",
+      "momento": "cierre",
+      "escala": ["SI", "N/A"],
+      "nota_escala": "El original no indica escala para esta seccion; se asumio la de la Seccion 5.",
+      "items": [
+        {
+          "n": 1,
+          "texto": "Se retiraron los sistemas de puesta a tierra para que se lleven a cabo las pruebas/energización del sistema/equipo",
+          "tipo": "escala"
+        },
+        {
+          "n": 2,
+          "texto": "Todo el personal firmo su salida del Permiso de Acceso de Alto Voltaje y retiró sus candados personales de la caja de Bloqueo y se han dado las instrucciones al personal para que actúe como si las instalaciones o los equipos tuvieran tensión y que no se debe intervenir sobre los mismos",
+          "tipo": "escala"
+        },
+        {
+          "n": 3,
+          "texto": "Si la planta o el equipo en cuestión no han podido volver a ponerse en servicio, he colocado un Candado/Etiqueta de Fuera de servicio en la planta o el equipo",
+          "tipo": "escala"
+        }
+      ],
+      "nota": "Nota: SOLO MEDIANTE LA CANCELACIÓN DE ESTE PERMISO ES QUE LA PLANTA O EQUIPO PODRÁ VOLVER A OPERAR."
+    }
+  ],
+  "firmas": [
+    {
+      "seccion": "s3",
+      "etiqueta": "Personal a intervenir (entrada y salida)",
+      "rol": "personal_interviniente",
+      "multiple": true,
+      "campos": ["nombre", "entrada_firma", "entrada_fecha", "entrada_hora", "salida_firma", "salida_fecha", "salida_hora"]
+    },
+    {
+      "seccion": "s6",
+      "etiqueta": "Coordinador (Ejecutor de la Tarea)",
+      "rol": "coordinador_ejecutor_de_la_tarea",
+      "campos": ["nombre_apellido_y_firma"]
+    },
+    {
+      "seccion": "s6",
+      "etiqueta": "Responsable de la Tarea",
+      "rol": "responsable_de_la_tarea",
+      "campos": ["nombre_apellido_y_firma"]
+    }
+  ],
+  "validez": null,
+  "cierre": {
+    "secciones": ["s5", "s6"],
+    "resumen": "Sección 5: 7 verificaciones previas a la finalización y/o energización (Si / N/A). Sección 6: 3 comprobaciones de finalización (retiro de puestas a tierra, salida firmada de todo el personal con retiro de candados personales, candado/etiqueta de fuera de servicio si no vuelve al servicio). Firman el coordinador (ejecutor de la tarea) y el responsable de la tarea. Solo con la cancelación del permiso la planta o equipo puede volver a operar."
+  }
+}

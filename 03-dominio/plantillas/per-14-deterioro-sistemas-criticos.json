@@ -1,0 +1,197 @@
+{
+  "id": "PER-14",
+  "nombre": "Permiso de deterioro de sistemas críticos",
+  "tipo": "permiso",
+  "ppm_asociado": null,
+  "requiere_permiso": "PER-01",
+  "fuente": {
+    "archivo": "PER 14 - Permiso de deterioro de sistemas críticos (SPA).docx",
+    "drive": "https://drive.google.com/file/d/1RuoSOIdahs3HTIa3IaM2XAxFPU9ICvdC/view",
+    "version": "1.1",
+    "estado_documento": "Approved",
+    "vigencia": null,
+    "revision": "Última revisión: 15/02/2023",
+    "id_documento": "GRP-FRM-HSEC-050-v1.1",
+    "publicado_por": "Group HSEC and Human Rights",
+    "publicado_el": "2014-02-12",
+    "ultima_revision": "2023-02-15"
+  },
+  "transcripcion": {
+    "fecha": "2026-12-02",
+    "estado": "borrador: transcripto del texto extraido, falta cotejar contra el original impreso",
+    "notas": [
+      "El pie no trae 'Vigencia' ni periodo de revision como los PER 011 y 012, sino 'Publicado el: 12/02/2014' y 'Última revisión: 15/02/2023'. vigencia queda null; las dos fechas van en fuente.publicado_el y fuente.ultima_revision.",
+      "El pie es el de una plantilla corporativa ('Publicado por: Group HSEC and Human Rights', 'ID: GRP-FRM-HSEC-050-v1.1', 'Estado: Approved', en ingles). La paginacion sale como 'Página / 2 7' en el texto extraido: ilegible. El pie dice 'ESTE DOCUMENT NO ESTÁ CONTROLADO' (falta la 'O' de DOCUMENTO).",
+      "El titulo de la Seccion 2 sale como 'SECCIÓN 2 – PARTES RELEVANTES NOTIFICADASSECTION': resto en ingles pegado al titulo. Copiado tal cual en titulo_original; el titulo de la plantilla lo omite.",
+      "El formulario dice 'ESTE PERMISO DEBE SER UTILIZADO JUNTO CON EL PER 01 - PERMISO DE AUTORIZACIÓN DE TRABAJO'. Se modelo como requiere_permiso: PER-01 a nivel del permiso (no es una derivacion por respuesta).",
+      "Validez: el formulario no indica una validez propia. La pregunta 3 pregunta si el deterioro se limitara al turno actual, pero es una pregunta del checklist, no una regla de vencimiento. permisos-de-trabajo.md pone 'Limitado al turno actual' como validez; no es lo que dice el original. Puede que la validez la fije el PER 01 (7 dias).",
+      "La nota de la Seccion 1 habla de preguntas 'marcadas en la zona sombreada' que debe resolver e inicialar el coordinador de tareas. El sombreado no sale en el texto extraido: no se sabe que casillas estan sombreadas.",
+      "La Seccion 1 tiene una columna 'INICIALES' ademas de SÍ / NO / N/A; se modelo como iniciales por item. No esta claro si las iniciales son de la persona responsable en todas las preguntas o del coordinador solo en las sombreadas.",
+      "Pregunta 4: 'JSA/SWP' son siglas en ingles (Job Safety Analysis / Safe Work Procedure) que quedaron sin traducir; copiado tal cual.",
+      "Pregunta 10: 'por ejemplo, de seguridad' copiado tal cual; la frase parece incompleta.",
+      "En el original las preguntas con pedido de dato agregan el texto en la misma celda sin separacion ('...permiso?Si la respuesta es SÍ, ¿qué sistemas?:'). Se separo la pregunta del registro; el texto de cada etiqueta es el del original.",
+      "La firma de la persona responsable del trabajo al pie de la Seccion 2 no tiene titulo propio: aparece debajo de la tabla de partes notificadas. Se modelo como la firma de apertura del permiso. No hay firma de aprobacion del coordinador de tareas en la apertura (solo iniciales en las zonas sombreadas y la firma de cancelacion).",
+      "La tabla de partes notificadas no deja ver cuantas filas tiene en papel (el texto extraido solo trae la cabecera): filas_en_papel queda null.",
+      "El encabezado no tiene fecha, sector ni tarea: solo numero de orden de trabajo/de compra y numero de autorizacion de trabajo (presumiblemente el del PER 01)."
+    ]
+  },
+  "criterio_aplicacion": {
+    "texto": "CRITERIOS DEL PERMISO",
+    "condiciones": [
+      "Los sistemas críticos son aquellos que se implementan para proteger la vida, la salud, la seguridad, la comunidad, el medioambiente y los equipos, como los sistemas de detección y extinción de incendios, los sistemas de ventilación, las alarmas críticas y las salidas de emergencia."
+    ],
+    "nota": "ESTE PERMISO DEBE SER UTILIZADO JUNTO CON EL PER 01 - PERMISO DE AUTORIZACIÓN DE TRABAJO"
+  },
+  "encabezado": [
+    { "id": "numero_orden_trabajo_compra", "etiqueta": "Número de orden de trabajo/de compra:(cuando corresponda)", "tipo": "texto", "obligatorio": false },
+    { "id": "numero_autorizacion_trabajo", "etiqueta": "Número de autorización de trabajo:", "tipo": "texto" }
+  ],
+  "escala": ["SI", "NO", "N/A"],
+  "secciones": [
+    {
+      "id": "s1",
+      "titulo": "SECCIÓN 1 ─ LISTA DE COMPROBACIÓN PREVIA AL TRABAJO (SISTEMAS CRÍTICOS DE SEGURIDAD)",
+      "completa": "persona_responsable_del_trabajo",
+      "obligatoria": "DEBE RESPONDER A TODAS LAS PREGUNTAS (marcar)",
+      "iniciales_por_item": true,
+      "items": [
+        {
+          "n": 1,
+          "texto": "¿Se identificaron, aislaron y bloquearon todos los sistemas críticos que se verán afectados por los trabajos descritos en este permiso?",
+          "tipo": "escala",
+          "registro": [
+            { "id": "sistemas_afectados", "etiqueta": "Si la respuesta es SÍ, ¿qué sistemas?:", "tipo": "texto_largo", "si_responde": "SI" }
+          ]
+        },
+        {
+          "n": 2,
+          "texto": "¿Se ha evaluado el probable resultado no deseado?",
+          "tipo": "escala",
+          "registro": [
+            { "id": "resultado_no_deseado", "etiqueta": "¿Cuál es?", "tipo": "texto_largo" }
+          ]
+        },
+        {
+          "n": 3,
+          "texto": "¿La duración del deterioro del sistema crítico se limitará al turno actual?",
+          "tipo": "escala"
+        },
+        {
+          "n": 4,
+          "texto": "¿Ha identificado a todos los empleados, equipos o ubicaciones que podrían verse afectados por el deterioro y los riesgos o las acciones correspondientes deben identificarse en el JSA/SWP?",
+          "tipo": "escala"
+        },
+        {
+          "n": 5,
+          "texto": "¿Se notificará a las partes interesadas sobre el deterioro del sistema crítico y se explicará su impacto?",
+          "nota": "Enumere las partes relevantes en la sección 2.",
+          "tipo": "escala",
+          "exige_seccion": "s2"
+        },
+        {
+          "n": 6,
+          "texto": "¿Se verán perjudicadas u obstruidas las salidas de emergencia o las señales que indican la ubicación de las salidas de emergencia en el marco de este trabajo?",
+          "tipo": "escala"
+        },
+        {
+          "n": 7,
+          "texto": "¿Se verán afectados los sistemas de comunicación en el marco de este trabajo?",
+          "tipo": "escala"
+        },
+        {
+          "n": 8,
+          "texto": "¿Existen controles para gestionar el impacto medioambiental que podría surgir de este deterioro?",
+          "tipo": "escala"
+        },
+        {
+          "n": 9,
+          "texto": "¿Existen controles para gestionar el impacto sobre la comunidad que podría surgir de este deterioro?",
+          "tipo": "escala"
+        },
+        {
+          "n": 10,
+          "texto": "¿Se realizaron todas las notificaciones externas relevantes, por ejemplo, de seguridad?",
+          "tipo": "escala"
+        },
+        {
+          "n": 11,
+          "texto": "¿Se incluyó una notificación en el sistema para informar al personal que llega sobre el deterioro del sistema crítico?",
+          "tipo": "escala"
+        },
+        {
+          "n": 12,
+          "texto": "¿Los demás trabajos programados pueden llevarse a cabo de forma segura con los trabajos descritos en este permiso?",
+          "tipo": "escala"
+        },
+        {
+          "n": 13,
+          "texto": "¿Existen sistemas de seguridad secundarios para controlar el resultado no deseado (por ejemplo, uso de extintores de incendios cuando los frentes de incendio están aislados)?",
+          "tipo": "escala",
+          "registro": [
+            { "id": "sistema_seguridad_secundario", "etiqueta": "Sistema de seguridad secundario que se utilizará:", "tipo": "texto_largo" }
+          ]
+        },
+        {
+          "n": 14,
+          "texto": "¿Todo el personal, equipos, etc., están preparados para responder en caso de emergencia?",
+          "tipo": "escala",
+          "registro": [
+            { "id": "detalles_respuesta_emergencia", "etiqueta": "Proporcione detalles:", "tipo": "texto_largo" }
+          ]
+        }
+      ],
+      "nota": "Nota: Todas las preguntas marcadas en la zona sombreada deben discutirse y acordarse con el coordinador de tareas antes de su aprobación. El coordinador de tareas debe resolver y firmar con sus iniciales todas las zonas sombreadas",
+      "comentarios": {
+        "etiqueta": "Comentarios",
+        "tipo": "texto_largo"
+      }
+    },
+    {
+      "id": "s2",
+      "titulo": "SECCIÓN 2 – PARTES RELEVANTES NOTIFICADAS",
+      "titulo_original": "SECCIÓN 2 – PARTES RELEVANTES NOTIFICADASSECTION",
+      "tabla": {
+        "columnas": ["Nombre de la organización", "Persona de contacto", "Fecha", "Hora", "Firma"],
+        "filas_en_papel": null
+      }
+    },
+    {
+      "id": "s3",
+      "titulo": "SECCIÓN 3 – CANCELACIÓN DEL PERMISO POR AMBAS PARTES",
+      "momento": "cierre"
+    }
+  ],
+  "firmas": [
+    {
+      "seccion": "s1",
+      "etiqueta": "Coordinador de tareas (iniciales en las zonas sombreadas)",
+      "rol": "coordinador_de_tareas",
+      "campos": ["iniciales"]
+    },
+    {
+      "seccion": "s2",
+      "etiqueta": "Persona responsable del trabajo",
+      "rol": "persona_responsable_del_trabajo",
+      "campos": ["nombre_impreso", "firma", "fecha", "hora"]
+    },
+    {
+      "seccion": "s3",
+      "etiqueta": "Persona responsable del trabajo",
+      "rol": "persona_responsable_del_trabajo",
+      "momento": "cierre",
+      "campos": ["nombre_impreso", "firma", "fecha", "hora"]
+    },
+    {
+      "seccion": "s3",
+      "etiqueta": "Coordinador de tareas",
+      "rol": "coordinador_de_tareas",
+      "momento": "cierre",
+      "campos": ["nombre_impreso", "firma", "fecha", "hora"]
+    }
+  ],
+  "validez": null,
+  "cierre": {
+    "seccion": "s3",
+    "resumen": "Cancelación del permiso por ambas partes: firman la persona responsable del trabajo y el coordinador de tareas, con nombre impreso, firma, fecha y hora. No hay comprobaciones de cierre."
+  }
+}
