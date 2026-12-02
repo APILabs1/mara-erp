@@ -33,7 +33,7 @@ El template pide Node 26 (`.nvmrc`); el prototipo se probó con Node 22 y funcio
 
 - **Alta, una sola vez:** en Netlify, Add new site → Import an existing project → GitHub → `APILabs1/mara-erp`. La configuración se toma del archivo, no hay que completar nada. Para leer un repo privado, Netlify pide autorizar su app de GitHub en la organización.
 - **El sitio es público.** Incluye el texto de los formularios de MARA y Glencore que están en `03-dominio/plantillas`. Se decidió publicarlo así el 2/12. Lleva el encabezado `X-Robots-Tag: noindex` para que no aparezca en buscadores, pero cualquiera con la dirección lo puede abrir.
-- Se descartó GitHub Pages porque el plan de la organización no lo permite en repos privados.
+- El 2/12 se descartó GitHub Pages: no se activó en el repo.
 
 ## Datos y modos
 
