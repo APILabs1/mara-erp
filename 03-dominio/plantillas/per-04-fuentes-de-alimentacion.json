@@ -1,0 +1,240 @@
+{
+  "id": "PER-04",
+  "nombre": "Permiso para trabajar cerca de fuentes de alimentación",
+  "tipo": "permiso",
+  "ppm_asociado": "PPM 6 Seguridad eléctrica",
+  "fuente": {
+    "archivo": "PER 04 - Permiso para trabajar cerca de fuentes de alimentación.docx",
+    "drive": "https://drive.google.com/file/d/1G91FMBmumQTSXBHxlq02dGBcIu8zyFMf/view",
+    "version": null,
+    "estado_documento": null,
+    "vigencia": null,
+    "revision": null
+  },
+  "transcripcion": {
+    "fecha": "2026-12-02",
+    "estado": "borrador: transcripto del texto extraido, falta cotejar contra el original impreso",
+    "notas": [
+      "Se transcribio del texto extraido del docx y se cotejo contra el XML del docx (texto de cada parrafo y sombreado de las celdas) y una vista renderizada del documento.",
+      "El documento no trae pie con version, estado, vigencia ni revision (el PER 006 si lo trae). El encabezado de pagina solo dice 'TRABAJAR CERCA DE FUENTES DE ALIMENTACIÓN'. Por eso version, estado_documento, vigencia y revision quedan en null.",
+      "El formulario no tiene los campos FECHA / SECTOR / TAREA / HORA que tienen el PER 006 y el PER 011: el encabezado queda vacio y los datos del trabajo ('Trabajos a realizar', 'Duración de los trabajos' desde/hasta con hora y fecha) estan dentro de la seccion 1, donde se transcribieron.",
+      "Errores del original copiados tal cual: el titulo de la seccion 1 dice 'SECTION 1-' (en ingles) y repite 'TRABAJAR CERCA DE CONDUCTORES EN TENSIÓN EXPUESTOS' dos veces; 'que no sea el equipo publicado y diseñado para operaciones o pruebas' (probable traduccion literal de 'issued'); 'El potencial de necesidades de formación de arcos eléctricos' (redaccion confusa); en la seccion 3 dice 'Coordinador de tarea' y en la aprobacion 'COORDINADOR DE LA TAREA'.",
+      "La tabla de distancias minimas no dice la unidad del voltaje (se asume voltios) y deja huecos: no cubre menos de 1000, ni valores entre 11 000 y 22 000, ni valores entre 22000/33000/66000 que no sean esos tres. En tabla_referencia se copian los rangos tal como estan; no se completaron los huecos.",
+      "La seccion 2 marca casillas sombreadas por pregunta (fondo gris D9D9D9 en el docx). Se transcribieron en 'respuestas_sombreadas' de cada item. El sombreado no sale en el texto extraido: se leyo del XML. Conviene confirmarlo contra el impreso.",
+      "La seccion 2 tiene una columna INICIALES ademas de SÍ / NO / N/A. Segun la nota del original, la usa el coordinador de tareas para firmar con sus iniciales las zonas sombreadas.",
+      "La pregunta 2 pide registrar 'Distancia medida', 'Distancia mínima personal' y 'Distancia mínima de la máquina' sin unidad. El original no dice de donde salen las distancias minimas; puede ser la tabla de la seccion 1, pero esa tabla es para conductores expuestos, no para lineas aereas. No se encadenaron.",
+      "La lista de la seccion 1 ('marque lo que corresponda') son casillas sin numerar en dos columnas. Se transcribieron en el orden de lectura del docx (por fila: columna izquierda y luego derecha) y se indica la columna.",
+      "Validez: el formulario no tiene una regla de validez; solo 'Duración de los trabajos' con desde/hasta. Se uso eso como validez.",
+      "El firmante de la aprobacion solo tiene un casillero de firma (sin nombre, fecha ni hora). El cierre (seccion 3) si tiene nombre, firma, fecha y hora."
+    ]
+  },
+  "criterio_aplicacion": {
+    "texto": "CRITERIOS DEL PERMISO",
+    "condiciones": [
+      {
+        "texto": "Para todos los trabajos realizados por personas no autorizadas en zonas dedicadas a aparatos eléctricos, como subestaciones, patios de maniobras y salas de conmutación con conductores expuestos a voltaje, DEBE COMPLETARSE LA SECCIÓN 1.",
+        "exige_secciones": ["s1"]
+      },
+      {
+        "texto": "Para todos los trabajos que se realicen a menos de 20 metros de una línea eléctrica aérea DEBEN COMPLETARSE LAS SECCIONES 1 Y 2.",
+        "exige_secciones": ["s1", "s2"],
+        "umbral": { "distancia_a_linea_aerea_m_menor_a": 20 }
+      }
+    ],
+    "nota": "Nota: el permiso lo debe completar un/a electricista competente y autorizado/a.",
+    "completa": "electricista_competente_y_autorizado"
+  },
+  "encabezado": [],
+  "escala": ["SI", "NO", "N/A"],
+  "secciones": [
+    {
+      "id": "s1",
+      "titulo": "SECTION 1- TRABAJAR CERCA DE CONDUCTORES EN TENSIÓN EXPUESTOS TRABAJAR CERCA DE CONDUCTORES EN TENSIÓN EXPUESTOS",
+      "registro": [
+        { "id": "trabajos_a_realizar", "etiqueta": "Trabajos a realizar:", "tipo": "texto_largo" },
+        { "id": "duracion_desde_hora", "etiqueta": "Duración de los trabajos - Desde: Hora:", "tipo": "hora" },
+        { "id": "duracion_desde_fecha", "etiqueta": "Duración de los trabajos - Desde: Fecha", "tipo": "fecha" },
+        { "id": "duracion_hasta_hora", "etiqueta": "Duración de los trabajos - Hasta: Hora", "tipo": "hora" },
+        { "id": "duracion_hasta_fecha", "etiqueta": "Duración de los trabajos - Hasta: Fecha", "tipo": "fecha" },
+        { "id": "precauciones", "etiqueta": "Se tomarán las siguientes precauciones (controles):", "tipo": "texto_largo" }
+      ],
+      "lista_de_marcado": {
+        "texto": "Se consideraron los peligros asociados a lo siguiente, se tomaron las medidas adecuadas y se comunicaron claramente al grupo de trabajo (marque lo que corresponda).",
+        "tipo": "casilla",
+        "opciones": [
+          { "id": "extension_zona_segura", "etiqueta": "Extensión de la zona de trabajo segura:", "columna": 1 },
+          { "id": "equipo_conductor", "etiqueta": "Equipo conductor:", "columna": 2 },
+          { "id": "procedimiento_incendio_emergencia", "etiqueta": "Procedimiento en caso de incendio/emergencia:", "columna": 1 },
+          { "id": "voltaje_inducido", "etiqueta": "Voltaje inducido:", "columna": 2 },
+          { "id": "salida_de_emergencia", "etiqueta": "Salida de emergencia:", "columna": 1 },
+          { "id": "otra_fuente_de_energia", "etiqueta": "Otra fuente de energía:", "columna": 2 },
+          { "id": "requisitos_de_aislamiento", "etiqueta": "Requisitos de aislamiento:", "columna": 1 },
+          { "id": "distancias_minimas_comunicadas", "etiqueta": "Distancias mínimas de trabajo seguras comunicadas:", "columna": 2 },
+          { "id": "ropa_adecuada", "etiqueta": "Ropa adecuada (no sintética):", "columna": 1 },
+          { "id": "requisitos_permiso_de_acceso", "etiqueta": "Requisitos para el uso del permiso de acceso:", "columna": 2 },
+          { "id": "equipos_de_prueba", "etiqueta": "Utilización de equipos de prueba:", "columna": 1 },
+          { "id": "otros_peligros", "etiqueta": "Otros peligros relevantes (por ejemplo, clima, tráfico, etc.):", "columna": 2 }
+        ]
+      },
+      "distancias_minimas": {
+        "titulo": "Distancias mínimas para personas y máquinas",
+        "texto": "Las personas que trabajen cerca de conductores expuestos a voltaje no deben permitir que ninguna parte de su cuerpo ni ningún objeto o herramienta que la persona esté tocando (que no sea el equipo publicado y diseñado para operaciones o pruebas) se acerque a las siguientes distancias mínimas de trabajo seguras:",
+        "columnas_original": ["Voltaje del sistema", "Personas", "Máquinas"],
+        "regla": "reglas.distancia_minima_por_voltaje",
+        "tabla_referencia": [
+          { "voltaje_texto": "1000 hasta 11 000", "desde_v": 1000, "hasta_v": 11000, "personas_mm": 1200, "maquinas_mm": 3000 },
+          { "voltaje_texto": "22000, 33000 y 66000", "valores_v": [22000, 33000, 66000], "personas_mm": 1500, "maquinas_mm": 3000 },
+          { "voltaje_texto": "> 66000", "mayor_que_v": 66000, "personas_mm": 6000, "maquinas_mm": 6000 }
+        ]
+      }
+    },
+    {
+      "id": "s2",
+      "titulo": "SECCIÓN 2 – TRABAJAR CERCA DE LÍNEAS ELÉCTRICAS AÉREAS",
+      "obligatoria": "DEBE RESPONDER A TODAS LAS PREGUNTAS (marcar)",
+      "aplica_si": "trabajos que se realicen a menos de 20 metros de una línea eléctrica aérea",
+      "columnas": ["SÍ", "NO", "N/A", "INICIALES"],
+      "regla_sombreado": {
+        "texto": "Nota: Todas las preguntas marcadas en la zona sombreada deben discutirse y acordarse con el ingeniero eléctrico y el coordinador de tareas antes de su aprobación. El coordinador de tareas debe resolver y firmar con sus iniciales todas las zonas sombreadas.",
+        "regla": "reglas.zona_sombreada",
+        "consulta_con": ["ingeniero_electrico_o_delegado", "coordinador_de_tareas"],
+        "iniciales": "coordinador_de_tareas"
+      },
+      "items": [
+        {
+          "n": 1,
+          "texto": "¿Todo el personal involucrado conoce la ubicación de las líneas eléctricas aéreas?",
+          "tipo": "escala",
+          "respuestas_sombreadas": ["NO", "N/A"]
+        },
+        {
+          "n": 2,
+          "texto": "¿Existe la posibilidad de que los equipos se acerquen a menos de 20 metros de las líneas eléctricas aéreas?",
+          "nota": "Todas las distancias deben medirse utilizando la capacidad de la máquina totalmente extendida. Las distancias no se deben calcular aproximadamente.",
+          "tipo": "escala",
+          "respuestas_sombreadas": ["SI"],
+          "registro": [
+            { "id": "distancia_medida", "etiqueta": "Distancia medida:", "tipo": "numero", "unidad": null },
+            { "id": "distancia_minima_personal", "etiqueta": "Distancia mínima personal:", "tipo": "numero", "unidad": null },
+            { "id": "distancia_minima_maquina", "etiqueta": "Distancia mínima de la máquina:", "tipo": "numero", "unidad": null }
+          ],
+          "umbral": { "distancia_a_linea_aerea_m_menor_a": 20 }
+        },
+        {
+          "n": 3,
+          "texto": "¿Es necesario desenergizar las líneas eléctricas?",
+          "tipo": "escala",
+          "respuestas_sombreadas": ["SI", "NO", "N/A"]
+        },
+        {
+          "n": 4,
+          "texto": "¿Se ha desenergizado la línea eléctrica aérea?",
+          "tipo": "escala",
+          "respuestas_sombreadas": ["SI", "NO", "N/A"],
+          "registro": [
+            { "id": "detalles_desenergizacion", "etiqueta": "Si la respuesta es SÍ, registre los detalles:", "tipo": "texto_largo", "si_responde": "SI" }
+          ]
+        },
+        {
+          "n": 5,
+          "texto": "¿Se necesita una persona observadora?",
+          "tipo": "escala",
+          "respuestas_sombreadas": ["NO", "N/A"],
+          "registro": [
+            { "id": "nombre_observador", "etiqueta": "Si la respuesta es SÍ, registre el nombre:", "tipo": "texto", "si_responde": "SI" }
+          ]
+        },
+        {
+          "n": 6,
+          "texto": "¿Se ha señalizado la zona y se han colocado barreras?",
+          "tipo": "escala",
+          "respuestas_sombreadas": ["NO", "N/A"]
+        },
+        {
+          "n": 7,
+          "texto": "¿Se ha notificado a todas las partes relevantes sobre el trabajo previsto?",
+          "tipo": "escala",
+          "respuestas_sombreadas": ["NO", "N/A"]
+        },
+        {
+          "n": 8,
+          "texto": "¿Se necesitan otras precauciones?",
+          "tipo": "escala",
+          "respuestas_sombreadas": ["SI", "N/A"],
+          "registro": [
+            { "id": "detalles_precauciones", "etiqueta": "Si la respuesta es SÍ, registre los detalles de las precauciones:", "tipo": "texto_largo", "si_responde": "SI" }
+          ]
+        },
+        {
+          "n": 9,
+          "texto": "¿Se identificaron todos los peligros asociados a trabajar cerca de líneas eléctricas, se evaluó el riesgo y se implementaron medidas de control eficaces?",
+          "nota": "El potencial de necesidades de formación de arcos eléctricos debe analizarse en la evaluación de riesgos.",
+          "tipo": "escala",
+          "respuestas_sombreadas": ["NO", "N/A"]
+        }
+      ],
+      "registro": [
+        { "id": "comentarios", "etiqueta": "Comentarios:", "tipo": "texto_largo" }
+      ]
+    },
+    {
+      "id": "aprobacion",
+      "titulo": "APROBACIÓN DEL PERMISO"
+    },
+    {
+      "id": "s3",
+      "titulo": "SECCIÓN 3 – FINALIZACIÓN/CANCELACIÓN DEL PERMISO POR AMBAS PARTES",
+      "registro": [
+        { "id": "observaciones", "etiqueta": "Observaciones", "tipo": "texto_largo" }
+      ]
+    }
+  ],
+  "firmas": [
+    {
+      "seccion": "aprobacion",
+      "momento": "apertura",
+      "etiqueta": "FIRMA DEL INGENIERO ELÉCTRICO (o delegado):",
+      "rol": "ingeniero_electrico_o_delegado",
+      "campos": ["firma"]
+    },
+    {
+      "seccion": "aprobacion",
+      "momento": "apertura",
+      "etiqueta": "FIRMA DE LA PERSONA RESPONSABLE DEL TRABAJO:",
+      "rol": "persona_responsable_del_trabajo",
+      "campos": ["firma"]
+    },
+    {
+      "seccion": "aprobacion",
+      "momento": "apertura",
+      "etiqueta": "FIRMA DEL COORDINADOR DE LA TAREA:",
+      "rol": "coordinador_de_tareas",
+      "campos": ["firma"]
+    },
+    {
+      "seccion": "s3",
+      "momento": "cierre",
+      "etiqueta": "Persona responsable del trabajo",
+      "rol": "persona_responsable_del_trabajo",
+      "campos": ["nombre_impreso", "firma", "fecha", "hora"]
+    },
+    {
+      "seccion": "s3",
+      "momento": "cierre",
+      "etiqueta": "Coordinador de tarea",
+      "rol": "coordinador_de_tareas",
+      "campos": ["nombre_impreso", "firma", "fecha", "hora"]
+    }
+  ],
+  "validez": {
+    "texto": "Duración de los trabajos Desde: Hora: Fecha / Hasta: Hora Fecha",
+    "regla": "el permiso cubre el periodo entre 'Desde' y 'Hasta' que se registran en la seccion 1; el original no fija un maximo",
+    "desde": ["s1.duracion_desde_fecha", "s1.duracion_desde_hora"],
+    "hasta": ["s1.duracion_hasta_fecha", "s1.duracion_hasta_hora"],
+    "maximo_horas": null
+  },
+  "cierre": {
+    "seccion": "s3",
+    "resumen": "Finalización/cancelación del permiso por ambas partes: firman la persona responsable del trabajo y el coordinador de tarea (nombre impreso, firma, fecha y hora), con un campo de observaciones."
+  }
+}

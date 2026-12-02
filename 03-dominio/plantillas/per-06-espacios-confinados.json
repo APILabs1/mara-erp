@@ -1,0 +1,343 @@
+{
+  "id": "PER-06",
+  "nombre": "Permiso de entradas a espacios confinados",
+  "tipo": "permiso",
+  "ppm_asociado": "PPM 3 Espacios confinados",
+  "fuente": {
+    "archivo": "PER 006 Permiso de entrada en espacios confinados.docx",
+    "drive": "https://drive.google.com/file/d/1e73K5ztFzLX5Vdffb-BIciD0G46vTjiu/view",
+    "version": "1.0",
+    "estado_documento": "Aprobado",
+    "vigencia": "2024-02-12",
+    "revision": "1 año"
+  },
+  "transcripcion": {
+    "fecha": "2026-12-02",
+    "estado": "borrador: transcripto del texto extraido, falta cotejar contra el original impreso",
+    "notas": [
+      "Se transcribio del texto extraido del docx y se cotejo contra el XML del docx y una vista renderizada del documento (para la cantidad de filas de las tablas y la ubicacion de las casillas).",
+      "El titulo dice 'PER 006 ─ PERMISO DE ENTRADAS A ESPACIOS CONFINADOS' y el pie 'PER 006 ─ Permiso de entrada en espacios confinados'. Se uso el titulo como nombre.",
+      "El pie dice 'Vigencia: 12/02/24'; se interpreto como 12 de febrero de 2024 (dd/mm/aa). Con revision de 1 año, estaria vencido; puede haber una version mas nueva.",
+      "Errores del original copiados tal cual: pregunta 5 'para el espacio confinados'; pregunta 13 'humos de polvo externo' (probablemente 'humos o polvo'); seccion 4 'Sulfuro de hidrogeno' sin tilde; el encabezado de la columna de oxigeno abre un parentesis que no cierra ('Oxígeno aceptable (entre el 19,5 y el 23,5 %').",
+      "Junto a 'DEBE RESPONDER A TODAS LAS PREGUNTAS' hay un caracter de simbolo (U+F0FE, casilla tildada de Wingdings); no se copio.",
+      "Pregunta 4: el texto 'La atmósfera es segura para el ingreso bajo las siguientes condiciones:' no tiene casillas propias; cada una de las cinco condiciones (vinetas sin letra) tiene su juego SÍ/NO/N/A. Se modelo como grupo con subitems 4a a 4e; las letras son nuestras.",
+      "Pregunta 6 dice 'Se ha adquirido el equipo de comunicación adecuado'. La pregunta 16 del PER 011, con la misma estructura, dice 'Se comprará el equipo de comunicación adecuado'. Esto sugiere que en el PER 011 'comprará' es traduccion de 'procure' (adquirir) y no un error por 'comprobará', como se anoto en la plantilla del PER 011.",
+      "Seccion 3: las cinco afirmaciones del coordinador ('Certifico que:') no estan numeradas; cada una tiene casillas SÍ/NO/N/A. Se transcribieron como items con id c1 a c5 (ids nuestros) en lugar de 'n'.",
+      "Seccion 3 pide verificar 'otros permisos de trabajo requeridos, por ejemplo, trabajo en caliente (en caso necesario)'. No es una derivacion automatica: se dejo como 'relacionado_con' PER-05, no como si_responde_si_exige.",
+      "Seccion 4: la nota de estres termico es una pregunta ('Nota: ¿Existen indicios...?') sin casillas en el papel; se modelo como respuesta SI/NO con el campo de controles que pide si la respuesta es SÍ.",
+      "Seccion 4, limites: el original no dice si los bordes son inclusivos. Oxigeno 'entre el 19,5 y el 23,5 %' se cargo como inclusivo; LEL '0%' para trabajos en caliente se cargo como maximo 0 inclusivo; 'menos del 5 %', 'menos del 10 %', 'menos de 30 ppm' y 'menos de 10 ppm' se cargaron como estrictos. 'Ocupación' se interpreto como permanencia dentro del espacio.",
+      "Seccion 4, tabla de mediciones: 8 filas, la segunda columna trae los rotulos impresos 'Prueba inicial', 'Prueba de ingreso', '3.ª' a '8.ª'. Las columnas de oxigeno y LEL traen debajo del encabezado el subtitulo '% de lectura'.",
+      "Seccion 5: la tabla de entradas y salidas tiene 10 filas; debajo, 'PERSONAS DE RESERVA DESIGNADAS' tiene 2 filas con las mismas 7 columnas, sin encabezados propios. Se asumio que usan las mismas columnas.",
+      "El formulario no indica validez ni vencimiento del permiso.",
+      "El formulario no tiene secciones de cambio de condiciones, extension ni transferencia."
+    ]
+  },
+  "criterio_aplicacion": {
+    "texto": "Criterios de los permisos",
+    "condiciones": [
+      "Este permiso debe ser completado para todos los trabajos en las áreas designadas como ESPACIOS CONFINADOS según lo enumerado en el REGISTRO DE ESPACIOS CONFINADOS Y EN OTRAS ZONAS QUE SE CONSIDEREN un espacio cerrado."
+    ],
+    "requisitos": [
+      "ESTE PERMISO DEBE UTILIZARSE JUNTO CON EL PER 001 ─ PERMISO DE AUTORIZACIÓN DE TRABAJO"
+    ],
+    "exige_permiso": "PER-01"
+  },
+  "encabezado": [
+    { "id": "identificacion_espacio_confinado", "etiqueta": "IDENTIFICACIÓN DE ESPACIO CONFINADO:", "tipo": "texto" },
+    { "id": "n_registro_espacio_confinado", "etiqueta": "N° (vea registro de espacios confinados):", "tipo": "texto" },
+    { "id": "fecha", "etiqueta": "FECHA:", "tipo": "fecha" },
+    { "id": "sector", "etiqueta": "SECTOR:", "tipo": "texto" },
+    { "id": "tarea", "etiqueta": "TAREA:", "tipo": "texto" },
+    { "id": "hora", "etiqueta": "HORA:", "tipo": "hora" }
+  ],
+  "escala": ["SI", "NO", "N/A"],
+  "secciones": [
+    {
+      "id": "s1",
+      "titulo": "SECCIÓN 1 ─ LISTA DE COMPROBACIÓN DEL TRABAJO",
+      "subtitulo": "(para ser completado por la persona responsable del trabajo)",
+      "completa": "persona_responsable_del_trabajo",
+      "obligatoria": "DEBE RESPONDER A TODAS LAS PREGUNTAS",
+      "items": [
+        {
+          "n": 1,
+          "texto": "¿Las personas que realizan el control de gases están formadas y son competentes en el uso del analizador de gases que se va a utilizar para este trabajo?",
+          "tipo": "escala",
+          "habilitacion_requerida": true
+        },
+        {
+          "n": 2,
+          "texto": "¿El personal que ingresa en el espacio confinado o que actúa como personal supervisor es competente y está designado para trabajar en espacios confinados?",
+          "tipo": "escala",
+          "habilitacion_requerida": true
+        },
+        {
+          "n": 3,
+          "texto": "¿Se utilizará iluminación adecuada (de muy baja tensión) en el espacio confinado?",
+          "tipo": "escala"
+        },
+        {
+          "n": 4,
+          "texto": "La atmósfera es segura para el ingreso bajo las siguientes condiciones:",
+          "tipo": "grupo",
+          "subitems": [
+            { "id": "4a", "texto": "Sin dispositivo de protección respiratoria;", "tipo": "escala" },
+            { "id": "4b", "texto": "Con un purificador de aire (sin suministro de aire);", "tipo": "escala" },
+            { "id": "4c", "texto": "Con ventilación forzada;", "tipo": "escala" },
+            { "id": "4d", "texto": "Con un dispositivo de protección respiratoria con suministro de aire (aparato de respiración de aire comprimido ─ CABA);", "tipo": "escala" },
+            { "id": "4e", "texto": "Con una vigilancia continua de la atmósfera.", "tipo": "escala" }
+          ]
+        },
+        {
+          "n": 5,
+          "texto": "¿El plan de emergencia incluye un plan de rescate para el espacio confinados, por ejemplo, arnés/trípode de rescate, línea de vida?",
+          "tipo": "escala"
+        },
+        {
+          "n": 6,
+          "texto": "¿Se ha adquirido el equipo de comunicación adecuado, se ha probado y se ha demostrado que es apto para el servicio, y los operadores de este equipo han recibido formación sobre su uso?",
+          "tipo": "escala",
+          "registro": [
+            { "id": "tipo_equipo_comunicacion", "etiqueta": "Tipo de equipo de comunicación:", "tipo": "texto" }
+          ]
+        },
+        {
+          "n": 7,
+          "texto": "¿Se ha realizado una evaluación de productos químicos peligrosos o de mercancías peligrosas que se utilizarán en el espacio confinado?",
+          "tipo": "escala"
+        },
+        {
+          "n": 8,
+          "texto": "¿Se colocarán avisos de advertencia y barreras en las posiciones relevantes para impedir el acceso no autorizado al espacio confinado?",
+          "tipo": "escala"
+        },
+        {
+          "n": 9,
+          "texto": "¿Se evaluará la idoneidad de todos los dispositivos/equipos eléctricos y/o a batería para su uso en la atmósfera del espacio confinado y en sus alrededores, así como la capacidad de permitir un aislamiento de emergencia eficaz?",
+          "tipo": "escala"
+        },
+        {
+          "n": 10,
+          "texto": "¿Se evaluará la idoneidad de todos los gases comprimidos para su uso en la atmósfera del espacio confinado y sus alrededores, así como los contenedores que se ubicarán fuera del espacio confinado?",
+          "tipo": "escala"
+        },
+        {
+          "n": 11,
+          "texto": "¿Se exhibirá el permiso lo más cerca posible del trabajo en el punto de entrada del espacio confinado?",
+          "tipo": "escala"
+        },
+        {
+          "n": 12,
+          "texto": "¿Ha considerado e identificado algún EPP adicional para el trabajo en espacios confinados?",
+          "tipo": "escala",
+          "registro": [
+            { "id": "epp_adicionales", "etiqueta": "EPP adicionales:", "tipo": "texto" }
+          ]
+        },
+        {
+          "n": 13,
+          "texto": "¿Existe la posibilidad de que ingresen humos de polvo externo en el espacio confinado (por ejemplo, de un motor a diésel o gasolina)?",
+          "tipo": "escala"
+        },
+        {
+          "n": 14,
+          "texto": "¿Se han identificado y aislado todas las fuentes de energía relevantes y se ha verificado la eficacia del aislamiento?",
+          "tipo": "escala"
+        },
+        {
+          "n": 15,
+          "texto": "¿Existen controles para minimizar el impacto del estrés térmico causado por el calor o la humedad?",
+          "tipo": "escala"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "titulo": "SECCIÓN 2 ─ PRODUCTOS QUÍMICOS PELIGROSOS/MERCANCÍAS/EQUIPOS PELIGROSOS QUE SE UTILIZARÁN EN EL ESPACIO CONFINADO (no se utilizarán productos químicos no aprobados)",
+      "texto_tabla": "ENUMERE LOS PRODUCTOS QUÍMICOS PELIGROSOS/MERCANCÍAS PELIGROSAS QUE ESTÁN APROBADOS PARA SU USO EN LA UBICACIÓN",
+      "tabla": {
+        "columnas": [
+          { "id": "producto", "etiqueta": "PRODUCTOS QUÍMICOS PELIGROSOS/MERCANCÍAS PELIGROSAS", "tipo": "texto" },
+          { "id": "msds_adjunta", "etiqueta": "¿SE ADJUNTAN MSDS?", "tipo": "si_no" }
+        ],
+        "filas_en_papel": 5
+      },
+      "registro": [
+        { "id": "equipos", "etiqueta": "ENUMERE LOS EQUIPOS QUE SE UTILIZARÁN EN EL ESPACIO CONFINADO", "tipo": "texto_largo" }
+      ],
+      "nota": "Nota: No se debe realizar ningún trabajo en caliente en presencia de materiales combustibles."
+    },
+    {
+      "id": "s3a",
+      "titulo": "SECCIÓN 3 ─ INICIACIÓN DEL PERMISO (ambas partes)",
+      "subtitulo": "INICIACIÓN DEL PERMISO PARA ESPACIOS CONFINADOS POR PARTE DEL COORDINADOR DE TAREAS",
+      "completa": "coordinador_de_tareas",
+      "texto": "Certifico que:",
+      "items": [
+        { "id": "c1", "texto": "He verificado el contenido de las secciones anteriores de este permiso de trabajo;", "tipo": "escala" },
+        { "id": "c2", "texto": "He verificado el análisis de riesgos/ procedimiento escrito de trabajo seguro, obligatorio para el trabajo propuesto;", "tipo": "escala" },
+        { "id": "c3", "texto": "He verificado otros permisos de trabajo requeridos, por ejemplo, trabajo en caliente (en caso necesario);", "tipo": "escala", "relacionado_con": "PER-05" },
+        { "id": "c4", "texto": "He verificado el plan de respuesta a emergencias;", "tipo": "escala" },
+        { "id": "c5", "texto": "He verificado la/s tarea/s a realizar con respecto al deterioro crítico de equipos o sistemas y cualquier requisito se ha comunicado a la persona responsable del trabajo, para su inclusión en el mismo y para ser comunicado al grupo de trabajo.", "tipo": "escala" }
+      ]
+    },
+    {
+      "id": "s3b",
+      "titulo": "SECCIÓN 3 ─ INICIACIÓN DEL PERMISO (ambas partes)",
+      "subtitulo": "INICIACIÓN DEL PERMISO PARA ESPACIOS CONFINADOS POR PARTE DE LA PERSONA RESPONSABLE DEL TRABAJO",
+      "completa": "persona_responsable_del_trabajo",
+      "declaracion": [
+        "Acuso recibo de este permiso y declaro que comprendo completamente mis responsabilidades en relación con los análisis de riesgos y los procedimientos escritos de trabajo seguro asociados.",
+        "Reconozco que es mi responsabilidad comunicar al grupo de trabajo los procedimientos aplicables y asegurarme de que todos los integrantes los entiendan correctamente.",
+        "Confirmo que el trabajo puede comenzar conforme a lo establecido en este permiso."
+      ]
+    },
+    {
+      "id": "s4",
+      "titulo": "SECCIÓN 4 ─ REGISTRO Y AUTORIZACIÓN DE PRUEBAS ATMOSFÉRICAS DEL ESPACIO CONFINADO",
+      "subtitulo": "PRUEBAS ATMOSFÉRICAS",
+      "registro": [
+        { "id": "monitor_ajustado", "etiqueta": "¿Se ajustó el monitor de detección de gases para espacios confinados? (SÍ/NO):", "tipo": "si_no" },
+        { "id": "probador_nombre", "etiqueta": "Probador atmosférico/de reserva - Nombre (impreso):", "tipo": "texto" },
+        { "id": "muestreo_continuo", "etiqueta": "Se requiere muestreo continuo (Sí/No):", "tipo": "si_no" },
+        { "id": "intervalos_de_muestreo", "etiqueta": "Intervalos de muestreo:", "tipo": "texto" },
+        { "id": "analizador_tipo", "etiqueta": "ANALIZADOR DE GASES - TIPO:", "tipo": "texto" },
+        { "id": "analizador_n_serie", "etiqueta": "N° DE SERIE:", "tipo": "texto" },
+        { "id": "analizador_fecha_calibracion", "etiqueta": "FECHA DE CALIBRACIÓN:", "tipo": "fecha" }
+      ],
+      "tabla": {
+        "columnas": [
+          { "id": "fecha", "etiqueta": "Fecha", "tipo": "fecha" },
+          { "id": "secuencia", "etiqueta": "Secuencia de lectura", "tipo": "rotulo_impreso" },
+          { "id": "tiempo", "etiqueta": "Tiempo", "tipo": "hora" },
+          { "id": "oxigeno_pct", "etiqueta": "Oxígeno aceptable (entre el 19,5 y el 23,5 %", "subtitulo": "% de lectura", "tipo": "numero", "unidad": "%" },
+          { "id": "lel_pct", "etiqueta": "Contaminantes inflamables aceptables LEL (0% para trabajos en caliente, menos del 5 % para la entrada normal, menos del 10 % para ocupación)", "subtitulo": "% de lectura", "tipo": "numero", "unidad": "%" },
+          { "id": "co_ppm", "etiqueta": "Gases tóxicos aceptables (monóxido de carbono [CO] menos de 30 ppm)", "subtitulo": "Aclarar cantidades", "tipo": "numero", "unidad": "ppm" },
+          { "id": "h2s_ppm", "etiqueta": "Sulfuro de hidrogeno [H2S] (menos de 10 ppm)", "subtitulo": "Aclarar cantidades", "tipo": "numero", "unidad": "ppm" },
+          { "id": "autoriza_ingreso", "etiqueta": "Persona de reserva para autorizar el ingreso", "subtitulo": "Permiso SÍ/NO/ inicial", "tipo": "si_no_con_iniciales" }
+        ],
+        "filas_en_papel": 8,
+        "rotulos_filas": ["Prueba inicial", "Prueba de ingreso", "3.ª", "4.ª", "5.ª", "6.ª", "7.ª", "8.ª"]
+      },
+      "regla": "reglas.atmosfera",
+      "tabla_referencia": {
+        "oxigeno_pct": { "minimo": 19.5, "maximo": 23.5, "texto": "entre el 19,5 y el 23,5 %" },
+        "lel_pct": [
+          { "condicion": "trabajo_en_caliente", "maximo": 0, "texto": "0% para trabajos en caliente" },
+          { "condicion": "entrada_normal", "menor_a": 5, "texto": "menos del 5 % para la entrada normal" },
+          { "condicion": "ocupacion", "menor_a": 10, "texto": "menos del 10 % para ocupación" }
+        ],
+        "co_ppm": { "menor_a": 30, "texto": "menos de 30 ppm" },
+        "h2s_ppm": { "menor_a": 10, "texto": "menos de 10 ppm" }
+      },
+      "estres_termico": {
+        "pregunta": "Nota: ¿Existen indicios de que las temperaturas en el espacio podrían alcanzar niveles extremos y/o existe la posibilidad de que se produzca estrés térmico?",
+        "tipo": "si_no",
+        "registro": [
+          { "id": "controles_estres_termico", "etiqueta": "Si la respuesta es SÍ, indique qué controles/iniciativas de riesgo deben implementarse y mantenerse, por ejemplo, hora de inicio de las tareas, pausas de descanso e hidratación adicional, etc.", "tipo": "texto_largo", "si_responde": "SI" }
+        ]
+      }
+    },
+    {
+      "id": "s5",
+      "titulo": "SECCIÓN 5 ─ REGISTRO DE ENTRADA Y SALIDA DEL GRUPO DE TRABAJO",
+      "subtitulo": "DETALLES DE ENTRADA Y SALIDA DE ESPACIOS CONFINADOS",
+      "declaracion_entrada": "Comprendo/comprendemos el procedimiento necesario para entrar y trabajar en el espacio confinado, así como las medidas y el equipo de protección que deben utilizarse.",
+      "declaracion_salida": "Yo/nosotros hemos salido de forma segura del espacio confinado a la hora indicada a continuación.",
+      "tabla": {
+        "grupos_de_columnas": [
+          { "titulo": "Registro de entrada en espacios confinados", "columnas": ["entrada_fecha", "entrada_hora", "nombre_impreso", "entrada_firma"] },
+          { "titulo": "Registro de salida de espacios confinados", "columnas": ["salida_fecha", "salida_hora", "salida_firma"] }
+        ],
+        "columnas": [
+          { "id": "entrada_fecha", "etiqueta": "FECHA", "tipo": "fecha" },
+          { "id": "entrada_hora", "etiqueta": "HORA", "tipo": "hora" },
+          { "id": "nombre_impreso", "etiqueta": "NOMBRE IMPRESO", "tipo": "texto" },
+          { "id": "entrada_firma", "etiqueta": "FIRMA", "tipo": "firma" },
+          { "id": "salida_fecha", "etiqueta": "FECHA", "tipo": "fecha" },
+          { "id": "salida_hora", "etiqueta": "HORA", "tipo": "hora" },
+          { "id": "salida_firma", "etiqueta": "FIRMA", "tipo": "firma" }
+        ],
+        "filas_en_papel": 10
+      },
+      "personas_de_reserva": {
+        "texto": "PERSONAS DE RESERVA DESIGNADAS (deben situarse en el punto de entrada durante el transcurso del trabajo, o se aprueba un método alternativo para la ubicación)",
+        "tabla": {
+          "columnas": ["entrada_fecha", "entrada_hora", "nombre_impreso", "entrada_firma", "salida_fecha", "salida_hora", "salida_firma"],
+          "filas_en_papel": 2
+        }
+      }
+    },
+    {
+      "id": "s6",
+      "titulo": "SECCIÓN 6 ─ FINALIZACIÓN/CANCELACIÓN DEL PERMISO POR AMBAS PARTES",
+      "nota": [
+        "Nota: NO SE PERMITIRÁN MÁS TRABAJOS EN VIRTUD DE ESTE PERMISO CUANDO SE HAYA COMPLETADO LA CANCELACIÓN.",
+        "Todos los permisos cerrados deben remitirse al coordinador de tareas/supervisor para la comprobación y tramitación final.",
+        "Todos los permisos procesados deben conservarse en el archivo."
+      ]
+    }
+  ],
+  "firmas": [
+    {
+      "seccion": "s3a",
+      "momento": "apertura",
+      "rol": "coordinador_de_tareas",
+      "campos": ["nombre_y_apellido", "firma", "fecha", "hora"]
+    },
+    {
+      "seccion": "s3b",
+      "momento": "apertura",
+      "rol": "persona_responsable_del_trabajo",
+      "campos": ["nombre_impreso", "firma", "fecha", "hora"]
+    },
+    {
+      "seccion": "s4",
+      "momento": "mediciones",
+      "etiqueta": "Probador atmosférico/de reserva",
+      "rol": "probador_atmosferico",
+      "campos": ["nombre_impreso", "firma"]
+    },
+    {
+      "seccion": "s4",
+      "momento": "mediciones",
+      "etiqueta": "Persona de reserva para autorizar el ingreso (Permiso SÍ/NO/ inicial)",
+      "rol": "persona_de_reserva",
+      "por_fila": true,
+      "campos": ["si_no", "iniciales"]
+    },
+    {
+      "seccion": "s5",
+      "momento": "entrada_salida",
+      "rol": "integrante_del_grupo_de_trabajo",
+      "por_fila": true,
+      "campos": ["nombre_impreso", "firma_entrada", "firma_salida"]
+    },
+    {
+      "seccion": "s5",
+      "momento": "entrada_salida",
+      "rol": "persona_de_reserva",
+      "por_fila": true,
+      "campos": ["nombre_impreso", "firma_entrada", "firma_salida"]
+    },
+    {
+      "seccion": "s6",
+      "momento": "cierre",
+      "etiqueta": "Persona responsable del trabajo",
+      "rol": "persona_responsable_del_trabajo",
+      "campos": ["nombre_impreso", "firma", "fecha", "hora"]
+    },
+    {
+      "seccion": "s6",
+      "momento": "cierre",
+      "etiqueta": "Coordinador de tareas",
+      "rol": "coordinador_de_tareas",
+      "campos": ["nombre_impreso", "firma", "fecha", "hora"]
+    }
+  ],
+  "validez": null,
+  "cierre": {
+    "seccion": "s6",
+    "resumen": "Finalización/cancelación del permiso por ambas partes: firman la persona responsable del trabajo y el coordinador de tareas (nombre impreso, firma, fecha y hora). Completada la cancelación no se permiten más trabajos con este permiso; los permisos cerrados se remiten al coordinador de tareas/supervisor para la comprobación y tramitación final y se conservan en el archivo."
+  }
+}

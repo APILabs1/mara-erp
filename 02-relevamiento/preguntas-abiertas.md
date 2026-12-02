@@ -54,3 +54,12 @@ Para sistemas (Gustavo Ramos), además de las ocho de junio:
 24. ¿Se acepta un QR de habilitaciones que se lea sin aplicación y muestre datos públicos? ¿Qué datos pueden ser públicos?
 25. ¿Podemos leer la planificación de tareas (solo lectura)? ¿De qué sistema sale?
 26. ¿Dónde pueden vivir los datos? En la reunión del 1/12 quedó dicho que no podemos guardar nada en sus servidores durante el prototipo.
+
+Nuevas, del 2/12 (al transcribir los permisos):
+
+27. El PER 03, el PER 006 y el PER 14 dicen que se usan junto con el PER 01. ¿Entonces el PER 01 se llena siempre que hay un permiso específico? (refuerza la 15)
+28. La tabla de distancias del PER 04 no dice qué distancia aplica por debajo de 1000 V ni entre 11 y 22 kV. ¿Qué valor usan?
+29. ¿Nos pueden pasar un mapa de roles? Los permisos usan nombres distintos para lo que parece el mismo rol: coordinador de tareas, titular del permiso, emisor, dueño del área, coordinador (ejecutor de la tarea) en el PER 13.
+30. El PER 003, el 006 y el 012 figuran vencidos según su pie, y el 04, el 005 y el 013 no tienen pie. ¿Cuáles son las versiones vigentes?
+31. La finalización del trabajo en caliente se firma como mínimo 2 horas después de la tarea. ¿El permiso queda abierto mientras tanto, con el vigía de guardia?
+32. Los textos tienen restos de traducción (columnas "NON", frases en francés, "SECTION"). ¿Los corregimos en la versión digital o se copian tal cual?

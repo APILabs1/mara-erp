@@ -15,7 +15,7 @@
     "fecha": "2026-12-02",
     "estado": "borrador: transcripto del texto extraido del docx, falta cotejar contra el original impreso",
     "notas": [
-      "El texto de las preguntas se copio tal cual, incluidos los errores del original (pregunta 16: 'se comprara' por 'se comprobara'; pregunta 21: 'Work Cover (cubierta - Area de trabajo)', traduccion literal de una plantilla en ingles).",
+      "El texto de las preguntas se copio tal cual, incluidas las rarezas del original. Pregunta 16: 'se comprara' es probablemente una traduccion de 'procure' (adquirir): la misma pregunta del PER 06 dice 'se ha adquirido'. Pregunta 21: 'Work Cover (cubierta - Area de trabajo)', traduccion literal de una plantilla en ingles.",
       "El formulario no trae seccion de cierre: solo apertura (secciones 1 a 3). La nota de permisos-de-trabajo.md dice que los diez tienen firmas de cierre; para el PER 011 no es asi.",
       "El formulario no indica validez ni vencimiento."
     ]

@@ -8,6 +8,7 @@ Estado al 2/12/2026: primer corte, borrador. Cada plantilla trae en `transcripci
 |---|---|---|
 | `per-011-trabajo-en-altura.json` | PER 011 completo: 22 preguntas, cálculo de caída, tabla de viento, tres firmas | Drive, paquete del 26/11 |
 | `analisis-de-riesgo.json` | AR: encabezado, 13 peligros mortales, matriz 5×5, pasos, lista final, catálogo de permisos y registro de firmas | `ANALISIS DE RIESGO-2025.xlsx` y reunión del 1/12 |
+| `per-01-…` a `per-14-…` | Los diez permisos recibidos (01 a 06 y 11 a 14), ítem por ítem, con sus tablas (candados, mediciones, ingresos y salidas, puestas a tierra, partes notificadas), firmas, validez y cierre | Drive, paquete del 26/11 |
 | `opt.json` | OPT: encabezado, método de gestión de riesgos, 22 peligros con su equivalencia en la guía de MARA, verificación, observaciones, acciones con seguimiento y exportación a las columnas del Forms | G-S-FRM-0004 v2-2, reuniones del 29/10 y 1/12 |
 | `vtar.json` | VTAR: 18 preguntas SÍ/NO con lo que piden registrar, desvíos, y qué respuestas puede sugerir el sistema desde el AR, los permisos y la OPT | G-S-FRM-0025 v1-0 |
 | `si.json` | SI: encabezado, resumen, 9 reglas de vida, 11 causas y acciones | G-S-FRM-0003 v3-2 |
@@ -35,11 +36,28 @@ python3 -I 03-dominio/plantillas/validar.py
 
 ## Hallazgos de la transcripción
 
-1. **El PER 011 no tiene sección de cierre.** `../../02-relevamiento/permisos-de-trabajo.md` dice que los diez permisos tienen firmas de apertura y de cierre; para este no es así. Hay que revisar los otros nueve al transcribirlos.
+1. **El PER 011 no tiene sección de cierre.** Ver los hallazgos de los diez permisos más abajo.
 2. **El PER 011 no indica validez.** El permiso no vence por sí mismo; hay que preguntar qué manda.
 3. **El encabezado del AR que describió Raúl no está en la planilla.** La planilla solo trae fecha y ubicación. Habilitaciones, PETS, EPP, líder y supervisor salen de la reunión. Hay que pedir la versión que usan.
-4. **Dos errores de redacción en el original del PER 011**, copiados tal cual: la pregunta 16 dice "se comprará" por "se comprobará", y la 21 menciona "Work Cover", traducción literal de una plantilla en inglés. Hay que preguntar si corresponde corregirlos.
+4. **Dos rarezas de traducción en el PER 011**, copiadas tal cual. La pregunta 16 dice "se comprará": no es un error por "comprobará" sino una traducción de *procure* (adquirir), porque la misma pregunta del PER 06 dice "se ha adquirido". La 21 menciona "Work Cover", que viene de una plantilla en inglés. Hay que preguntar si corresponde corregirlas.
 5. **Los permisos se citan con códigos distintos según el documento.** El PER 011 se llama a sí mismo "PER 011" y llama "PER 004" al de fuentes de alimentación, pero el listado del cliente lo nombra PER 04. En las plantillas el identificador es `PER-04`.
+
+## Hallazgos de los diez permisos
+
+Los nueve permisos que faltaban se transcribieron el 2/12. El PER 04 y el PER 06 se cotejaron contra el XML del docx y una vista renderizada, y el PER 05 contra las páginas del PDF. Los demás salen del texto extraído y falta cotejarlos.
+
+1. **El PER 01 sí se usa como paraguas, según los propios formularios.** El PER 03, el PER 06 y el PER 14 dicen que se usan junto con el PER 01, y el PER 02 pide su número de autorización. Contradice lo que dijo Orlando el 1/12 (que la hoja de firmas del AR casi lo reemplaza). Es la pregunta 15 de `preguntas-abiertas.md`, ahora con más peso.
+2. **No todos los permisos tienen cierre.** El PER 03 y el PER 011 no tienen sección de cierre; los otros ocho sí. Corrige `permisos-de-trabajo.md`, que decía que los diez tienen firmas de cierre.
+3. **Solo cuatro permisos tienen validez escrita:** PER 01 (hasta 7 días), PER 04 (desde/hasta, sin máximo), PER 05 (12 h o fin de la jornada) y PER 12 (el turno). El "limitado al turno actual" que teníamos para el PER 14 es una pregunta del checklist, no una regla de vencimiento.
+4. **Los roles no son los mismos en todos.** El PER 02 habla de titular del permiso y coordinador de tarea; el PER 13 llama coordinador al que ejecuta la tarea, al revés que los demás; el PER 05 tiene emisor, solicitante y dueño del área. Antes de modelar roles hay que pedirles un mapa.
+5. **La tabla de distancias del PER 04 deja huecos.** Cubre 1000 a 11 000 V, los valores 22, 33 y 66 kV, y más de 66 kV. No dice nada por debajo de 1000 V ni entre 11 y 22 kV. El sistema no puede inventar ese dato: hoy devuelve "sin dato" y lo tiene que definir el cliente.
+6. **Casillas sombreadas.** En el PER 04 se identificaron leyendo el XML: una respuesta sombreada obliga a consultar al ingeniero eléctrico y al coordinador, que firma con iniciales. En el PER 01, el 12 y el 14 no se ven en el texto extraído; el mismo método del XML debería resolverlas.
+7. **Varios documentos están vencidos según su pie:** PER 03 (12/12/24), PER 06 (12/02/24), PER 12 (12/02/14). El PER 04, el PER 05 y el PER 13 no tienen pie de versión.
+8. **Restos de traducción** copiados tal cual: columnas "NON", textos en francés en el PER 01, "SECTION 1" en el PER 04, títulos cortados en el PER 02. El cliente decide si se corrigen.
+
+Reglas implementadas en `validar.py`: distancia de caída y viento (PER 011), distancias mínimas por voltaje (PER 04), límites de atmósfera por tipo de ingreso (PER 06) y firma de finalización a 2 h (PER 05). La regla de casilla sombreada (PER 04) es un paso del flujo, no un cálculo.
+
+Claves que agregaron los permisos al formato: `tabla` con `columnas` y `filas_en_papel` para registros, `si_responde_no_exige` (PER 03, pregunta 5), `exige_permiso` o `requiere_permiso` para permisos que se usan junto con otro, `respuestas_sombreadas`, `umbral`, `momento` en firmas (apertura, cierre, transferencia) y `numeracion_original: false` cuando las preguntas no vienen numeradas.
 
 ## Hallazgos de la OPT
 
@@ -64,7 +82,9 @@ En `opt.json` cada campo dice de dónde sale: `formulario` (el papel), `forms_ob
 ## Qué falta
 
 - Cotejar las plantillas contra los originales impresos.
-- Los otros nueve permisos y los cuatro que no recibimos (PER 07 a 10).
+- Los cuatro permisos que no recibimos (PER 07 a 10).
+- Leer las casillas sombreadas del PER 01, 12 y 14 desde el XML.
+- Cuántas filas tienen en papel las tablas que quedaron con `filas_en_papel` en null.
 - La inspección de área, que todavía no está en el Forms.
 - Los checklists de equipos y herramientas.
 - El export real del Forms de observaciones, para cerrar el mapeo.

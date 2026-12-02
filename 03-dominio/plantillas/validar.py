@@ -239,6 +239,110 @@ chequear(
     "OPT: requiere acción y no tiene ninguna cargada queda abierta",
 )
 
+# --- Los diez permisos ---------------------------------------------------------
+
+def distancia_minima_por_voltaje(tabla, voltios):
+    """PER 04. Distancias mínimas (personas, máquinas) en mm. None si la tabla no cubre ese voltaje."""
+    for fila in tabla:
+        if "desde_v" in fila and fila["desde_v"] <= voltios <= fila["hasta_v"]:
+            return fila["personas_mm"], fila["maquinas_mm"]
+        if voltios in fila.get("valores_v", []):
+            return fila["personas_mm"], fila["maquinas_mm"]
+        if "mayor_que_v" in fila and voltios > fila["mayor_que_v"]:
+            return fila["personas_mm"], fila["maquinas_mm"]
+    return None
+
+
+def atmosfera(ref, lectura, condicion):
+    """PER 06. True si la lectura está dentro de los límites para la condición de ingreso.
+    El original no dice si los bordes son inclusivos: el oxígeno se toma inclusivo ("entre") y el resto estricto ("menos de")."""
+    o2 = ref["oxigeno_pct"]
+    if not o2["minimo"] <= lectura["oxigeno_pct"] <= o2["maximo"]:
+        return False
+    lel = next(l for l in ref["lel_pct"] if l["condicion"] == condicion)
+    if "maximo" in lel and lectura["lel_pct"] > lel["maximo"]:
+        return False
+    if "menor_a" in lel and not lectura["lel_pct"] < lel["menor_a"]:
+        return False
+    return lectura["co_ppm"] < ref["co_ppm"]["menor_a"] and lectura["h2s_ppm"] < ref["h2s_ppm"]["menor_a"]
+
+
+def finalizacion_trabajo_en_caliente(umbral, horas_desde_fin_de_tarea):
+    """PER 05. La finalización se firma como mínimo 2 horas después de terminar la tarea."""
+    return horas_desde_fin_de_tarea >= umbral["firma_de_finalizacion_minimo_horas_despues_de_la_tarea"]
+
+
+REGLAS = {"distancia_de_caida", "viento", "distancia_minima_por_voltaje", "atmosfera",
+          "finalizacion_trabajo_en_caliente", "zona_sombreada"}
+# zona_sombreada (PER 04): marcar una respuesta sombreada obliga a discutirla con el ingeniero
+# eléctrico y el coordinador, que firma con iniciales. Es un flujo, no un cálculo: se prueba en el motor.
+
+import re
+
+permisos = {}
+for archivo in sorted(CARPETA.glob("per-*.json")):
+    d = json.loads(archivo.read_text(encoding="utf-8"))
+    permisos[d["id"]] = d
+    chequear(re.fullmatch(r"PER-\d\d", d["id"]), f"{archivo.name}: id {d['id']} no sigue PER-NN")
+    num_archivo = int(re.match(r"per-0*(\d+)", archivo.name).group(1))
+    chequear(int(d["id"][4:]) == num_archivo, f"{archivo.name}: el id no coincide con el nombre del archivo")
+    texto = json.dumps(d, ensure_ascii=False)
+    for r in re.findall(r"reglas\.(\w+)", texto):
+        chequear(r in REGLAS, f"{d['id']}: la regla {r} no está implementada")
+    for ref in re.findall(r'"(?:si_responde_si_exige|si_responde_no_exige|exige_permiso|requiere_permiso)": "([^"]+)"', texto):
+        chequear(ref in {p["codigo"].replace(" ", "-") for p in ar["permisos_catalogo"]}, f"{d['id']}: deriva a {ref}, que no está en el catálogo")
+    for sec in d.get("secciones", []):
+        ns = [i["n"] for i in sec.get("items", []) if isinstance(i.get("n"), int)]
+        if ns:
+            chequear(ns == list(range(ns[0], ns[0] + len(ns))), f"{d['id']} {sec['id']}: numeración con saltos {ns}")
+
+recibidos = {p["codigo"].replace(" ", "-") for p in ar["permisos_catalogo"] if p["recibido"]}
+chequear(set(permisos) == recibidos, f"permisos: hay plantilla para {sorted(permisos)}, se recibieron {sorted(recibidos)}")
+
+
+def preguntas(pid, *secciones):
+    if pid not in permisos:
+        return None
+    return sum(len(sec.get("items", [])) for sec in permisos[pid]["secciones"] if sec["id"] in secciones)
+
+
+# cantidades contadas en los originales
+for pid, secs, esperado in [
+    ("PER-01", ("s5",), 13), ("PER-01", ("s11",), 7),
+    ("PER-03", ("s1", "s1b"), 20),
+    ("PER-04", ("s2",), 9),
+    ("PER-05", ("s1",), 10), ("PER-05", ("s2",), 7),
+    ("PER-06", ("s1",), 15),
+    ("PER-11", ("s1", "s1b"), 22),
+    ("PER-12", ("s1",), 10),
+    ("PER-13", ("s2",), 16), ("PER-13", ("s5",), 7), ("PER-13", ("s6",), 3),
+    ("PER-14", ("s1",), 14),
+]:
+    chequear(preguntas(pid, *secs) == esperado, f"{pid} {secs}: {preguntas(pid, *secs)} preguntas, se esperaban {esperado}")
+
+# PER 04: distancias mínimas, con los huecos que deja el original
+tabla_v = permisos["PER-04"]["secciones"][0]["distancias_minimas"]["tabla_referencia"]
+for v, esperado in [(1000, (1200, 3000)), (11000, (1200, 3000)), (22000, (1500, 3000)), (66000, (1500, 3000)),
+                    (66001, (6000, 6000)), (500, None), (13200, None)]:
+    chequear(distancia_minima_por_voltaje(tabla_v, v) == esperado, f"PER 04: {v} V debería dar {esperado}")
+
+# PER 06: atmósfera
+ref_atm = permisos["PER-06"]["secciones"][4]["tabla_referencia"]
+ok = {"oxigeno_pct": 20.9, "lel_pct": 0, "co_ppm": 5, "h2s_ppm": 0}
+chequear(atmosfera(ref_atm, ok, "trabajo_en_caliente"), "PER 06: aire normal habilita trabajo en caliente")
+chequear(not atmosfera(ref_atm, {**ok, "lel_pct": 3}, "trabajo_en_caliente"), "PER 06: LEL 3 % no habilita trabajo en caliente")
+chequear(atmosfera(ref_atm, {**ok, "lel_pct": 3}, "entrada_normal"), "PER 06: LEL 3 % habilita entrada normal")
+chequear(not atmosfera(ref_atm, {**ok, "lel_pct": 5}, "entrada_normal"), "PER 06: LEL 5 % no habilita entrada normal")
+chequear(atmosfera(ref_atm, {**ok, "lel_pct": 9}, "ocupacion"), "PER 06: LEL 9 % habilita ocupación")
+chequear(not atmosfera(ref_atm, {**ok, "oxigeno_pct": 19.4}, "entrada_normal"), "PER 06: oxígeno 19,4 % no habilita")
+chequear(not atmosfera(ref_atm, {**ok, "co_ppm": 30}, "entrada_normal"), "PER 06: CO 30 ppm no habilita")
+chequear(not atmosfera(ref_atm, {**ok, "h2s_ppm": 10}, "entrada_normal"), "PER 06: H2S 10 ppm no habilita")
+
+# PER 05: firma de finalización
+umbral_05 = next(s for s in permisos["PER-05"]["secciones"] if s["id"] == "s5")["umbral"]
+chequear(not finalizacion_trabajo_en_caliente(umbral_05, 1.5), "PER 05: no se finaliza a 1,5 h")
+chequear(finalizacion_trabajo_en_caliente(umbral_05, 2), "PER 05: se finaliza a las 2 h")
+
 # --- Resultado ---------------------------------------------------------------
 
 if errores:
