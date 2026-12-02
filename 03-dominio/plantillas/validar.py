@@ -106,6 +106,91 @@ chequear(lista_final_aprueba(["SI"] * 5), "AR: cinco SI habilitan")
 chequear(not lista_final_aprueba(["SI", "SI", "NO", "SI", "SI"]), "AR: un NO bloquea")
 chequear(ar["registro_de_firmas"]["firma_supervisor"]["cantidad_en_planilla"] == 7, "AR: siete firmas de supervisor")
 
+# --- OPT ---------------------------------------------------------------------
+
+def estado_observacion(observacion, acciones):
+    """OPT (propuesta). Cerrada si se corrigió en el momento o si todas sus acciones están cerradas."""
+    if observacion.get("corregida_en_el_momento") == "Corregida en el momento":
+        return "cerrada"
+    propias = [a for a in acciones if a.get("observacion") == observacion["id"]]
+    if propias and all(a.get("estado") == "cerrada" for a in propias):
+        return "cerrada"
+    return "abierta"
+
+
+def exportar_observacion(plantilla, opt, observacion):
+    """OPT. Arma la fila del Forms de observaciones para una observación."""
+    traduccion = next(c for c in plantilla["exportacion_forms"]["campos"] if c["n"] == 7)["traduccion"]
+    enc = opt["encabezado"]
+    return {
+        "Fecha": enc["fecha"],
+        "Empresa": enc.get("empresa_contratada") or "Alumbrera",
+        "Observador (DNI o legajo)": enc["inspector"]["legajo"],
+        "Espontánea o de liderazgo visible": "Liderazgo visible",
+        "Tipo de liderazgo visible": "OPT",
+        "PPM del que proviene": observacion.get("peligro"),
+        "Tipo de observación": traduccion[observacion["clasificacion"]],
+        "Área y superintendencia observada": enc["area_superintendencia_observada"],
+        "Descripción de la observación": observacion["descripcion"],
+        "Factores contribuyentes": observacion.get("factores_contribuyentes"),
+        "Corregida en el momento o requiere otra acción": observacion["corregida_en_el_momento"],
+        "Área del observador y a quién reporta": f'{enc["inspector"]["area"]} / {enc["inspector"]["reporta_a"]}',
+        "Abierta o cerrada": estado_observacion(observacion, opt["acciones"]),
+    }
+
+
+opt = cargar("opt.json")
+peligros = opt["peligros"]["lista"]
+chequear([p["n"] for p in peligros] == list(range(1, 23)), "OPT: 22 peligros numerados sin saltos")
+chequear(sum(p["clase"] == "mortal" for p in peligros) == 13, "OPT: 13 peligros mortales")
+chequear(len(opt["metodo_gestion_riesgos"]["opciones"]) == 5, "OPT: 5 métodos de gestión de riesgos")
+clasif = next(c for c in opt["observacion"]["campos"] if c["id"] == "clasificacion")["opciones"]
+chequear(len(clasif) == 4, "OPT: 4 clasificaciones")
+chequear(
+    {c["id"] for c in opt["acciones"]["campos"] if c["origen"] == "formulario"}
+    == {"accion_requerida", "asignada_a", "vencimiento", "aprobada", "aprueba"},
+    "OPT: los 5 campos de acción del papel",
+)
+chequear([c["n"] for c in opt["exportacion_forms"]["campos"]] == list(range(1, 14)), "OPT: 13 campos del Forms")
+traduccion = next(c for c in opt["exportacion_forms"]["campos"] if c["n"] == 7)["traduccion"]
+chequear(set(traduccion) == set(clasif), "OPT: la traducción al Forms cubre las 4 clasificaciones")
+
+# las equivalencias con la guía tienen que existir en el catálogo de PPM del AR o ser estándares
+nombres_guia = {f'{p["ppm"]}' for p in ar["peligros_mortales"] if p["ppm"]}
+for p in peligros:
+    g = p["guia_mara"]
+    if g and g.startswith("PPM"):
+        chequear(g.split(" ")[0] + " " + g.split(" ")[1] in nombres_guia, f"OPT: {g} no está en el catálogo")
+
+# caso de ejemplo: una OPT con un desvío y un acierto
+ejemplo = {
+    "encabezado": {
+        "fecha": "2026-12-02",
+        "inspector": {"legajo": "12345", "area": "Mineraloducto", "reporta_a": "Superintendente"},
+        "empresa_contratada": None,
+        "area_superintendencia_observada": "Mineraloducto",
+    },
+    "observaciones": [
+        {"id": "o1", "clasificacion": "Comportamientos inseguros", "peligro": "Trabajos en altura",
+         "descripcion": "Cola de amarre retráctil; el AR indicaba fija", "corregida_en_el_momento": "Requiere otra acción"},
+        {"id": "o2", "clasificacion": "Condición segura", "descripcion": "Zona señalizada y con barreras",
+         "corregida_en_el_momento": "Corregida en el momento"},
+    ],
+    "acciones": [{"observacion": "o1", "accion_requerida": "Reponer colas de amarre fijas", "estado": "abierta"}],
+}
+fila1 = exportar_observacion(opt, ejemplo, ejemplo["observaciones"][0])
+fila2 = exportar_observacion(opt, ejemplo, ejemplo["observaciones"][1])
+chequear(len(fila1) == 13, "OPT: la fila exportada tiene 13 columnas")
+chequear(fila1["Tipo de observación"] == "Acción insegura", "OPT: comportamiento inseguro se exporta como acción insegura")
+chequear(fila1["Abierta o cerrada"] == "abierta", "OPT: con una acción abierta la observación queda abierta")
+chequear(fila2["Abierta o cerrada"] == "cerrada", "OPT: corregida en el momento queda cerrada")
+ejemplo["acciones"][0]["estado"] = "cerrada"
+chequear(estado_observacion(ejemplo["observaciones"][0], ejemplo["acciones"]) == "cerrada", "OPT: al cerrar su acción se cierra")
+chequear(
+    estado_observacion({"id": "o3", "corregida_en_el_momento": "Requiere otra acción"}, []) == "abierta",
+    "OPT: requiere acción y no tiene ninguna cargada queda abierta",
+)
+
 # --- Resultado ---------------------------------------------------------------
 
 if errores:

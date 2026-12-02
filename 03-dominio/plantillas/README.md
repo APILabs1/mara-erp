@@ -8,6 +8,7 @@ Estado al 2/12/2026: primer corte, borrador. Cada plantilla trae en `transcripci
 |---|---|---|
 | `per-011-trabajo-en-altura.json` | PER 011 completo: 22 preguntas, cálculo de caída, tabla de viento, tres firmas | Drive, paquete del 26/11 |
 | `analisis-de-riesgo.json` | AR: encabezado, 13 peligros mortales, matriz 5×5, pasos, lista final, catálogo de permisos y registro de firmas | `ANALISIS DE RIESGO-2025.xlsx` y reunión del 1/12 |
+| `opt.json` | OPT: encabezado, método de gestión de riesgos, 22 peligros con su equivalencia en la guía de MARA, verificación, observaciones, acciones con seguimiento y exportación a las columnas del Forms | G-S-FRM-0004 v2-2, reuniones del 29/10 y 1/12 |
 | `validar.py` | Chequea completitud y prueba las reglas calculadas | |
 
 Para correrlo:
@@ -37,9 +38,22 @@ python3 -I 03-dominio/plantillas/validar.py
 4. **Dos errores de redacción en el original del PER 011**, copiados tal cual: la pregunta 16 dice "se comprará" por "se comprobará", y la 21 menciona "Work Cover", traducción literal de una plantilla en inglés. Hay que preguntar si corresponde corregirlos.
 5. **Los permisos se citan con códigos distintos según el documento.** El PER 011 se llama a sí mismo "PER 011" y llama "PER 004" al de fuentes de alimentación, pero el listado del cliente lo nombra PER 04. En las plantillas el identificador es `PER-04`.
 
+## Hallazgos de la OPT
+
+En `opt.json` cada campo dice de dónde sale: `formulario` (el papel), `forms_observaciones` (el Forms que mostró Raúl el 1/12) o `propuesta` (nuestro, sin validar).
+
+1. **El papel tiene una sola observación por OPT, pero en la práctica son varias.** El 29/10 contaron que cada desvío o acierto se carga por separado en el Forms. La plantilla modela una OPT con varias observaciones, y cada una sale como una fila del Forms. Es la decisión de fondo que hay que validar.
+2. **El Forms pide tres datos que el papel no tiene:** área y superintendencia observada, factores contribuyentes, y área del observador con a quién reporta. Hoy el supervisor los completa de memoria en la oficina. En el sistema los dos primeros se piden en campo y el tercero sale del perfil.
+3. **El papel dice "comportamientos" y el Forms dice "acción".** Asumimos que comportamiento seguro equivale a acción segura.
+4. **Hay dos listas de peligros.** La OPT usa la corporativa de 22 y la guía de MARA tiene 11 PPM y 3 estándares. Mapeamos 14 de los 22; los otros 8 no tienen controles críticos en la guía. Transporte por carreteras está en la guía y no en la lista de la OPT.
+5. **"Controles críticos comprobados" es texto libre en el papel.** En el sistema puede ser una selección de los CC de la guía para los PPM marcados, cada uno con cumple o no cumple. Eso une el AR del operador con la verificación del supervisor, que es lo que pidieron el 29/10.
+6. **La tabla de acciones no tiene estado en el papel.** Agregamos estado, evidencia de cierre y número de OT. Con eso la observación queda abierta mientras tenga acciones abiertas.
+7. **La exportación al Forms es provisoria.** Usa los 13 campos que Raúl recorrió, pero la planilla real tiene unas 17 columnas y no la vimos.
+
 ## Qué falta
 
-- Cotejar las dos plantillas contra los originales impresos.
+- Cotejar las plantillas contra los originales impresos.
 - Los otros nueve permisos y los cuatro que no recibimos (PER 07 a 10).
-- La OPT, con sus observaciones y acciones.
+- VTAR, SI e inspección de área, que comparten la estructura de observaciones y acciones de la OPT.
 - Los checklists de equipos y herramientas.
+- El export real del Forms de observaciones, para cerrar el mapeo.
