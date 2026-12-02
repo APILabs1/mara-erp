@@ -1,0 +1,19 @@
+# Publica el prototipo (04-demo/prototipo) en Netlify.
+# Netlify clona el repo entero, así que el build puede leer las plantillas de 03-dominio/plantillas.
+# El sitio es público: incluye el texto de los formularios de MARA y Glencore.
+
+[build]
+  base = "04-demo/prototipo"
+  # Netlify instala las dependencias solo (npm ci) antes de este comando.
+  command = "python3 -I ../../03-dominio/plantillas/validar.py && npm test && npm run build"
+  publish = "dist"
+
+[build.environment]
+  # El template pide Node 26 en .nvmrc; el prototipo se probó con 22.
+  NODE_VERSION = "22"
+
+# No indexar en buscadores: el sitio es público pero no hace falta que aparezca en Google.
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
