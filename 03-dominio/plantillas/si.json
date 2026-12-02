@@ -1,0 +1,88 @@
+{
+  "id": "SI",
+  "nombre": "Interacción de seguridad (SI)",
+  "tipo": "liderazgo_visible",
+  "tipo_forms": "Interacción de seguridad",
+  "fuente": {
+    "archivo": "7-Formulario de interacciones de seguridad (SI) MARA.docx",
+    "ruta_repo": "01-fuentes/cliente/2026-11-03-liderazgo-visible/7-Formulario de interacciones de seguridad (SI) MARA.docx",
+    "codigo": "G-S-FRM-0003",
+    "version": "3-2",
+    "publicado": "2021-04-01",
+    "emisor": "Departamento HSEC y de Derechos Humanos del Grupo (Glencore)",
+    "nota": "Estándar corporativo: el texto se copia tal cual."
+  },
+  "transcripcion": {
+    "fecha": "2026-12-02",
+    "estado": "borrador",
+    "notas": [
+      "Encabezado casi igual al de la OPT: dice 'Empresa Inspeccionada' y 'Equipo/sector/actividad inspeccionada', y el inspector no incluye al líder.",
+      "La etiqueta del método agrega 'Herramientas de seguridad utilizadas'.",
+      "La casilla 'el comportamiento inseguro se relaciona con' probablemente es lo que el Forms llama factores contribuyentes. Falta confirmarlo.",
+      "El peligro 5 dice 'Falla del suelo' y en la OPT 'Fallo del suelo'. Se usa la lista común."
+    ]
+  },
+  "usa_comun": ["metodo_gestion_riesgos", "peligros", "clasificacion", "observacion", "acciones", "estado_observacion", "exportacion_forms"],
+  "encabezado": [
+    { "id": "fecha", "etiqueta": "Fecha", "tipo": "fecha", "origen": "formulario" },
+    { "id": "hora", "etiqueta": "Hora", "tipo": "hora", "origen": "formulario" },
+    { "id": "tarea", "etiqueta": "Tarea o actividad", "tipo": "texto", "origen": "formulario" },
+    { "id": "ubicacion", "etiqueta": "Ubicación", "tipo": "texto", "origen": "formulario" },
+    { "id": "inspector", "etiqueta": "Gerente/Superintendente/Supervisor que inspecciona", "tipo": "persona", "origen": "formulario" },
+    { "id": "equipo_inspeccion", "etiqueta": "Miembros del equipo de inspección", "tipo": "lista_personas", "origen": "formulario" },
+    { "id": "empresa_inspeccionada", "etiqueta": "Empresa Inspeccionada", "tipo": "empresa", "origen": "formulario" },
+    { "id": "equipo_sector_actividad", "etiqueta": "Equipo/sector/actividad inspeccionada", "tipo": "texto", "origen": "formulario" },
+    { "id": "area_superintendencia_observada", "etiqueta": "Área y superintendencia observada", "tipo": "texto", "origen": "forms_observaciones" }
+  ],
+  "etiqueta_metodo": "Método de gestión de riesgos utilizado antes de iniciar esta tarea: Herramientas de seguridad utilizadas",
+  "resumen_interaccion": {
+    "etiqueta": "Interacción de seguridad (resumen de los principales asuntos tratados)",
+    "tipo": "texto_largo",
+    "origen": "formulario"
+  },
+  "comportamiento": {
+    "titulo": "Comportamiento",
+    "aplica_si": "hay al menos un comportamiento inseguro",
+    "reglas_de_vida": {
+      "etiqueta": "Detalle el/los comportamientos inseguros (I) identificados",
+      "tipo": "multiseleccion",
+      "origen": "formulario",
+      "opciones": [
+        "Venga siempre al trabajo sin haber consumido drogas ni alcohol.",
+        "Use o lleve puestos siempre los equipos de seguridad críticos.",
+        "Utilice siempre un equipo de protección contra caídas adecuado cuando trabaje en alturas superiores a dos (2) metros.",
+        "Opere solo los equipos para los que cuente con la formación y autorización correspondientes.",
+        "Aísle siempre y compruebe que las fuentes de energía no conduzcan corriente antes de trabajar en ellas.",
+        "No modifique ni desactive nunca los equipos de seguridad críticos sin contar con la autorización para hacerlo.",
+        "Solicite y obtenga siempre una autorización clara antes de entrar en zonas en las que se operan equipos móviles.",
+        "No entre nunca en zonas de peligro.",
+        "Notifique siempre las lesiones y HPRI."
+      ],
+      "opcion_otro": "Otros, descríbalos a continuación"
+    },
+    "relacionado_con": {
+      "etiqueta": "El comportamiento inseguro se relaciona con",
+      "tipo": "multiseleccion",
+      "origen": "formulario",
+      "opciones": [
+        "Competencias",
+        "Salud e higiene",
+        "Cargo de la(s) persona(s)",
+        "Valores de Glencore",
+        "Medio ambiente",
+        "Limpieza",
+        "Herramientas y equipos",
+        "Aptitud para el trabajo",
+        "Procedimiento de trabajo",
+        "Condición de trabajo"
+      ],
+      "opcion_otro": "Otro",
+      "exporta_a": "Factores contribuyentes"
+    }
+  },
+  "acciones_inmediatas": {
+    "etiqueta": "Acciones inmediatas realizadas",
+    "tipo": "texto_largo",
+    "origen": "formulario"
+  }
+}

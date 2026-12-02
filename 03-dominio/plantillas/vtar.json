@@ -1,0 +1,64 @@
+{
+  "id": "VTAR",
+  "nombre": "Verificación de trabajos de alto riesgo (VTAR)",
+  "tipo": "liderazgo_visible",
+  "tipo_forms": "Verificación de trabajo de alto riesgo",
+  "fuente": {
+    "archivo": "5-Formulario de Verificación de Trabajos de Alto Riesgo (VTAR) MARA.docx",
+    "ruta_repo": "01-fuentes/cliente/2026-11-03-liderazgo-visible/5-Formulario de Verificación de Trabajos de Alto Riesgo (VTAR) MARA.docx",
+    "codigo": "G-S-FRM-0025",
+    "version": "1-0",
+    "publicado": "2021-04-01",
+    "emisor": "Grupo HSEC y Derechos Humanos (Glencore)",
+    "nota": "Estándar corporativo: el texto se copia tal cual."
+  },
+  "transcripcion": {
+    "fecha": "2026-12-02",
+    "estado": "borrador",
+    "notas": [
+      "La VTAR no tiene clasificación de observaciones ni tabla de acciones: termina con un campo libre de desvíos. formularios-liderazgo-visible.md dice que los cuatro formularios tienen tabla de acciones; para la VTAR no es así.",
+      "No trae lista de peligros para marcar ni método de gestión de riesgos: pregunta por ellos (preguntas 12 y 13).",
+      "La propuesta convierte cada desvío en una observación con la misma estructura que la OPT, porque el Forms tiene la VTAR como tipo de liderazgo visible y cada desvío termina cargado como una fila.",
+      "Varias preguntas se pueden responder solas si el AR, los permisos y la OPT de la tarea están en el sistema. Están marcadas con prellenado_propuesto."
+    ]
+  },
+  "usa_comun": ["observacion", "estado_observacion", "exportacion_forms"],
+  "encabezado": [
+    { "id": "fecha", "etiqueta": "Fecha", "tipo": "fecha", "origen": "formulario" },
+    { "id": "trabajo_verificado", "etiqueta": "Trabajo verificado", "tipo": "texto", "origen": "formulario", "vinculo_propuesto": "tarea del día" },
+    { "id": "departamento", "etiqueta": "Departamento", "tipo": "texto", "origen": "formulario" },
+    { "id": "equipo_verificacion", "etiqueta": "Equipo de verificación", "tipo": "lista_personas_con_firma", "campos": ["nombre", "firma"], "origen": "formulario" },
+    { "id": "area_superintendencia_observada", "etiqueta": "Área y superintendencia observada", "tipo": "texto", "origen": "forms_observaciones" }
+  ],
+  "escala": ["SI", "NO"],
+  "preguntas": [
+    { "n": 1, "texto": "¿Hay un supervisor competente a cargo del trabajo? Anote el nombre del supervisor.", "registro": [{ "id": "supervisor", "tipo": "persona" }], "prellenado_propuesto": "supervisor responsable del AR" },
+    { "n": 2, "texto": "¿Se realizó una evaluación de riesgos para el trabajo? (adjuntar copia)", "registro": [{ "id": "copia_evaluacion", "tipo": "adjunto" }], "prellenado_propuesto": "AR de la tarea, vinculado en lugar de copia" },
+    { "n": 3, "texto": "¿Cuándo se realizó la evaluación de riesgos?", "registro": [{ "id": "fecha_evaluacion", "tipo": "fecha" }], "prellenado_propuesto": "fecha del AR" },
+    { "n": 4, "texto": "Si la evaluación de riesgos se realizó hace un par de días, ¿todo el equipo trabajó en ella antes del trabajo?", "prellenado_propuesto": "firmas diarias del registro de participantes" },
+    { "n": 5, "texto": "¿Todo el equipo participó en la evaluación de riesgos y firmó el documento?", "prellenado_propuesto": "registro de firmas del AR del día" },
+    { "n": 6, "texto": "En su opinión, ¿la evaluación de riesgos cubre todos los riesgos?" },
+    { "n": 7, "texto": "¿Se han identificado controles de mitigación para los riesgos?", "prellenado_propuesto": "pasos del AR con controles cargados" },
+    { "n": 8, "texto": "¿Se han implementado los controles?" },
+    { "n": 9, "texto": "¿Todos los empleados involucrados en la tarea comprenden los riesgos y controles? Interroga a algunos empleados y anota sus nombres.", "registro": [{ "id": "empleados_entrevistados", "tipo": "lista_personas" }] },
+    { "n": 10, "texto": "¿Se requiere algún permiso para la obra? Anótelos y adjunte copias.", "registro": [{ "id": "permisos", "tipo": "lista_permisos" }], "prellenado_propuesto": "permisos emitidos desde el AR, con su estado" },
+    { "n": 11, "texto": "¿Leer los permisos y determinar si se han cumplido las condiciones especificadas en el permiso?", "prellenado_propuesto": "abre cada permiso con sus respuestas y reglas calculadas" },
+    { "n": 12, "texto": "¿Se han identificado los peligros mortales relevantes (PPM)?", "prellenado_propuesto": "peligros mortales marcados en el AR" },
+    { "n": 13, "texto": "¿Comprende el equipo los controles críticos requeridos para los peligros fatales aplicables?", "vinculo_propuesto": "controles críticos de la guía para los PPM del AR" },
+    { "n": 14, "texto": "Compruebe si el trabajo se está realizando de acuerdo con la evaluación de la tarea o si las cosas han cambiado." },
+    { "n": 15, "texto": "¿Se siguió el proceso de gestión del cambio?" },
+    { "n": 16, "texto": "¿Se realizó una capacitación de conversación sobre riesgos a todos los empleados y contratistas sobre los peligros y controles para esta actividad?" },
+    { "n": 17, "texto": "¿Ha realizado una Observación de Tareas Planificadas en el trabajo de riesgos? Enumere el PTO realizado.", "registro": [{ "id": "opt_realizadas", "tipo": "lista_referencias", "a": "OPT" }], "prellenado_propuesto": "OPT de la misma tarea" },
+    { "n": 18, "texto": "Tome una visión general de la actividad y determine si todo está bajo control." }
+  ],
+  "desvios": {
+    "etiqueta": "¿Se ha observado alguna desviación?",
+    "tipo": "texto_largo",
+    "origen": "formulario",
+    "propuesta": "cada desvío es una observación (ver usa_comun) y puede generar acciones"
+  },
+  "prellenado": {
+    "nota": "Lo prellenado es una sugerencia: el verificador confirma o corrige cada respuesta. La VTAR verifica que la planificación se cumpla, así que no puede responderse sola.",
+    "origen": "propuesta"
+  }
+}

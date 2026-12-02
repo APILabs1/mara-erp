@@ -22,7 +22,8 @@
     "notas": [
       "El papel tiene una sola clasificación y un solo resumen por OPT, pero según el 29/10 cada desvío o acierto es una observación y se carga una por una en el Forms. La plantilla modela una OPT con varias observaciones.",
       "La lista de peligros del papel es la corporativa de 22 (13 mortales y 9 catastróficos). La guía de MARA tiene 11 PPM y 3 estándares con controles críticos. Las equivalencias están en peligros[].guia_mara; los que no tienen equivalente no tienen controles críticos para elegir.",
-      "El Forms pide tres datos que el papel no tiene: área y superintendencia observada, factores contribuyentes, y área del observador con a quién reporta."
+      "El Forms pide tres datos que el papel no tiene: área y superintendencia observada, factores contribuyentes, y área del observador con a quién reporta.",
+      "Los bloques comunes con SI y VTAR estan en liderazgo-visible-comun.json."
     ]
   },
   "flujo": [
@@ -33,111 +34,95 @@
     "Las observaciones van al sistema de observaciones de seguridad. Hoy es carga manual en Forms, 30 a 45 minutos por OPT."
   ],
   "encabezado": [
-    { "id": "fecha", "etiqueta": "Fecha", "tipo": "fecha", "origen": "formulario" },
-    { "id": "hora", "etiqueta": "Hora", "tipo": "hora", "origen": "formulario" },
-    { "id": "tarea", "etiqueta": "Tarea o actividad", "tipo": "texto", "origen": "formulario", "vinculo_propuesto": "tarea del día (GCOM, planificación o espontánea)" },
-    { "id": "ubicacion", "etiqueta": "Ubicación", "tipo": "texto", "origen": "formulario" },
-    { "id": "inspector", "etiqueta": "Gerente/Superintendente/Supervisor o líder que inspecciona", "tipo": "persona", "origen": "formulario" },
-    { "id": "equipo_inspeccion", "etiqueta": "Miembros del equipo de inspección", "tipo": "lista_personas", "origen": "formulario" },
-    { "id": "empresa_contratada", "etiqueta": "Empresa contratada (si procede)", "tipo": "empresa", "origen": "formulario", "opcional": true },
-    { "id": "equipo_implicado", "etiqueta": "Equipo implicado (incluya el número de la planta, si procede)", "tipo": "texto", "origen": "formulario", "opcional": true, "vinculo_propuesto": "activo del registro de equipos" },
-    { "id": "area_superintendencia_observada", "etiqueta": "Área y superintendencia observada", "tipo": "texto", "origen": "forms_observaciones" }
+    {
+      "id": "fecha",
+      "etiqueta": "Fecha",
+      "tipo": "fecha",
+      "origen": "formulario"
+    },
+    {
+      "id": "hora",
+      "etiqueta": "Hora",
+      "tipo": "hora",
+      "origen": "formulario"
+    },
+    {
+      "id": "tarea",
+      "etiqueta": "Tarea o actividad",
+      "tipo": "texto",
+      "origen": "formulario",
+      "vinculo_propuesto": "tarea del día (GCOM, planificación o espontánea)"
+    },
+    {
+      "id": "ubicacion",
+      "etiqueta": "Ubicación",
+      "tipo": "texto",
+      "origen": "formulario"
+    },
+    {
+      "id": "inspector",
+      "etiqueta": "Gerente/Superintendente/Supervisor o líder que inspecciona",
+      "tipo": "persona",
+      "origen": "formulario"
+    },
+    {
+      "id": "equipo_inspeccion",
+      "etiqueta": "Miembros del equipo de inspección",
+      "tipo": "lista_personas",
+      "origen": "formulario"
+    },
+    {
+      "id": "empresa_contratada",
+      "etiqueta": "Empresa contratada (si procede)",
+      "tipo": "empresa",
+      "origen": "formulario",
+      "opcional": true
+    },
+    {
+      "id": "equipo_implicado",
+      "etiqueta": "Equipo implicado (incluya el número de la planta, si procede)",
+      "tipo": "texto",
+      "origen": "formulario",
+      "opcional": true,
+      "vinculo_propuesto": "activo del registro de equipos"
+    },
+    {
+      "id": "area_superintendencia_observada",
+      "etiqueta": "Área y superintendencia observada",
+      "tipo": "texto",
+      "origen": "forms_observaciones"
+    }
   ],
-  "metodo_gestion_riesgos": {
-    "etiqueta": "Método de gestión de riesgos utilizado antes de iniciar esta tarea",
-    "tipo": "multiseleccion",
-    "origen": "formulario",
-    "opciones": ["GCOM/Reunión Liderazgo", "Permiso de trabajo", "Procedimiento", "Análisis de Riesgo", "Otro"],
-    "otro_con_texto": true,
-    "vinculo_propuesto": "si la tarea tiene AR y permisos en el sistema, se marcan solos y se abren desde la OPT"
-  },
-  "peligros": {
-    "etiqueta": "Peligro(s) mortal(es) y catastrófico(s) fijados como objetivo",
-    "tipo": "multiseleccion",
-    "origen": "formulario",
-    "opcion_ninguno": "Ninguno",
-    "opcion_otro": "Otro",
-    "lista": [
-      { "n": 1, "nombre": "Aislamiento de energía", "clase": "mortal", "guia_mara": "PPM 1 Aislamiento de energía" },
-      { "n": 2, "nombre": "Trabajos en altura", "clase": "mortal", "guia_mara": "PPM 2 Trabajo en altura" },
-      { "n": 3, "nombre": "Espacios confinados y atmósferas irrespirables / nocivas", "clase": "mortal", "guia_mara": "PPM 3 Espacios confinados" },
-      { "n": 4, "nombre": "Equipos móviles", "clase": "mortal", "guia_mara": "PPM 4 Equipos móviles" },
-      { "n": 5, "nombre": "Fallo del suelo y/o de los estratos", "clase": "mortal", "guia_mara": "PPM 5 Falla de macizo rocoso" },
-      { "n": 6, "nombre": "Seguridad eléctrica", "clase": "mortal", "guia_mara": "PPM 6 Seguridad eléctrica" },
-      { "n": 7, "nombre": "Respuesta a emergencias", "clase": "mortal", "guia_mara": "PPM 7 Respuesta a emergencia" },
-      { "n": 8, "nombre": "Elevación y grúas", "clase": "mortal", "guia_mara": "PPM 8 Grúas e izajes" },
-      { "n": 9, "nombre": "Incendio y explosión", "clase": "mortal", "guia_mara": "PPM 9 Incendios y explosiones" },
-      { "n": 10, "nombre": "Explosivos y voladura", "clase": "mortal", "guia_mara": "PPM 10 Explosivos y voladuras" },
-      { "n": 11, "nombre": "Gestión de neumáticos y llantas", "clase": "mortal", "guia_mara": "PPM 11 Gestión de neumáticos y aros" },
-      { "n": 12, "nombre": "Irrupción y explosiones", "clase": "mortal", "guia_mara": null },
-      { "n": 13, "nombre": "Material fundido", "clase": "mortal", "guia_mara": null },
-      { "n": 14, "nombre": "Gestión de instalaciones de almacenamiento de relaves", "clase": "catastrofico", "guia_mara": "Integridad del dique de colas" },
-      { "n": 15, "nombre": "Fallos estructurales", "clase": "catastrofico", "guia_mara": null },
-      { "n": 16, "nombre": "Ejes y bobinadores", "clase": "catastrofico", "guia_mara": null },
-      { "n": 17, "nombre": "Aviación", "clase": "catastrofico", "guia_mara": "Estándar Aviación" },
-      { "n": 18, "nombre": "Fallo de seguridad", "clase": "catastrofico", "guia_mara": null },
-      { "n": 19, "nombre": "Pérdida de contención", "clase": "catastrofico", "guia_mara": null },
-      { "n": 20, "nombre": "Enfermedades pandémicas y transmisibles", "clase": "catastrofico", "guia_mara": null },
-      { "n": 21, "nombre": "Descontento en la comunidad", "clase": "catastrofico", "guia_mara": null },
-      { "n": 22, "nombre": "Envío", "clase": "catastrofico", "guia_mara": null }
-    ],
-    "nota": "El Estándar de seguridad en transporte por carreteras de la guía de MARA no tiene equivalente en esta lista."
-  },
   "verificacion": [
-    { "id": "norma_revisada", "etiqueta": "Nombre de la norma, AR o procedimiento revisados", "tipo": "texto", "origen": "formulario", "vinculo_propuesto": "AR, PETS y permisos de la tarea" },
-    { "id": "controles_criticos_comprobados", "etiqueta": "Controles críticos comprobados", "tipo": "texto", "origen": "formulario", "vinculo_propuesto": "selección de los CC de la guía de MARA para los PPM marcados, cada uno con cumple / no cumple" },
-    { "id": "conforme", "etiqueta": "¿Se ha realizado la tarea de conformidad con la norma, el AR o el procedimiento?", "tipo": "si_no", "origen": "formulario" }
+    {
+      "id": "norma_revisada",
+      "etiqueta": "Nombre de la norma, AR o procedimiento revisados",
+      "tipo": "texto",
+      "origen": "formulario",
+      "vinculo_propuesto": "AR, PETS y permisos de la tarea"
+    },
+    {
+      "id": "controles_criticos_comprobados",
+      "etiqueta": "Controles críticos comprobados",
+      "tipo": "texto",
+      "origen": "formulario",
+      "vinculo_propuesto": "selección de los CC de la guía de MARA para los PPM marcados, cada uno con cumple / no cumple"
+    },
+    {
+      "id": "conforme",
+      "etiqueta": "¿Se ha realizado la tarea de conformidad con la norma, el AR o el procedimiento?",
+      "tipo": "si_no",
+      "origen": "formulario"
+    }
   ],
-  "observacion": {
-    "nota": "En el papel hay una clasificación y un resumen por OPT. En la propuesta, una OPT tiene una o más observaciones y cada una es una fila del sistema de observaciones.",
-    "campos": [
-      { "id": "clasificacion", "etiqueta": "Clasificación de las observaciones", "tipo": "seleccion", "opciones": ["Comportamientos seguros", "Comportamientos inseguros", "Condición segura", "Condición insegura"], "origen": "formulario" },
-      { "id": "peligro", "etiqueta": "PPM del que proviene", "tipo": "seleccion", "opciones": "peligros marcados en la OPT", "opcional": true, "origen": "forms_observaciones" },
-      { "id": "descripcion", "etiqueta": "Resumen de la observación", "tipo": "texto_largo", "origen": "formulario" },
-      { "id": "acciones_inmediatas", "etiqueta": "Acciones inmediatas realizadas", "tipo": "texto_largo", "origen": "formulario" },
-      { "id": "factores_contribuyentes", "etiqueta": "Factores contribuyentes", "tipo": "texto_largo", "origen": "forms_observaciones" },
-      { "id": "corregida_en_el_momento", "etiqueta": "¿Se corrigió en el momento o requiere otra acción?", "tipo": "seleccion", "opciones": ["Corregida en el momento", "Requiere otra acción"], "origen": "forms_observaciones" },
-      { "id": "evidencia", "etiqueta": "Evidencia", "tipo": "adjuntos", "acepta": ["foto", "video", "documento"], "origen": "propuesta" }
-    ]
-  },
-  "acciones": {
-    "titulo": "Asignación de acciones",
-    "origen": "formulario",
-    "filas_en_papel": 11,
-    "campos": [
-      { "id": "accion_requerida", "etiqueta": "Acción requerida", "tipo": "texto", "origen": "formulario" },
-      { "id": "asignada_a", "etiqueta": "Asignada a", "tipo": "persona", "origen": "formulario" },
-      { "id": "vencimiento", "etiqueta": "Fecha de vencimiento", "tipo": "fecha", "origen": "formulario" },
-      { "id": "aprobada", "etiqueta": "Acción aprobada", "tipo": "si_no", "origen": "formulario" },
-      { "id": "aprueba", "etiqueta": "Persona que aprueba", "tipo": "persona", "origen": "formulario" },
-      { "id": "observacion", "etiqueta": "Observación que la origina", "tipo": "referencia", "origen": "propuesta" },
-      { "id": "estado", "etiqueta": "Estado", "tipo": "seleccion", "opciones": ["abierta", "cerrada"], "origen": "propuesta" },
-      { "id": "evidencia_cierre", "etiqueta": "Evidencia de cierre", "tipo": "adjuntos", "origen": "propuesta" },
-      { "id": "orden_de_trabajo", "etiqueta": "Orden de trabajo", "tipo": "texto", "opcional": true, "origen": "propuesta", "nota": "Lo que requiere recursos genera una OT (reunión 1/12). Falta saber de qué sistema sale el número." }
-    ],
-    "nota": "Hoy la tabla queda en el papel y nadie la cierra. Es la parte sin seguimiento."
-  },
-  "estado_observacion": {
-    "regla": "reglas.estado_observacion",
-    "texto": "Una observación queda cerrada si se corrigió en el momento o si todas sus acciones están cerradas; si no, queda abierta.",
-    "origen": "propuesta"
-  },
-  "exportacion_forms": {
-    "nota": "Cada observación produce una fila con los 13 campos del Forms, en el orden en que Raúl los recorrió el 1/12. La planilla real tiene unas 17 columnas y no la vimos: este mapeo es provisorio hasta tener un export.",
-    "campos": [
-      { "n": 1, "forms": "Fecha", "desde": "encabezado.fecha" },
-      { "n": 2, "forms": "Empresa", "desde": "encabezado.empresa_contratada, o Alumbrera / Proyecto Agua Rica si no hay contratista" },
-      { "n": 3, "forms": "Observador (DNI o legajo)", "desde": "encabezado.inspector" },
-      { "n": 4, "forms": "Espontánea o de liderazgo visible", "desde": "fijo: liderazgo visible" },
-      { "n": 5, "forms": "Tipo de liderazgo visible", "desde": "fijo: OPT" },
-      { "n": 6, "forms": "PPM del que proviene", "desde": "observacion.peligro" },
-      { "n": 7, "forms": "Tipo de observación", "desde": "observacion.clasificacion", "traduccion": { "Comportamientos seguros": "Acción segura", "Comportamientos inseguros": "Acción insegura", "Condición segura": "Condición segura", "Condición insegura": "Condición insegura" }, "nota": "El papel dice comportamientos y el Forms dice acción. Asumimos que son lo mismo; falta confirmarlo." },
-      { "n": 8, "forms": "Área y superintendencia observada", "desde": "encabezado.area_superintendencia_observada" },
-      { "n": 9, "forms": "Descripción de la observación", "desde": "observacion.descripcion" },
-      { "n": 10, "forms": "Factores contribuyentes", "desde": "observacion.factores_contribuyentes" },
-      { "n": 11, "forms": "Corregida en el momento o requiere otra acción", "desde": "observacion.corregida_en_el_momento" },
-      { "n": 12, "forms": "Área del observador y a quién reporta", "desde": "perfil del inspector" },
-      { "n": 13, "forms": "Abierta o cerrada", "desde": "reglas.estado_observacion" }
-    ]
-  }
+  "usa_comun": [
+    "metodo_gestion_riesgos",
+    "peligros",
+    "clasificacion",
+    "observacion",
+    "acciones",
+    "estado_observacion",
+    "exportacion_forms"
+  ],
+  "tipo_forms": "OPT"
 }

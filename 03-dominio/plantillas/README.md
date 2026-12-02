@@ -9,6 +9,9 @@ Estado al 2/12/2026: primer corte, borrador. Cada plantilla trae en `transcripci
 | `per-011-trabajo-en-altura.json` | PER 011 completo: 22 preguntas, cálculo de caída, tabla de viento, tres firmas | Drive, paquete del 26/11 |
 | `analisis-de-riesgo.json` | AR: encabezado, 13 peligros mortales, matriz 5×5, pasos, lista final, catálogo de permisos y registro de firmas | `ANALISIS DE RIESGO-2025.xlsx` y reunión del 1/12 |
 | `opt.json` | OPT: encabezado, método de gestión de riesgos, 22 peligros con su equivalencia en la guía de MARA, verificación, observaciones, acciones con seguimiento y exportación a las columnas del Forms | G-S-FRM-0004 v2-2, reuniones del 29/10 y 1/12 |
+| `vtar.json` | VTAR: 18 preguntas SÍ/NO con lo que piden registrar, desvíos, y qué respuestas puede sugerir el sistema desde el AR, los permisos y la OPT | G-S-FRM-0025 v1-0 |
+| `si.json` | SI: encabezado, resumen, 9 reglas de vida, 11 causas y acciones | G-S-FRM-0003 v3-2 |
+| `liderazgo-visible-comun.json` | Bloques que comparten OPT, SI y VTAR: 22 peligros, métodos, clasificación, observación, acciones y exportación al Forms. Cada plantilla los nombra en `usa_comun` | |
 | `validar.py` | Chequea completitud y prueba las reglas calculadas | |
 
 Para correrlo:
@@ -50,10 +53,18 @@ En `opt.json` cada campo dice de dónde sale: `formulario` (el papel), `forms_ob
 6. **La tabla de acciones no tiene estado en el papel.** Agregamos estado, evidencia de cierre y número de OT. Con eso la observación queda abierta mientras tenga acciones abiertas.
 7. **La exportación al Forms es provisoria.** Usa los 13 campos que Raúl recorrió, pero la planilla real tiene unas 17 columnas y no la vimos.
 
+## Hallazgos de VTAR y SI
+
+1. **La VTAR no tiene tabla de acciones ni clasificación.** Termina con "¿Se ha observado alguna desviación?" en texto libre. Corregimos `02-relevamiento/formularios-liderazgo-visible.md`, que decía lo contrario. Proponemos que cada desvío sea una observación, igual que en la OPT, porque el Forms tiene la VTAR como tipo de liderazgo visible.
+2. **La VTAR pregunta por cosas que el sistema ya va a tener.** Supervisor a cargo, fecha del AR, firmas del equipo, permisos, PPM y OPT realizada (preguntas 1 a 5, 7, 10 a 12 y 17). El sistema las puede sugerir y el verificador las confirma o corrige. No se responden solas: la VTAR existe para comprobar que lo planificado se cumple.
+3. **La VTAR pide copias del AR y de los permisos** (preguntas 2 y 10). En el sistema son vínculos al documento vivo, con su estado.
+4. **La casilla "el comportamiento inseguro se relaciona con" de la SI** parece ser lo que el Forms llama factores contribuyentes. Así la exportamos; falta confirmarlo.
+5. **El encabezado de la SI difiere poco del de la OPT** ("empresa inspeccionada", "equipo/sector/actividad inspeccionada", el inspector no incluye al líder). Las diferencias de texto en la lista de peligros (falla/fallo del suelo) quedan anotadas en `variantes_de_texto`.
+
 ## Qué falta
 
 - Cotejar las plantillas contra los originales impresos.
 - Los otros nueve permisos y los cuatro que no recibimos (PER 07 a 10).
-- VTAR, SI e inspección de área, que comparten la estructura de observaciones y acciones de la OPT.
+- La inspección de área, que todavía no está en el Forms.
 - Los checklists de equipos y herramientas.
 - El export real del Forms de observaciones, para cerrar el mapeo.
