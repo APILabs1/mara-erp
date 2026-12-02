@@ -1,0 +1,135 @@
+{
+  "id": "AR",
+  "nombre": "Análisis de riesgo (identificación de riesgo y sus controles)",
+  "tipo": "analisis_de_riesgo",
+  "fuente": {
+    "archivo": "ANALISIS DE RIESGO-2025.xlsx",
+    "ruta_repo": "01-fuentes/cliente/2026-10-recibido/ANALISIS DE RIESGO-2025.xlsx",
+    "hojas": ["ARS", "ANALISIS", "MATRIZ", "PERMISOS", "REG FIRMAS"],
+    "reunion": "02-relevamiento/reuniones/2026-12-01-notas.md"
+  },
+  "transcripcion": {
+    "fecha": "2026-12-02",
+    "estado": "borrador",
+    "notas": [
+      "Los campos marcados origen=reunion_2026-12-01 no estan en la planilla: Raul los mostro recorriendo el flujo real. Hay que confirmar con el cliente si existe una version de la planilla con ese encabezado.",
+      "Los nombres de los peligros mortales salen de 02-relevamiento/inventario-planillas.md; en la hoja ARS las etiquetas no estan como texto de celda.",
+      "La planilla marca los PPM sin numero. La numeracion cambia entre versiones de la guia (Rev. 00, 22/07/2026): se identifican por nombre."
+    ]
+  },
+  "encabezado": [
+    { "id": "fecha", "etiqueta": "Fecha", "tipo": "fecha", "origen": "planilla" },
+    { "id": "ubicacion", "etiqueta": "Ubicación", "tipo": "texto", "origen": "planilla" },
+    { "id": "area", "etiqueta": "Área", "tipo": "texto", "origen": "reunion_2026-12-01" },
+    { "id": "gerencia", "etiqueta": "Gerencia", "tipo": "texto", "origen": "reunion_2026-12-01" },
+    { "id": "empresa", "etiqueta": "Empresa", "tipo": "texto", "origen": "reunion_2026-12-01" },
+    { "id": "titulo_actividad", "etiqueta": "Título de la actividad", "tipo": "texto", "origen": "reunion_2026-12-01" },
+    { "id": "habilitaciones_requeridas", "etiqueta": "Capacitación o habilitación requerida para la tarea", "tipo": "lista_habilitaciones", "origen": "reunion_2026-12-01", "ejemplos": ["operar equipo de izaje (hidrogrúa, Manitou, puente grúa)", "conducir en el área"] },
+    { "id": "pets_asociados", "etiqueta": "PETS asociados", "tipo": "lista_pets", "origen": "reunion_2026-12-01", "nota": "Pueden ser varios. Se citan para no repetir el análisis de una tarea repetitiva." },
+    { "id": "epp_especifico", "etiqueta": "EPP específico (fuera del básico)", "tipo": "lista_texto", "origen": "reunion_2026-12-01", "ejemplos": ["protector auditivo", "guantes de nitrilo", "arnés"] },
+    { "id": "peligros_mortales", "etiqueta": "Peligros mortales", "tipo": "multiseleccion", "opciones": "peligros_mortales", "origen": "planilla" },
+    { "id": "lider_tarea", "etiqueta": "Líder de la tarea", "tipo": "persona", "origen": "reunion_2026-12-01" },
+    { "id": "supervisor_responsable", "etiqueta": "Supervisor responsable", "tipo": "persona", "origen": "reunion_2026-12-01" }
+  ],
+  "peligros_mortales": [
+    { "n": 1, "nombre": "Aislamiento de energía", "ppm": "PPM 1" },
+    { "n": 2, "nombre": "Trabajo en altura", "ppm": "PPM 2" },
+    { "n": 3, "nombre": "Espacio confinado o atmósferas irrespirables", "ppm": "PPM 3" },
+    { "n": 4, "nombre": "Equipos móviles", "ppm": "PPM 4" },
+    { "n": 5, "nombre": "Falla de macizo rocoso", "ppm": "PPM 5" },
+    { "n": 6, "nombre": "Seguridad eléctrica", "ppm": "PPM 6" },
+    { "n": 7, "nombre": "Respuesta ante emergencias", "ppm": "PPM 7" },
+    { "n": 8, "nombre": "Grúas e izaje", "ppm": "PPM 8" },
+    { "n": 9, "nombre": "Incendio y explosión", "ppm": "PPM 9" },
+    { "n": 10, "nombre": "Explosivos y voladura", "ppm": "PPM 10" },
+    { "n": 11, "nombre": "Gestión de aros y llantas", "ppm": "PPM 11" },
+    { "n": 12, "nombre": "Inundaciones y estallidos", "ppm": null },
+    { "n": 13, "nombre": "Gestión de material fundido", "ppm": null }
+  ],
+  "matriz": {
+    "probabilidad": [
+      { "letra": "E", "nombre": "Inusual", "descripcion": "Es muy poco probable que ocurra / no se registran casos" },
+      { "letra": "D", "nombre": "Improbable", "descripcion": "Es más probable que no ocurra / a nivel mundial ocurrió al menos una vez" },
+      { "letra": "C", "nombre": "Posible", "descripcion": "Probable que ocurra como que no / ocurrió al menos una vez en minería" },
+      { "letra": "B", "nombre": "Probable", "descripcion": "Más probable su ocurrencia / ocurrió al menos una vez en Glencore" },
+      { "letra": "A", "nombre": "Casi seguro", "descripcion": "Se espera que ocurra / ocurrió varias veces en Glencore" }
+    ],
+    "consecuencia": [
+      { "valor": 1, "nombre": "Insignificante", "descripcion": "Malestar de nivel de primeros auxilios" },
+      { "valor": 2, "nombre": "Menor", "descripcion": "Lesión y/o enfermedad con tratamiento médico" },
+      { "valor": 3, "nombre": "Moderado", "descripcion": "Lesión y/o enfermedad con tiempo perdido" },
+      { "valor": 4, "nombre": "Grave", "descripcion": "Fallecimientos <5 personas, discapacidad permanente" },
+      { "valor": 5, "nombre": "Catastrófico", "descripcion": "Múltiples muertes (+5), múltiples casos de discapacidad permanente" }
+    ],
+    "nota": "El valor es una posición en la tabla, no el producto de P por C. Categorías: B bajo, M medio, A alto, MA muy alto.",
+    "celdas": {
+      "E5": { "valor": 15, "categoria": "M" }, "D5": { "valor": 19, "categoria": "A" }, "C5": { "valor": 22, "categoria": "A" }, "B5": { "valor": 24, "categoria": "MA" }, "A5": { "valor": 25, "categoria": "MA" },
+      "E4": { "valor": 10, "categoria": "M" }, "D4": { "valor": 14, "categoria": "M" }, "C4": { "valor": 18, "categoria": "A" }, "B4": { "valor": 21, "categoria": "A" }, "A4": { "valor": 23, "categoria": "MA" },
+      "E3": { "valor": 6, "categoria": "B" }, "D3": { "valor": 9, "categoria": "M" }, "C3": { "valor": 13, "categoria": "M" }, "B3": { "valor": 17, "categoria": "A" }, "A3": { "valor": 20, "categoria": "A" },
+      "E2": { "valor": 3, "categoria": "B" }, "D2": { "valor": 5, "categoria": "B" }, "C2": { "valor": 8, "categoria": "M" }, "B2": { "valor": 12, "categoria": "M" }, "A2": { "valor": 16, "categoria": "M" },
+      "E1": { "valor": 1, "categoria": "B" }, "D1": { "valor": 2, "categoria": "B" }, "C1": { "valor": 4, "categoria": "B" }, "B1": { "valor": 7, "categoria": "M" }, "A1": { "valor": 11, "categoria": "M" }
+    },
+    "clave_celda": "letra de probabilidad + valor de consecuencia, por ejemplo C4 = Posible, Grave"
+  },
+  "paso": {
+    "campos": [
+      { "id": "n", "etiqueta": "N°", "tipo": "entero" },
+      { "id": "descripcion_tarea", "etiqueta": "Descripción de la tarea", "tipo": "texto" },
+      { "id": "riesgos", "etiqueta": "Riesgos", "tipo": "texto" },
+      { "id": "sin_controles", "etiqueta": "Sin controles", "tipo": "evaluacion_PCR" },
+      { "id": "controles_existentes", "etiqueta": "Controles existentes", "tipo": "texto" },
+      { "id": "con_controles_existentes", "etiqueta": "Con controles existentes", "tipo": "evaluacion_PCR" },
+      { "id": "acciones_requeridas", "etiqueta": "Acciones requeridas (controles adicionales)", "tipo": "texto" },
+      { "id": "con_controles_adicionales", "etiqueta": "Con controles adicionales", "tipo": "evaluacion_PCR" }
+    ],
+    "evaluacion_PCR": { "P": "letra A a E", "C": "1 a 5", "R": "calculado desde la matriz" },
+    "regla": "Si el riesgo residual da alto, se vuelve a analizar y se agregan controles. Lo ideal es trabajar en verde (reunión 1/12). Falta confirmar si el sistema debe bloquear en A y MA o solo advertir.",
+    "jerarquia_de_controles": ["eliminación", "sustitución", "controles técnicos", "controles administrativos", "EPP"]
+  },
+  "lista_de_control_final": {
+    "bloquea_inicio": true,
+    "texto_si": "Si ha respondido \"SI\" a todas las preguntas, puede comenzar la tarea.",
+    "texto_no": "Si no puede identificar y/o realizar un control adecuado, no comience la tarea e informe al supervisor.",
+    "preguntas": [
+      "¿Se han identificado y evaluado todos los peligros?",
+      "¿Se han identificado y aislado todas las fuentes de energía?",
+      "¿Se han concedido todos los permisos?",
+      "¿Se han identificado todos los demás controles y están disponibles para su uso durante la tarea?",
+      "¿Ha comunicado los peligros y los controles a todos los miembros del equipo?"
+    ]
+  },
+  "permisos_catalogo": [
+    { "codigo": "PER 01", "nombre": "Permiso de autorización de trabajo", "recibido": true },
+    { "codigo": "PER 02", "nombre": "Permiso de aislamiento grupal", "recibido": true },
+    { "codigo": "PER 03", "nombre": "Permiso de elevación compleja", "recibido": true },
+    { "codigo": "PER 04", "nombre": "Permiso para trabajar cerca de fuentes de alimentación", "recibido": true },
+    { "codigo": "PER 05", "nombre": "Permiso de trabajo en caliente", "recibido": true },
+    { "codigo": "PER 06", "nombre": "Permiso espacios confinados", "recibido": true },
+    { "codigo": "PER 07", "nombre": "Permiso de perturbación del suelo", "recibido": false },
+    { "codigo": "PER 08", "nombre": "Permiso de trabajos de construcción", "recibido": false },
+    { "codigo": "PER 09", "nombre": "Permiso de radiación", "recibido": false },
+    { "codigo": "PER 10", "nombre": "Permiso de generador móvil", "recibido": false },
+    { "codigo": "PER 11", "nombre": "Permiso de trabajo en altura", "recibido": true },
+    { "codigo": "PER 12", "nombre": "Permiso de trabajos de excavación", "recibido": true },
+    { "codigo": "PER 13", "nombre": "Permiso de acceso al alto voltaje", "recibido": true },
+    { "codigo": "PER 14", "nombre": "Permiso deterioro de sist. críticos", "recibido": true }
+  ],
+  "registro_de_firmas": {
+    "nombre": "Registro de participantes en la tarea",
+    "se_repite": "cada dia que dure la tarea (reunion 1/12)",
+    "cita": { "id": "pets_analisis_de_riesgos", "etiqueta": "PETS / análisis de riesgos", "tipo": "lista_documentos" },
+    "participante": [
+      { "id": "apellido_nombre", "etiqueta": "Apellido y nombre", "tipo": "persona" },
+      { "id": "leg_dni", "etiqueta": "Legajo / DNI", "tipo": "texto" },
+      { "id": "fecha", "etiqueta": "Fecha", "tipo": "fecha" },
+      { "id": "empresa_sector", "etiqueta": "Empresa / sector", "tipo": "texto" },
+      { "id": "firma", "etiqueta": "Firma", "tipo": "firma" }
+    ],
+    "declaracion_al_firmar": "El participante da fe de que leyó todas las medidas de control y análisis de la tarea.",
+    "firma_supervisor": {
+      "rol": "supervisor_mara",
+      "campos": ["firma", "fecha", "hora", "observaciones"],
+      "cantidad_en_planilla": 7
+    }
+  }
+}
